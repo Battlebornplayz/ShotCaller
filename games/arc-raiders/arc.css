@@ -162,7 +162,7 @@ button.arc-tile:focus-visible {
   align-items: center;
 }
 
-/* Names, and the neon look: a night-city sunset, with one color per gun type. */
+/* Names, and the sunset look: pink to orange, one color per gun type, and the border shows rarity. */
 .arc-name {
   display: block;
   color: var(--muted);
@@ -176,43 +176,167 @@ button.arc-tile:focus-visible {
   font-weight: 800;
 }
 .arc-look {
+  overflow: hidden;
+  min-width: 0;
+  border: 2px solid var(--rarity, var(--border));
+  border-radius: 12px;
+  animation: arc-slide 0.22s ease-out;
+}
+@keyframes arc-slide {
+  from {
+    transform: translateX(-24px);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .arc-look {
+    animation: none;
+  }
+}
+.arc-look-name,
+.arc-look-body {
+  padding: 10px 12px;
+}
+.arc-look-body {
   display: grid;
   gap: 8px;
-  min-width: 0;
 }
 .arc-look .segmented {
   flex-wrap: wrap;
 }
-.arc-look.neon {
-  padding: 12px 14px;
-  border-radius: 12px;
-  border-left: 4px solid var(--gun, #ff5fc4);
-  background: linear-gradient(140deg, #3a1260 0%, #7a1c6b 55%, #b5476a 100%);
+.arc-look .arc-bar {
+  grid-template-columns: 112px minmax(0, 1fr) 84px;
 }
-.arc-look.neon .muted {
-  color: #ecd3f5;
+.arc-look.sunset .arc-look-name {
+  background: linear-gradient(115deg, #3b1056 0%, #84215f 58%, #b8433a 100%);
 }
-.arc-look.neon .arc-name.big {
+.arc-look.sunset .arc-look-body {
+  background: #1c0f27;
+}
+.arc-look.sunset .muted,
+.arc-look.sunset .arc-name:not(.big, .type) {
+  color: #e6cdea;
+}
+.arc-look.sunset .arc-name.big {
   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
   font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.02em;
 }
-.arc-look.neon .arc-name.type {
-  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
+.arc-look.sunset .arc-name.type {
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.7);
 }
-.arc-look.neon .arc-bar-track {
-  background: rgba(0, 0, 0, 0.35);
+.arc-line {
+  font-size: 13px;
+  line-height: 1.4;
 }
-.arc-look .arc-bar {
-  grid-template-columns: 112px minmax(0, 1fr) 84px;
+.arc-shoot {
+  display: grid;
+  gap: 2px;
+  font-size: 15px;
+  line-height: 1.35;
 }
-.arc.neon {
-  --arc: #ff5fc4;
+.arc-shoot .muted {
+  font-size: 12px;
 }
-.arc.neon > .card {
+.arc-answers {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.arc-answers > div {
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr);
+  gap: 8px;
+}
+.arc-answers dt {
+  opacity: 0.75;
+}
+.arc-answers dd {
+  margin: 0;
+  font-weight: 700;
+}
+.arc-answers .good {
+  color: var(--green);
+}
+.arc-answers .bad {
+  color: var(--gold);
+}
+.arc.sunset {
+  --arc: #ff7fa8;
+}
+.arc.sunset > .card,
+.arc-monitor.sunset .card {
   border-image: none;
-  background: linear-gradient(160deg, rgba(122, 28, 107, 0.34), rgba(58, 18, 96, 0.3) 45%, var(--card));
+  background: linear-gradient(160deg, rgba(132, 33, 95, 0.34), rgba(184, 67, 58, 0.14) 50%, var(--card));
+}
+.arc-tile.rarity {
+  border-left: 3px solid var(--rarity);
+}
+.arc-presets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 8px;
+}
+.arc-colors {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 6px 12px;
+}
+.arc-choice label input[type='color'] {
+  width: 34px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+/* The page for a second screen. */
+.arc-monitor {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+.arc-monitor-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  padding: 4px 16px 12px;
+}
+.arc-monitor-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+.arc-monitor-columns {
+  padding: 0 16px 16px;
+  columns: 360px;
+  column-gap: 12px;
+}
+.arc-monitor-columns > * {
+  break-inside: avoid;
+  margin-bottom: 12px;
+}
+.arc-monitor p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.arc-lights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  font-size: 13px;
+}
+.arc-lights i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 50%;
 }
 
 .arc-versus {

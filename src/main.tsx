@@ -6,6 +6,7 @@ import { ShellApp } from './shell/ShellApp';
 import { OverlayApp } from './overlay/OverlayApp';
 import { PopupApp } from './popup/PopupApp';
 import { FnMonitorApp } from './fnmonitor/FnMonitorApp';
+import { ArcMonitorApp } from '../games/arc-raiders/monitor';
 import { FnMapLayerApp } from './fnmaplayer/FnMapLayerApp';
 import { AiChatApp } from './aichat/AiChatApp';
 import { ModuleMonitorApp, ModulePreviewApp } from './modules/PreviewApp';
@@ -25,6 +26,6 @@ if (windowName === 'fnaudio') void import('./fnaudio/capture');
 else
   ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    {windowName === 'splash' ? <SplashApp /> : windowName === 'overlay' ? <OverlayApp /> : windowName === 'popup' ? <PopupApp /> : windowName === 'fnmonitor' ? <FnMonitorApp /> : windowName === 'fnmaplayer' ? <FnMapLayerApp /> : windowName === 'aichat' ? <AiChatApp /> : windowName === 'modpreview' ? <ModulePreviewApp /> : windowName === 'modmonitor' ? <ModuleMonitorApp /> : <ShellApp />}
+    {windowName === 'splash' ? <SplashApp /> : windowName === 'overlay' ? <OverlayApp /> : windowName === 'popup' ? <PopupApp /> : windowName === 'fnmonitor' ? <FnMonitorApp /> : windowName === 'arcmonitor' ? <ArcMonitorApp /> : windowName === 'fnmaplayer' ? <FnMapLayerApp /> : windowName === 'aichat' ? <AiChatApp /> : windowName === 'modpreview' ? <ModulePreviewApp /> : windowName === 'modmonitor' ? <ModuleMonitorApp /> : <ShellApp />}
   </React.StrictMode>,
 );

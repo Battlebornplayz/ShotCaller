@@ -5,17 +5,27 @@ import {
   compareHighlights,
   compareSentence,
   DEFAULT_ARC_SETTINGS,
-  rankWords,
   shopFor,
   type ArcCardPart,
   type ArcChecked,
   type ArcCompareTo,
   type ArcEntry,
+  type ArcGunType,
   type ArcSettings,
   type ArcStatCompare,
   type ArcStatus,
 } from '../../shared/arcRaiders';
-import { arcContent, arcShop, arcSources, entryStatus, factStatus, statusOf, verdictNote } from './content';
+import { cardAnswers, gunScore, machineAnswers, type ArcAnswer } from '../../shared/arcCard';
+import {
+  arcContent,
+  arcShop,
+  arcSources,
+  entryStatus,
+  factStatus,
+  hitsToKnock,
+  statusOf,
+  verdictNote,
+} from './content';
 
 /** Pieces shared by the ARC Raiders hub and overlay. */
 
@@ -107,19 +117,32 @@ export function Sources({ ids, times }: { ids: string[]; times?: Record<string, 
 export const ArcLook = createContext<ArcSettings>(DEFAULT_ARC_SETTINGS);
 
 /** A color for each gun type, so the type is clear before it's read. Never red: that means danger. */
-const GUN_COLORS: Record<string, string> = {
+export const GUN_COLORS: Record<ArcGunType, string> = {
   'Submachine gun': '#ffe14d',
-  'Assault Rifle': '#ff5fc4',
-  'Battle Rifle': '#c08bff',
-  Shotgun: '#ff9f45',
+  'Assault Rifle': '#ff7fd0',
+  'Battle Rifle': '#c9a2ff',
+  Shotgun: '#ffab5e',
   Pistol: '#4de3ff',
-  'Hand Cannon': '#5aa9ff',
+  'Hand Cannon': '#7dbbff',
   'Light machine gun': '#7dffb0',
   'Sniper Rifle': '#3df2d8',
   Special: '#f3c6ff',
 };
-export const gunColor = (entry: ArcEntry): string | undefined =>
-  entry.kind === 'weapon' ? (GUN_COLORS[entry.group ?? ''] ?? GUN_COLORS.Special) : undefined;
+export function gunColor(entry: ArcEntry, arc: Pick<ArcSettings, 'typeColors'>): string | undefined {
+  if (entry.kind !== 'weapon') return undefined;
+  const type = (entry.group ?? 'Special') as ArcGunType;
+  return arc.typeColors[type] ?? GUN_COLORS[type] ?? GUN_COLORS.Special;
+}
+
+/** The game's own rarity colors, for borders only: words are colored by gun type. */
+const RARITY_COLORS: Record<string, string> = {
+  Common: '#9aa3ad',
+  Uncommon: '#4cc46a',
+  Rare: '#3fa9f5',
+  Epic: '#d957c8',
+  Legendary: '#f7c843',
+};
+export const rarityColor = (entry: ArcEntry): string | undefined => RARITY_COLORS[entry.rarity ?? ''];
 
 /**
  * Both names: the game's own ("Kettle II") and the everyday one ("Assault rifle"). For guns the player picks which is
@@ -137,7 +160,7 @@ export function EntryName({
   const arc = useContext(ArcLook);
   const name = `${entry.name}${tier ? ` ${tier}` : ''}`;
   const nameFirst = !entry.plainType || (entry.kind === 'weapon' && arc.big === 'name');
-  const color = arc.look === 'neon' ? gunColor(entry) : undefined;
+  const color = arc.look === 'sunset' ? gunColor(entry, arc) : undefined;
   const line = (text: string, big: boolean, isType: boolean) => (
     <span
       className={`arc-name${big ? ' big' : ''}${isType && color ? ' type' : ''}`}
@@ -260,23 +283,90 @@ export function Compared({
   );
 }
 
-/** The card for what you're looking at, with the parts the player chose. */
-export function LookCard({ entry, tier, bars }: { entry: ArcEntry; tier?: string | null; bars: boolean }) {
+/** Short answers: "Players: Great". Color backs up the words, and is never the only sign. */
+export function Answers({ list }: { list: ArcAnswer[] }) {
+  return (
+    <dl className="arc-answers">
+      {list.map((a) => (
+        <div key={a.key}>
+          <dt>{a.label}</dt>
+          <dd className={a.tone}>{a.text}</dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+/** What makes up a gun's score. */
+export function ScoreParts({ entry }: { entry: ArcEntry }) {
+  const score = gunScore(arcContent.entries, entry, hitsToKnock);
+  if (!score) return null;
+  const n = (v: number | null) => (v === null ? 'no numbers' : `${round(v)}`);
+  return (
+    <p>
+      <b>{score.total === null ? 'No score' : `Score: ${score.total} out of 10`}</b>
+      <span className="muted" style={{ display: 'block', fontSize: 12 }}>
+        Knocking players {n(score.players)} · armored robots {n(score.robots)} · range {n(score.range)}. Each
+        is how many other guns it beats, from the guide’s own numbers at tier I, against a light shield with
+        every shot landing. Players count double. Nobody’s opinion goes into it, and it can’t see price,
+        recoil or how easy the gun is to use.
+      </span>
+    </p>
+  );
+}
+
+/** The card for what you're looking at: small, with everything else one key away. */
+export function LookCard({
+  entry,
+  tier,
+  full,
+  ceasefire = false,
+  hint,
+}: {
+  entry: ArcEntry;
+  tier?: string | null;
+  full: boolean;
+  ceasefire?: boolean;
+  hint?: ReactNode;
+}) {
   const arc = useContext(ArcLook);
-  const has = (part: ArcCardPart) => arc.parts.includes(part);
-  const rank = rankWords(entry);
+  const has = (part: ArcCardPart) => full && arc.parts.includes(part);
+  const machine = entry.kind === 'enemy' ? machineAnswers(entry) : null;
   return (
     <div
-      className={`arc-look${arc.look === 'neon' ? ' neon' : ''}`}
-      style={{ '--gun': gunColor(entry) } as CSSProperties}
+      key={entry.id}
+      className={`arc-look${arc.look === 'sunset' ? ' sunset' : ''}`}
+      style={{ '--rarity': rarityColor(entry) } as CSSProperties}
     >
-      <EntryName entry={entry} tier={tier} size={arc.look === 'neon' ? 26 : 20} />
-      {has('shop') && <ShopTag entry={entry} level={arc.level} />}
-      {has('rank') && rank && <div style={{ fontSize: 13, fontWeight: 700 }}>{rank}, says one tier list</div>}
-      <Compared entry={entry} sentences={has('sentence') ? 'short' : null} bars={bars && has('bars')} />
-      {(has('use') || entry.kind !== 'weapon') && (
-        <div style={{ fontSize: 13, lineHeight: 1.4 }}>{entry.plainUse?.[0] ?? entry.summary}</div>
-      )}
+      <div className="arc-look-name">
+        <EntryName entry={entry} tier={tier} size={arc.look === 'sunset' ? 26 : 20} />
+      </div>
+      <div className="arc-look-body">
+        {machine ? (
+          <>
+            {machine.shoot && (
+              <div className="arc-shoot">
+                <span className="muted">Shoot</span>
+                <b>{machine.shoot}</b>
+              </div>
+            )}
+            {full && machine.use && <div className="arc-line">{machine.use}</div>}
+            {full && machine.run && <div className="arc-line">{machine.run}</div>}
+          </>
+        ) : (
+          <Answers list={cardAnswers(arcContent.entries, entry, arc, hitsToKnock, ceasefire)} />
+        )}
+        {has('shop') && <ShopTag entry={entry} level={arc.level} />}
+        <Compared entry={entry} sentences={has('sentence') ? 'short' : null} bars={has('bars')} />
+        {!machine && (has('use') || (full && entry.kind !== 'weapon')) && (
+          <div className="arc-line">{entry.plainUse?.[0] ?? entry.summary}</div>
+        )}
+        {hint && (
+          <div className="muted" style={{ fontSize: 11 }}>
+            {hint}
+          </div>
+        )}
+      </div>
     </div>
   );
 }

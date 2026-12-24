@@ -158,6 +158,7 @@ const api: ShotCallerApi = {
   onArcLive: (cb) => on(IPC.arcLiveChanged, cb),
   getArcConditions: () => ipcRenderer.invoke(IPC.arcConditions),
   openArcShots: () => ipcRenderer.invoke(IPC.arcOpenShots),
+  showArcMonitor: () => ipcRenderer.invoke(IPC.arcShowMonitor),
   getDbd: () => ipcRenderer.invoke(IPC.dbdGet),
   onDbd: (cb) => on(IPC.dbdChanged, cb),
   getDbdData: () => ipcRenderer.invoke(IPC.dbdData),

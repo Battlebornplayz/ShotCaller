@@ -19,6 +19,7 @@ import { initFortniteAudio } from './fortnite/audio';
 import { initFullMap } from './fortnite/fullMap';
 import { initSquad, onSquad, stopSquad } from './fortnite/squad';
 import { ensureSeasonMap } from './fortnite/seasonMap';
+import { arcMonitorSettingsChanged, syncArcMonitor } from './arc/monitorWindow';
 import { fortniteMonitorSettingsChanged, syncFortniteMonitor } from './fortnite/monitorWindow';
 import { disposeOnline, initOnline, onShop, onStats, refreshStats, wishlistChanged } from './fortnite/online';
 import { disposeAuth, initAuth, onAuthStateChange, refreshProfile } from './auth';
@@ -184,6 +185,7 @@ if (!app.requestSingleInstanceLock()) {
       const playing = getDetectionState().running.some((rg) => rg.moduleId === 'arc-raiders');
       const arc = getSettings().arc;
       setArcReaderRunning(playing, arc.screenReader, arc.recorder);
+      syncArcMonitor(playing);
     };
 
     onOverlayStateChange((state) => {
@@ -232,6 +234,7 @@ if (!app.requestSingleInstanceLock()) {
       if (next.skillshot.screenReader !== prev.skillshot.screenReader) syncScreenReader();
       if (next.fortnite.screenReader !== prev.fortnite.screenReader || next.fortnite.recorder !== prev.fortnite.recorder) syncFortnite();
       if (next.arc.screenReader !== prev.arc.screenReader || next.arc.recorder !== prev.arc.recorder) syncArc();
+      if (JSON.stringify(next.arc.monitor) !== JSON.stringify(prev.arc.monitor)) arcMonitorSettingsChanged();
       if (JSON.stringify(next.fortnite.monitor) !== JSON.stringify(prev.fortnite.monitor)) fortniteMonitorSettingsChanged();
       if (JSON.stringify(next.fortnite.wishlist) !== JSON.stringify(prev.fortnite.wishlist)) wishlistChanged();
       if (next.mcp.enabled !== prev.mcp.enabled || next.mcp.chat !== prev.mcp.chat) syncMcpServer();

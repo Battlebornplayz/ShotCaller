@@ -13,7 +13,7 @@ import {
 } from '../shared/types';
 import { DEFAULT_FORTNITE_SETTINGS } from '../shared/fortnite';
 import { ARC_REGIONS, type ArcRegion } from '../shared/arcConditions';
-import { ARC_CARD_PARTS, ARC_COMPARE, DEFAULT_ARC_SETTINGS } from '../shared/arcRaiders';
+import { ARC_CARD_PARTS, ARC_COMPARE, ARC_CORNERS, ARC_GUN_TYPES, ARC_TOP_LINES, DEFAULT_ARC_SETTINGS } from '../shared/arcRaiders';
 import type { AiProvider } from '../shared/ai';
 
 const DEFAULTS: Settings = {
@@ -154,12 +154,30 @@ function sanitize(input: unknown): Settings {
       modulesSafeMode: bool(mcp.modulesSafeMode, DEFAULTS.mcp.modulesSafeMode),
     },
     arc: {
-      look: oneOf(arc.look, ['neon', 'plain'], DEFAULTS.arc.look),
+      look: oneOf(arc.look, ['sunset', 'plain'], DEFAULTS.arc.look),
+      typeColors: Object.fromEntries(
+        ARC_GUN_TYPES.flatMap((t) => {
+          const color = obj(arc.typeColors)[t];
+          return typeof color === 'string' && /^#[0-9a-f]{6}$/i.test(color) ? [[t, color]] : [];
+        }),
+      ),
       big: oneOf(arc.big, ['name', 'type'], DEFAULTS.arc.big),
+      cardSize: oneOf(arc.cardSize, ['small', 'full'], DEFAULTS.arc.cardSize),
+      corner: oneOf(arc.corner, [...ARC_CORNERS], DEFAULTS.arc.corner),
+      top: someOf(arc.top, ARC_TOP_LINES, DEFAULTS.arc.top),
       parts: someOf(arc.parts, ARC_CARD_PARTS, DEFAULTS.arc.parts),
       compare: someOf(arc.compare, ARC_COMPARE, DEFAULTS.arc.compare),
       myGun: typeof arc.myGun === 'string' ? arc.myGun.slice(0, 80) : null,
       region: typeof arc.region === 'string' && Object.hasOwn(ARC_REGIONS, arc.region) ? (arc.region as ArcRegion) : null,
+      map: typeof arc.map === 'string' ? arc.map.slice(0, 80) : null,
+      trip: oneOf(arc.trip, ['loot', 'fight'], DEFAULTS.arc.trip),
+      squad: bool(arc.squad, DEFAULTS.arc.squad),
+      monitor: {
+        on: bool(obj(arc.monitor).on, DEFAULTS.arc.monitor.on),
+        displayId: finite(obj(arc.monitor).displayId) ? (obj(arc.monitor).displayId as number) : null,
+      },
+      voice: bool(arc.voice, DEFAULTS.arc.voice),
+      escapes: finite(arc.escapes) ? Math.min(99_999, Math.max(0, Math.round(arc.escapes))) : 0,
       setupDone: bool(arc.setupDone, DEFAULTS.arc.setupDone),
       screenReader: bool(arc.screenReader, DEFAULTS.arc.screenReader),
       recorder: bool(arc.recorder, DEFAULTS.arc.recorder),

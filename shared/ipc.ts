@@ -145,6 +145,7 @@ export const IPC = {
   arcLiveChanged: 'arc:live-changed',
   arcConditions: 'arc:conditions',
   arcOpenShots: 'arc:open-shots',
+  arcShowMonitor: 'arc:show-monitor',
 
   dbdGet: 'dbd:get',
   dbdChanged: 'dbd:changed',

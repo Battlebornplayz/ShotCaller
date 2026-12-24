@@ -50,6 +50,7 @@ import { searchSteamApps } from './steamPublic';
 import { arcContent, ARC_CREDIT_LINKS, ARC_RULES_URL } from '../games/arc-raiders/content';
 import { getArcConditions } from './arc/conditions';
 import { getArcLive, openArcShots } from './arc/screenReader';
+import { showArcMonitor } from './arc/monitorWindow';
 import { deleteDbdBuild, getDbdData, getDbdNews, getDbdPopular, getDbdState, refreshDbdData, saveDbdBuild, updateDbdSettings } from './dbd';
 import {
   cancelAuthFlow,
@@ -325,6 +326,7 @@ export function registerIpc(h: IpcHandlers): void {
   ipcMain.handle(IPC.arcLiveGet, () => getArcLive());
   ipcMain.handle(IPC.arcConditions, () => getArcConditions(getSettings().arc.region));
   ipcMain.handle(IPC.arcOpenShots, () => openArcShots());
+  ipcMain.handle(IPC.arcShowMonitor, () => showArcMonitor());
   ipcMain.handle(IPC.dbdGet, () => getDbdState());
   ipcMain.handle(IPC.dbdData, () => getDbdData());
   ipcMain.handle(IPC.dbdUpdate, (_e, patch: unknown) => updateDbdSettings(patch && typeof patch === 'object' ? patch : {}));

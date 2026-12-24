@@ -379,15 +379,18 @@ export function searchArc(c: ArcContent, query: string, limit = 40): ArcHit[] {
     const b = fold(body);
     let total = n === words.join(' ') ? 20 : 0;
     for (const w of words) {
-      const s = n.split(/[^a-z0-9]+/).includes(w)
+      const names = n.split(/[^a-z0-9]+/);
+      const s = names.includes(w)
         ? 10
-        : n.includes(w)
-          ? 6
-          : x.includes(w)
-            ? 4
-            : b.includes(w)
-              ? 1
-              : 0;
+        : names.some((x) => x.startsWith(w))
+          ? 8
+          : n.includes(w)
+            ? 6
+            : x.includes(w)
+              ? 4
+              : b.includes(w)
+                ? 1
+                : 0;
       if (!s) return 0;
       total += s;
     }
@@ -669,21 +672,58 @@ export function findOnScreen(
 
 export const ARC_COMPARE = ['average', 'type', 'top', 'mine'] as const;
 export type ArcCompareTo = (typeof ARC_COMPARE)[number];
-export const ARC_CARD_PARTS = ['rank', 'sentence', 'bars', 'use', 'shop'] as const;
+/** The short answers at the top of the card. */
+export const ARC_TOP_LINES = ['score', 'players', 'robots', 'range', 'sells', 'take'] as const;
+export type ArcTopLine = (typeof ARC_TOP_LINES)[number];
+/** What opens under them. */
+export const ARC_CARD_PARTS = ['sentence', 'bars', 'use', 'shop'] as const;
 export type ArcCardPart = (typeof ARC_CARD_PARTS)[number];
 
+export const ARC_GUN_TYPES = [
+  'Submachine gun',
+  'Assault Rifle',
+  'Battle Rifle',
+  'Shotgun',
+  'Pistol',
+  'Hand Cannon',
+  'Light machine gun',
+  'Sniper Rifle',
+  'Special',
+] as const;
+export type ArcGunType = (typeof ARC_GUN_TYPES)[number];
+
+export const ARC_CORNERS = ['top-left', 'top-right', 'bottom-left', 'bottom-right'] as const;
+export type ArcCorner = (typeof ARC_CORNERS)[number];
+
 export interface ArcSettings {
-  /** How the gun card looks: neon colors by gun type, or ShotCaller's own look. */
-  look: 'neon' | 'plain';
+  /** How the gun card looks: sunset colors with one per gun type, or ShotCaller's own look. */
+  look: 'sunset' | 'plain';
+  /** Your own colors for gun types ("#ffe14d"); the rest use ours. */
+  typeColors: Partial<Record<ArcGunType, string>>;
   /** What's biggest on the card: the gun's name ("Kettle") or its type ("Assault rifle"). */
   big: 'name' | 'type';
-  /** What the card shows under the name. */
+  /** Start small and open with a key, or show everything right away. */
+  cardSize: 'small' | 'full';
+  /** Where the card sits until you drag it. */
+  corner: ArcCorner;
+  top: ArcTopLine[];
   parts: ArcCardPart[];
   compare: ArcCompareTo[];
   /** The gun you use, by its id, to compare others with. */
   myGun: string | null;
   /** Server region, for the live map conditions. Nothing is looked up online until it's picked. */
   region: ArcRegion | null;
+  /** The map you're going to, by its id: the second-monitor page follows it. */
+  map: string | null;
+  /** What this trip is for, and with whom. Changes what the card and the second-monitor page put first. */
+  trip: 'loot' | 'fight';
+  squad: boolean;
+  /** The page on your other screen while the game runs, and which screen (null: the first that isn't the main one). */
+  monitor: { on: boolean; displayId: number | null };
+  /** Say the card out loud when you press the key. */
+  voice: boolean;
+  /** Raids you got out of alive, counted by you. */
+  escapes: number;
   /** The first-run choices have been made. */
   setupDone: boolean;
   /** Read the names of things on screen. Off until the player has seen what the game's rules say. */
@@ -695,17 +735,73 @@ export interface ArcSettings {
 }
 
 export const DEFAULT_ARC_SETTINGS: ArcSettings = {
-  look: 'neon',
+  look: 'sunset',
+  typeColors: {},
   big: 'name',
+  cardSize: 'small',
+  corner: 'top-left',
+  top: [...ARC_TOP_LINES],
   parts: [...ARC_CARD_PARTS],
   compare: [...ARC_COMPARE],
   myGun: null,
   region: null,
+  map: null,
+  trip: 'loot',
+  squad: false,
+  monitor: { on: true, displayId: null },
+  voice: true,
+  escapes: 0,
   setupDone: false,
   screenReader: false,
   recorder: false,
   level: null,
 };
+
+/** Ready-made setups to start from. Everything in them can be changed after. */
+export const ARC_PRESETS: { id: string; name: string; about: string; set: Partial<ArcSettings> }[] = [
+  {
+    id: 'new',
+    name: 'New to the game',
+    about: 'A small card with all six answers',
+    set: {
+      cardSize: 'small',
+      top: [...ARC_TOP_LINES],
+      parts: [...ARC_CARD_PARTS],
+      compare: [...ARC_COMPARE],
+      trip: 'loot',
+    },
+  },
+  {
+    id: 'loot',
+    name: 'Here for the loot',
+    about: 'What to take and what it sells for',
+    set: {
+      cardSize: 'small',
+      top: ['take', 'sells', 'score', 'robots'],
+      parts: ['use', 'shop'],
+      compare: ['mine', 'average'],
+      trip: 'loot',
+    },
+  },
+  {
+    id: 'fight',
+    name: 'Here to fight',
+    about: 'How it does against players, and how close to get',
+    set: {
+      cardSize: 'small',
+      top: ['score', 'players', 'range', 'take'],
+      parts: ['sentence', 'bars', 'use'],
+      compare: ['mine', 'type', 'top'],
+      trip: 'fight',
+    },
+  },
+  {
+    id: 'all',
+    name: 'Everything, always',
+    about: 'The full card right away',
+    set: { cardSize: 'full', top: [...ARC_TOP_LINES], parts: [...ARC_CARD_PARTS], compare: [...ARC_COMPARE] },
+  },
+];
 
 export type ArcReaderMode = 'off' | 'no-game' | 'not-front' | 'watching' | 'no-text';
 

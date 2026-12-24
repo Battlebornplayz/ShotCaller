@@ -34,9 +34,9 @@ export type Channel = 'stable' | 'beta';
 /** always = shown whenever a game runs; popup = hidden until the popup hotkey; monitor = normal window on another display. */
 export type OverlayMode = 'always' | 'popup' | 'monitor';
 
-export type HotkeyAction = 'popup' | 'pick1' | 'pick2' | 'nextRound' | 'endMatch' | 'huntList' | 'fnChest';
+export type HotkeyAction = 'popup' | 'pick1' | 'pick2' | 'nextRound' | 'endMatch' | 'huntList' | 'fnChest' | 'arcCard' | 'arcSay';
 
-export const HOTKEY_ACTIONS: HotkeyAction[] = ['popup', 'pick1', 'pick2', 'nextRound', 'endMatch', 'huntList', 'fnChest'];
+export const HOTKEY_ACTIONS: HotkeyAction[] = ['popup', 'pick1', 'pick2', 'nextRound', 'endMatch', 'huntList', 'fnChest', 'arcCard', 'arcSay'];
 
 /** Default bindings. Next round is Alt+N, not Alt+R: the NVIDIA overlay owns Alt+R on many PCs. */
 export const DEFAULT_HOTKEYS: Record<HotkeyAction, string> = {
@@ -47,6 +47,8 @@ export const DEFAULT_HOTKEYS: Record<HotkeyAction, string> = {
   endMatch: 'Alt+E',
   huntList: 'Alt+H',
   fnChest: 'Alt+C',
+  arcCard: 'Alt+X',
+  arcSay: 'Alt+V',
 };
 
 export type GameLaunchAction = 'overlay' | 'window' | 'nothing';
@@ -734,6 +736,8 @@ export interface ShotCallerApi extends ModulesApi {
   getArcLive(): Promise<ArcLiveState>;
   onArcLive(callback: (state: ArcLiveState) => void): Unsubscribe;
   openArcShots(): Promise<void>;
+  /** Opens the ARC Raiders page for the second monitor, even without the game or a second screen. */
+  showArcMonitor(): Promise<void>;
   /** Which condition is on which map, for the region in the settings. */
   getArcConditions(): Promise<ArcConditions | null>;
   /** Opens the second-monitor map window now. */

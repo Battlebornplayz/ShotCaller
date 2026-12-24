@@ -1,22 +1,42 @@
 import {
   ARC_CARD_PARTS,
   ARC_COMPARE,
+  ARC_CORNERS,
+  ARC_GUN_TYPES,
+  ARC_PRESETS,
+  ARC_TOP_LINES,
   type ArcCardPart,
   type ArcCompareTo,
+  type ArcCorner,
   type ArcSettings,
+  type ArcTopLine,
 } from '../../shared/arcRaiders';
-import { ArcLook, LookCard } from './arcShared';
+import { useState } from 'react';
+import { ArcLook, GUN_COLORS, LookCard } from './arcShared';
 import { RegionPicker } from './conditions';
 import { arcContent, arcEntry } from './content';
 
 /** The choices for the gun card, with the card itself next to them. Shown on the first visit and in Options. */
 
 const PARTS: Record<ArcCardPart, string> = {
-  rank: 'Tier list opinion',
   sentence: 'What it’s good and bad at',
   bars: 'Number bars',
   use: 'How to use it',
   shop: 'Who sells it, and from which level',
+};
+const TOP: Record<ArcTopLine, string> = {
+  score: 'One score from its real numbers',
+  players: 'Good against players',
+  robots: 'Good against robots',
+  range: 'How close to get',
+  sells: 'What it sells for',
+  take: 'Take it or leave it',
+};
+const CORNERS: Record<ArcCorner, string> = {
+  'top-left': 'Top left',
+  'top-right': 'Top right',
+  'bottom-left': 'Bottom left',
+  'bottom-right': 'Bottom right',
 };
 const COMPARE: Record<ArcCompareTo, string> = {
   average: 'The average gun',
@@ -86,14 +106,29 @@ function Checks<T extends string>({
 
 export function SetupFields({ arc }: { arc: ArcSettings }) {
   const set = (patch: Partial<ArcSettings>) => void window.shotcaller.updateSettings({ arc: patch });
+  const [full, setFull] = useState(false);
+  const sample = (arc.myGun && arcEntry(arc.myGun)) || SAMPLE;
   return (
     <div className="arc-setup">
       <div style={{ display: 'grid', gap: 12, alignContent: 'start' }}>
+        <div className="arc-choice">
+          <b>Start from a ready-made setup</b>
+          <div className="arc-presets">
+            {ARC_PRESETS.map((p) => (
+              <button key={p.id} className="tile arc-tile" onClick={() => set(p.set)}>
+                <b>{p.name}</b>
+                <span className="muted" style={{ fontSize: 12 }}>
+                  {p.about}
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
         <Choice
           label="Look"
           value={arc.look}
           options={[
-            ['neon', 'Neon'],
+            ['sunset', 'Sunset'],
             ['plain', 'Plain'],
           ]}
           onPick={(look) => set({ look })}
@@ -107,8 +142,30 @@ export function SetupFields({ arc }: { arc: ArcSettings }) {
           ]}
           onPick={(big) => set({ big })}
         />
+        <Choice
+          label="Card size"
+          value={arc.cardSize}
+          options={[
+            ['small', 'Small, a key opens the rest'],
+            ['full', 'Everything right away'],
+          ]}
+          onPick={(cardSize) => set({ cardSize })}
+        />
+        <Choice
+          label="Where the card sits"
+          value={arc.corner}
+          options={ARC_CORNERS.map((c) => [c, CORNERS[c]])}
+          onPick={(corner) => set({ corner })}
+        />
         <Checks
-          label="Show on the card"
+          label="On the small card"
+          all={ARC_TOP_LINES}
+          names={TOP}
+          on={arc.top}
+          onChange={(top) => set({ top })}
+        />
+        <Checks
+          label="When you open it"
           all={ARC_CARD_PARTS}
           names={PARTS}
           on={arc.parts}
@@ -136,6 +193,29 @@ export function SetupFields({ arc }: { arc: ArcSettings }) {
             ))}
           </select>
         </label>
+        {arc.look === 'sunset' && (
+          <details>
+            <summary>Colors for each gun type</summary>
+            <div className="arc-choice arc-colors" style={{ marginTop: 8 }}>
+              {ARC_GUN_TYPES.map((t) => (
+                <label key={t}>
+                  <input
+                    type="color"
+                    value={arc.typeColors[t] ?? GUN_COLORS[t]}
+                    onChange={(e) => set({ typeColors: { ...arc.typeColors, [t]: e.target.value } })}
+                  />
+                  {t}
+                </label>
+              ))}
+            </div>
+            <button className="btn" style={{ marginTop: 8 }} onClick={() => set({ typeColors: {} })}>
+              Back to ShotCaller’s colors
+            </button>
+            <p className="muted" style={{ fontSize: 12 }}>
+              The words get the type’s color. The border shows the rarity.
+            </p>
+          </details>
+        )}
         <div className="arc-choice">
           <b>Live map conditions, for the server region</b>
           <span style={{ justifySelf: 'start' }}>
@@ -152,8 +232,13 @@ export function SetupFields({ arc }: { arc: ArcSettings }) {
           Preview
         </span>
         <ArcLook value={arc}>
-          <LookCard entry={SAMPLE} bars />
+          <LookCard entry={sample} full={full || arc.cardSize === 'full'} />
         </ArcLook>
+        {arc.cardSize === 'small' && (
+          <button className="btn" style={{ justifySelf: 'start' }} onClick={() => setFull(!full)}>
+            {full ? 'Make it small again' : 'Open it, like the key does'}
+          </button>
+        )}
       </div>
     </div>
   );

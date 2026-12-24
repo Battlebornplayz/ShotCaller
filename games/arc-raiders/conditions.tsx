@@ -8,7 +8,8 @@ import {
   type ArcRegion,
 } from '../../shared/arcConditions';
 import { Card } from './arcShared';
-import { ARC_CREDIT_LINKS, arcContent } from './content';
+import { shortMap } from '../../shared/arcCard';
+import { ARC_CREDIT_LINKS, arcContent, arcEntry } from './content';
 
 /** Live map conditions, for the hub and the overlay. */
 
@@ -45,6 +46,15 @@ export function useConditions(region: ArcRegion | null): {
     asked: !!current,
     now,
   };
+}
+
+/** Whether the map you're going to has Ceasefire now. False when no map or region is picked. */
+export function useCeasefireOnMap(region: ArcRegion | null, map: string | null): boolean {
+  const { conditions, now } = useConditions(region);
+  const name = map && arcEntry(map)?.name;
+  return (
+    !!conditions && !!name && ceasefire(conditions, now).now.some((s) => shortMap(s.map) === shortMap(name))
+  );
 }
 
 const at = (t: number) => new Date(t).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
@@ -86,7 +96,7 @@ export function RegionPicker({ region }: { region: ArcRegion | null }) {
   );
 }
 
-const freeLoadout = (name: string) =>
+export const freeLoadout = (name: string) =>
   arcContent.entries
     .find((e) => e.kind === 'event' && e.name === name)
     ?.facts?.find((f) => f.label === 'Free loadout')?.value;

@@ -1,4 +1,4 @@
-import { useContext, useMemo, useState } from 'react';
+import { useContext, useEffect, useMemo, useState, type CSSProperties } from 'react';
 import {
   ARC_KINDS,
   ARC_TOPICS,
@@ -19,6 +19,7 @@ import {
   type ArcTopic,
   type ArcUnlock,
 } from '../../shared/arcRaiders';
+import type { DisplayInfo } from '../../shared/types';
 import { AiChatPanel } from '../../src/components/AiChat';
 import { useArcLive, useSettings } from '../../src/hooks/useLive';
 import {
@@ -29,10 +30,13 @@ import {
   EntryName,
   EntryTag,
   FactTag,
+  rarityColor,
+  ScoreParts,
   ShopTag,
   Sources,
 } from './arcShared';
 import { ConditionsCard } from './conditions';
+import { EscapesCard, LearnGunCard } from './learn';
 import { SetupFields } from './setup';
 import { ARC_CREDIT_LINKS, arcContent, arcEntry, ARC_RULES_URL, factCheckedOn, shotsFor } from './content';
 import './arc.css';
@@ -65,7 +69,7 @@ export function ArcHub() {
 
   return (
     <ArcLook value={arc}>
-      <div className={`arc${arc.look === 'neon' ? ' neon' : ''}`}>
+      <div className={`arc${arc.look === 'sunset' ? ' sunset' : ''}`}>
         <div className="arc-top">
           <div className="segmented">
             {TABS.map(([id, label]) => (
@@ -206,6 +210,8 @@ function StartTab({
         </Card>
       )}
       <ConditionsCard region={arc.region} />
+      <EscapesCard />
+      <LearnGunCard onOpen={onOpen} />
       <LevelCard />
       {hasAdvanced && (
         <div className="segmented" style={{ justifySelf: 'start' }}>
@@ -358,7 +364,11 @@ function EntryTile({
   onOpen: (id: string) => void;
 }) {
   return (
-    <button className="tile arc-tile" onClick={() => onOpen(entry.id)}>
+    <button
+      className={`tile arc-tile${rarityColor(entry) ? ' rarity' : ''}`}
+      style={{ '--rarity': rarityColor(entry) } as CSSProperties}
+      onClick={() => onOpen(entry.id)}
+    >
       <EntryName entry={entry} />
       <ShopTag entry={entry} level={level} />
       <span className="muted" style={{ fontSize: 12.5, lineHeight: 1.4 }}>
@@ -480,6 +490,7 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
       {entry.summary && <p>{entry.summary}</p>}
       {isGun && (
         <>
+          <ScoreParts entry={entry} />
           <Compared entry={entry} sentences="full" bars />
           <p className="muted" style={{ fontSize: 12 }}>
             The middle line is what it’s compared with. Right is better, left is worse. All guns at tier I.
@@ -688,8 +699,11 @@ const MODE_TEXT: Record<ArcLiveState['mode'], string> = {
 };
 
 function OptionsTab({ live }: { live: ArcLiveState | null }) {
-  const arc = useSettings()?.arc;
-  if (!arc) return <div className="card muted">Loading…</div>;
+  const settings = useSettings();
+  const [displays, setDisplays] = useState<DisplayInfo[]>([]);
+  useEffect(() => void window.shotcaller.getDisplays().then(setDisplays), []);
+  if (!settings) return <div className="card muted">Loading…</div>;
+  const { arc, hotkeys } = settings;
   const set = (patch: Partial<typeof arc>) => void window.shotcaller.updateSettings({ arc: patch });
   return (
     <>
@@ -724,6 +738,54 @@ function OptionsTab({ live }: { live: ArcLiveState | null }) {
 
       <Card title="How it looks">
         <SetupFields arc={arc} />
+      </Card>
+
+      <Card title="Second screen">
+        <p>
+          A page with exits, loot, quests, robots and a quick look-up. It opens on your other screen when ARC
+          Raiders starts.
+        </p>
+        <label style={{ display: 'flex', gap: 10, alignItems: 'center', fontSize: 13.5 }}>
+          <input
+            type="checkbox"
+            checked={arc.monitor.on}
+            onChange={(e) => set({ monitor: { ...arc.monitor, on: e.target.checked } })}
+          />
+          Open it with the game
+        </label>
+        {displays.length > 1 && (
+          <select
+            value={arc.monitor.displayId ?? ''}
+            onChange={(e) =>
+              set({ monitor: { ...arc.monitor, displayId: e.target.value ? Number(e.target.value) : null } })
+            }
+            style={{ justifySelf: 'start' }}
+            aria-label="Which screen"
+          >
+            <option value="">The screen that isn’t the main one</option>
+            {displays.map((d) => (
+              <option key={d.id} value={d.id}>
+                {d.label} ({d.width}×{d.height}){d.primary ? ', main' : ''}
+              </option>
+            ))}
+          </select>
+        )}
+        <div>
+          <button className="btn" onClick={() => void window.shotcaller.showArcMonitor()}>
+            Open it now
+          </button>
+        </div>
+      </Card>
+
+      <Card title="Say it out loud">
+        <label style={{ display: 'flex', gap: 10, alignItems: 'center', fontSize: 13.5 }}>
+          <input type="checkbox" checked={arc.voice} onChange={(e) => set({ voice: e.target.checked })} />
+          Read the card out loud when I press {hotkeys.arcSay || 'its key (none set)'}
+        </label>
+        <p className="muted">
+          It never talks by itself. {hotkeys.arcCard || 'The other key (none set)'} opens the full card.
+          Change the keys in Settings → Hotkeys.
+        </p>
       </Card>
 
       <Card title="Your level" right={<LevelInput />}>

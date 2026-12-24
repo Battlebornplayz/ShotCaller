@@ -68,6 +68,10 @@ export const arcShots = shots.rows;
 export const shotsFor = (e: ArcEntry) =>
   e.kind === 'weapon' ? arcShots.filter((r) => r.gun === e.name || r.gun.startsWith(`${e.name} with `)) : [];
 
+/** Body hits to knock someone with a light shield. */
+export const hitsToKnock = (e: ArcEntry): number | null =>
+  arcShots.find((r) => r.gun === e.name)?.light.body ?? null;
+
 /** Embark's own answer on overlays and game assistants. */
 export const ARC_RULES_URL =
   'https://id.embark.games/arc-raiders/support/faq/167-common-anti-cheat-questions';

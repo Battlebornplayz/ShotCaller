@@ -75,6 +75,13 @@ function defaultCornerPosition(): { x: number; y: number } {
   // Stay below the game's own top-right buttons (e.g. Skillshot City's QUIT).
   const clearance = game?.moduleId ? (moduleById(game.moduleId).overlayTopClearance ?? 0) : 0;
   const top = Math.max(wa.y + MARGIN, display.bounds.y + Math.round(display.bounds.height * clearance) + MARGIN);
+  if (game?.moduleId === 'arc-raiders') {
+    const [vertical, side] = getSettings().arc.corner.split('-');
+    return {
+      x: side === 'left' ? wa.x + MARGIN : wa.x + wa.width - size.width - MARGIN,
+      y: vertical === 'top' ? top : wa.y + wa.height - size.height - MARGIN,
+    };
+  }
   return { x: wa.x + wa.width - size.width - MARGIN, y: top };
 }
 
@@ -280,6 +287,15 @@ export function cornerOverlayVisible(): boolean {
 /** Re-applies settings (mode, opacity, display) to an open overlay. */
 export function applyOverlaySettings(next: Settings, prev: Settings): void {
   if (next.fortnite.display !== prev.fortnite.display) sync();
+  // Picking a corner puts the card there, wherever it was dragged to.
+  if (next.arc.corner !== prev.arc.corner && next.overlay.position) {
+    updateSettings({ overlay: { position: null } });
+    return;
+  }
+  if (next.arc.corner !== prev.arc.corner && win && !win.isDestroyed() && isCorner()) {
+    const p = defaultCornerPosition();
+    win.setPosition(p.x, p.y);
+  }
   const a = next.overlay;
   const b = prev.overlay;
   if (a.mode !== b.mode || (a.mode === 'monitor' && a.monitorDisplayId !== b.monitorDisplayId)) {

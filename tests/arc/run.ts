@@ -5,14 +5,26 @@ import {
   arcShots,
   entryStatus,
   factStatus,
+  hitsToKnock,
   shotsFor,
 } from '../../games/arc-raiders/content';
+import {
+  cardAnswers,
+  cardSpeech,
+  gunScore,
+  knockSeconds,
+  machinesOn,
+  questsDoneBy,
+  questsOpen,
+} from '../../shared/arcCard';
 import { ceasefire, conditionsNow, kitAdvice, readConditions } from '../../shared/arcConditions';
 import {
   applyVerdicts,
   arcStatus,
   checkArcContent,
+  ARC_PRESETS,
   compareAll,
+  DEFAULT_ARC_SETTINGS,
   compareSentence,
   compareWeapon,
   entryFields,
@@ -55,6 +67,83 @@ const guns = [
 const middle = [{ x: 960, y: 540 }];
 const line = (text: string, x = 960, y = 540) => ({ text, x, y });
 const find = (text: string) => findOnScreen([line(text)], guns, middle);
+
+const shipped = (name: string) => arcContent.entries.find((e) => e.kind === 'weapon' && e.name === name)!;
+const answers = (name: string, patch = {}, inCeasefire = false) =>
+  cardAnswers(
+    arcContent.entries,
+    shipped(name),
+    { ...DEFAULT_ARC_SETTINGS, ...patch },
+    hitsToKnock,
+    inCeasefire,
+  );
+
+test('knock time counts reloads, but not twice for one-shot guns', () => {
+  const g = (Magazine: number, extra = {}) =>
+    gun('X', 'Rifle', { Magazine, 'Rounds per minute': 60, ...extra });
+  assert.equal(knockSeconds(g(10), 4), 3);
+  assert.equal(knockSeconds(g(2, { 'Reload seconds': 5 }), 4), 8);
+  assert.equal(knockSeconds(g(2), 4), null);
+  assert.equal(knockSeconds(g(1), 2), 1);
+  assert.equal(knockSeconds(g(10), null), null);
+});
+test('scores stay between 0 and 10, and need all three numbers', () => {
+  for (const e of arcContent.entries.filter((x) => x.kind === 'weapon')) {
+    const s = gunScore(arcContent.entries, e, hitsToKnock)!;
+    for (const n of [s.players, s.robots, s.range, s.total])
+      assert.ok(n === null || (n >= 0 && n <= 10), e.name);
+    if ([s.players, s.robots, s.range].includes(null)) assert.equal(s.total, null);
+  }
+});
+test('Ceasefire hides how a gun does against players', () => {
+  assert.ok(answers('Stitcher').some((a) => a.key === 'players'));
+  assert.ok(!answers('Stitcher', {}, true).some((a) => a.key === 'players'));
+});
+test('the trip decides what comes first', () => {
+  assert.equal(answers('Stitcher', { trip: 'loot' })[0].key, 'take');
+  assert.equal(answers('Stitcher', { trip: 'fight' })[0].key, 'score');
+  assert.deepEqual(
+    answers('Stitcher', { top: ['range'] }).map((a) => a.key),
+    ['range'],
+  );
+});
+test('take it or leave it goes by the gun you use', () => {
+  const said = (name: string, myGun: string) =>
+    answers(name, { myGun: shipped(myGun).id }).find((a) => a.key === 'take')!.text;
+  assert.match(said('Hairpin', 'Bettina'), /^Leave it/);
+  assert.match(said('Bettina', 'Hairpin'), /^Take it/);
+  assert.match(said('Bettina', 'Bettina'), /gun you use/);
+});
+test('the spoken card is plain sentences', () => {
+  const text = cardSpeech(shipped('Stitcher'), answers('Stitcher'));
+  assert.match(text, /^That’s the Stitcher, a submachine gun\. /);
+  assert.ok(!/undefined|null|\.\./.test(text), text);
+});
+test('ticking a quest ticks the ones before it, and opens the next', () => {
+  const quests = arcContent.entries.filter((e) => e.kind === 'quest');
+  const first = questsOpen(quests, [], 'Dam').map((q) => q.name);
+  assert.ok(first.includes('Picking Up The Pieces'));
+  const done = questsDoneBy(quests, 'Down to Earth', []);
+  assert.ok(done.includes('Hatch Repairs') && done.includes('A Bad Feeling'));
+  assert.ok(!questsOpen(quests, done, 'Dam').some((q) => done.includes(q.name)));
+});
+test('machines are only placed where the guide puts them', () => {
+  const on = (map: string) => machinesOn(arcContent.entries, map);
+  const names = (map: string) => on(map).map((m) => m.machine.name);
+  assert.ok(names('Dam Battlegrounds').includes('Wasp'));
+  assert.ok(!names('Stella Montis').includes('Leaper'));
+  assert.ok(!names('Dam Battlegrounds').includes('Skulker'));
+  assert.ok(on('Dam Battlegrounds').find((m) => m.machine.name === 'Bombardier')?.sometimes);
+});
+test('a few letters find the name that starts with them', () => {
+  const hit = searchArc(arcContent, 'sti').find((h) => h.type === 'entry');
+  assert.match(hit?.type === 'entry' ? hit.item.name : '', /^Sti/);
+});
+test('ready-made setups leave the switches alone', () => {
+  for (const p of ARC_PRESETS)
+    for (const key of ['screenReader', 'recorder', 'region', 'voice', 'monitor', 'level'])
+      assert.ok(!(key in p.set), `${p.id} sets ${key}`);
+});
 
 test('shipped content has no mistakes', () => assert.deepEqual(checkArcContent(arcContent), []));
 test('shipped content is there', () => assert.ok(arcContent.guides.length && arcContent.tips.length));
@@ -292,3 +381,7 @@ console.log(
 console.log(
   `${passed} passed; ${arcContent.guides.length} guides, ${arcContent.tips.length} tips, ${arcContent.entries.length} entries`,
 );
+
+if (process.argv.includes('--cards'))
+  for (const e of arcContent.entries.filter((x) => x.kind === 'weapon'))
+    console.log(e.name, JSON.stringify(gunScore(arcContent.entries, e, hitsToKnock)));
