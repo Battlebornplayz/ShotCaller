@@ -7243,7 +7243,7 @@
    "tips": [
     "On Dam, boxes beside either goal at the Water Towers hold a football, and a bike near the western goal can hold the pump.",
     "On Buried City, the magazines are on waist-high stands at the kiosks in Marano Park and by Marano Station.",
-    "Bring your own camera. The wiki says you are given a Basic Camera, but another guide tells you to bring one.",
+    "The wiki and MetaForge say you are given a Basic Camera, but Gamer Guides tells you to bring one. Check your items before you leave.",
     "Community map markers: Buried City at Marano Park, at Marano Station; Dam at Water Towers, east of Water Towers, at Electrical Substation."
    ],
    "sources": [
@@ -7490,7 +7490,7 @@
    ],
    "tips": [
     "Highway Collapse is in the southwest of the map.",
-    "Bring your own camera. The wiki says you are given a Basic Camera, but another guide tells you to bring one."
+    "The wiki and MetaForge say you are given a Basic Camera, but Gamer Guides tells you to bring one. Check your items before you leave."
    ],
    "sources": [
     "mq-src-quest-reduced-to-rubble",
@@ -8489,7 +8489,7 @@
     },
     {
      "label": "Given at start",
-     "value": "Dockmaster's Detector (wiki) or a Zipline (Gamer Guides)"
+     "value": "Dockmaster's Detector (wiki and MetaForge) or a Zipline (Gamer Guides)"
     },
     {
      "label": "Rewards",
