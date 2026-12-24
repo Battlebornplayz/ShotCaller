@@ -269,6 +269,8 @@ function BrowseTab({ level, onOpen }: { level: number | null; onOpen: (id: strin
 
 function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | null; onBack: () => void }) {
   const compared = comparedToAverage(entry);
+  // Sentences read better one under the other; short numbers sit in columns.
+  const prose = !!entry.facts && entry.facts.filter((f) => f.value.length > 60).length > 1;
   return (
     <Card
       right={
@@ -308,8 +310,8 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
       )}
       {!!entry.facts?.length && (
         <dl className="arc-facts">
-          {entry.facts.map((f) => (
-            <div key={f.label}>
+          {entry.facts.map((f, i) => (
+            <div key={i} className={prose ? 'wide' : undefined}>
               <dt>{f.label}</dt>
               <dd>{f.value}</dd>
             </div>
@@ -322,6 +324,11 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
             <li key={t}>{t}</li>
           ))}
         </ul>
+      )}
+      {entry.kind === 'enemy' && entry.facts?.some((f) => f.label === 'Danger') && (
+        <p className="muted" style={{ fontSize: 12 }}>
+          The danger rating is ShotCaller’s own judgment from the sources.
+        </p>
       )}
       {entry.facts?.some((f) => f.label === 'Keep or recycle') && (
         <p className="muted" style={{ fontSize: 12 }}>
