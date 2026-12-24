@@ -1,5 +1,12 @@
 import assert from 'node:assert/strict';
-import { arcContent, arcShop, arcShots, shotsFor } from '../../games/arc-raiders/content';
+import {
+  arcContent,
+  arcShop,
+  arcShots,
+  entryStatus,
+  factStatus,
+  shotsFor,
+} from '../../games/arc-raiders/content';
 import { ceasefire, conditionsNow, kitAdvice, readConditions } from '../../shared/arcConditions';
 import {
   applyVerdicts,
@@ -8,6 +15,7 @@ import {
   compareAll,
   compareSentence,
   compareWeapon,
+  entryFields,
   findOnScreen,
   mergeArcContent,
   searchArc,
@@ -271,6 +279,16 @@ test('every row of hits-to-knock belongs to a gun in the guide', () => {
       assert.ok(s.head <= s.body && s.head > 0, r.gun);
 });
 
+// Not a failure while research is still being checked, but worth seeing.
+const unchecked = arcContent.entries.filter((e) => entryStatus(e) === 'unchecked').length;
+const openFacts = arcContent.entries.flatMap((e) =>
+  entryFields(e)
+    .filter((f) => factStatus(e, f) === 'unchecked')
+    .map((f) => `${e.id}: ${f}`),
+);
+console.log(
+  `not fact-checked: ${unchecked} whole entries, ${openFacts.length} facts ${openFacts.slice(0, 12).join('; ')}`,
+);
 console.log(
   `${passed} passed; ${arcContent.guides.length} guides, ${arcContent.tips.length} tips, ${arcContent.entries.length} entries`,
 );

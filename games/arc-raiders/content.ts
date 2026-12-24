@@ -42,8 +42,15 @@ const verdictsById = new Map<string, ArcVerdict[]>();
 for (const v of allVerdicts) verdictsById.set(v.id, [...(verdictsById.get(v.id) ?? []), v]);
 export const factCheckedOn = verdicts.checkedOn as string | null;
 
+/** "None listed" and the like say nothing, so they aren't shown. */
+const SAYS_NOTHING = /^(none|none listed|none marked|not listed|no change listed|not rated)$/i;
+
 /** What the hub, overlay and Ask AI show: everything the fact-check didn't find wrong or out of date. */
-export const arcContent: ArcContent = applyVerdicts(everything, allVerdicts);
+const checked = applyVerdicts(everything, allVerdicts);
+export const arcContent: ArcContent = {
+  ...checked,
+  entries: checked.entries.map((e) => ({ ...e, facts: e.facts?.filter((f) => !SAYS_NOTHING.test(f.value)) })),
+};
 
 /** From one site only, so always shown as something to check in the game. */
 export const arcShop: ArcShopItem[] = levels.traderItems;

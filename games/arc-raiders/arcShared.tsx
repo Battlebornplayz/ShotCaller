@@ -56,8 +56,8 @@ export const EntryTag = ({ entry }: { entry: ArcEntry }) => (
 
 /** One fact on an entry: a quiet tick when it's confirmed, words when it isn't. Nothing while the entry is unchecked. */
 export function FactTag({ entry, field }: { entry: ArcEntry; field: string }) {
-  if (entryStatus(entry) === 'unchecked' || !checkable(field)) return null;
   const status = factStatus(entry, field);
+  if (status === 'unchecked' && (!checkable(field) || entryStatus(entry) === 'unchecked')) return null;
   if (status !== 'confirmed') return <StatusPill status={status} note={verdictNote(entry.id, field)} />;
   return (
     <span role="img" aria-label="Confirmed" title={STATUS.confirmed[2]} style={{ color: 'var(--green)' }}>
