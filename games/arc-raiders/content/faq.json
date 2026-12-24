@@ -1,0 +1,1878 @@
+{
+  "sources": [
+    {
+      "id": "faq-src-gamepass",
+      "title": "Embark Support: Xbox Game Pass FAQ",
+      "url": "https://id.embark.games/arc-raiders/support/faq/303-xbox-game-pass-faq",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "faq-src-embark-id",
+      "title": "Embark Support: What is Embark ID",
+      "url": "https://id.embark.games/arc-raiders/support/faq/231-what-is-embark-id",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-06-16"
+    },
+    {
+      "id": "faq-src-manage-id",
+      "title": "Embark Support: Managing your Embark ID",
+      "url": "https://id.embark.games/arc-raiders/support/faq/232-managing-your-embark-id",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-04-28"
+    },
+    {
+      "id": "faq-src-display-name",
+      "title": "Embark Support: Display name and discriminator",
+      "url": "https://id.embark.games/arc-raiders/support/faq/241-display-name-and-embark-id-discriminator",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-03-24"
+    },
+    {
+      "id": "faq-src-streamer",
+      "title": "Embark Support: Streamer Mode",
+      "url": "https://id.embark.games/arc-raiders/support/faq/275-streamer-mode",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-09-07"
+    },
+    {
+      "id": "faq-src-security",
+      "title": "Embark Support: Account and general security",
+      "url": "https://id.embark.games/arc-raiders/support/faq/168-account-and-general-security",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-01-27"
+    },
+    {
+      "id": "faq-src-bans",
+      "title": "Embark Support: Ban and enforcement policy",
+      "url": "https://id.embark.games/arc-raiders/support/faq/161-ban-and-enforcement-policy",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-02-26"
+    },
+    {
+      "id": "faq-src-appeals",
+      "title": "Embark Support: Ban appeals",
+      "url": "https://id.embark.games/arc-raiders/support/faq/214-ban-appeals",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-02-19"
+    },
+    {
+      "id": "faq-src-anticheat-faq",
+      "title": "Embark Support: Common anti-cheat questions",
+      "url": "https://id.embark.games/arc-raiders/support/faq/167-common-anti-cheat-questions",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2025-10-29"
+    },
+    {
+      "id": "faq-src-compensation",
+      "title": "Embark Support: Fair play compensation",
+      "url": "https://id.embark.games/arc-raiders/support/faq/162-fair-play-compensation",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-06-16"
+    },
+    {
+      "id": "faq-src-hwban",
+      "title": "Embark Support: Hardware banning",
+      "url": "https://id.embark.games/arc-raiders/support/faq/164-hardware-banning",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2025-10-29"
+    },
+    {
+      "id": "faq-src-reporting",
+      "title": "Embark Support: Player reporting",
+      "url": "https://id.embark.games/arc-raiders/support/faq/166-player-reporting",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-01-27"
+    },
+    {
+      "id": "faq-src-shared-license",
+      "title": "Embark Support: Shared license restrictions",
+      "url": "https://id.embark.games/arc-raiders/support/faq/199-shared-license-restrictions",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-10-01"
+    },
+    {
+      "id": "faq-src-fix-matchmaking",
+      "title": "Embark Support: Matchmaking troubleshooting",
+      "url": "https://id.embark.games/arc-raiders/support/faq/148-matchmaking-troubleshooting---pc-console",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-02-27"
+    },
+    {
+      "id": "faq-src-fix-audio-console",
+      "title": "Embark Support: Audio issues on console",
+      "url": "https://id.embark.games/arc-raiders/support/faq/230-troubleshooting-audio-issues---console",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-02-27"
+    },
+    {
+      "id": "faq-src-fix-voice-pc",
+      "title": "Embark Support: Voice chat on PC",
+      "url": "https://id.embark.games/arc-raiders/support/faq/156-troubleshooting-voice-chat---pc",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-02-27"
+    },
+    {
+      "id": "faq-src-fix-voice-console",
+      "title": "Embark Support: Voice chat on console",
+      "url": "https://id.embark.games/arc-raiders/support/faq/176-troubleshooting-voice-chat---console",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-02-27"
+    },
+    {
+      "id": "faq-src-fix-loading",
+      "title": "Embark Support: Loading issues on PC",
+      "url": "https://id.embark.games/arc-raiders/support/faq/152-troubleshooting-loading-issues---pc",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-02-27"
+    },
+    {
+      "id": "faq-src-fix-crash",
+      "title": "Embark Support: Crash and launch issues on PC",
+      "url": "https://id.embark.games/arc-raiders/support/faq/153-troubleshooting-game-crash-launch-issues---pc",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "faq-src-cpu",
+      "title": "Embark Support: CPU instability warning",
+      "url": "https://id.embark.games/arc-raiders/support/faq/183-cpu-instability-warning",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-01-16"
+    },
+    {
+      "id": "faq-src-clock",
+      "title": "Embark Support: Syncing your device clock",
+      "url": "https://id.embark.games/arc-raiders/support/faq/223-syncing-your-device-clock",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-02-26"
+    },
+    {
+      "id": "faq-src-pn-290",
+      "title": "Patch notes 2.9.0",
+      "url": "https://id.embark.games/arc-raiders/support/faq/304-live-update-2-9-0",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "faq-src-pn-260",
+      "title": "Patch notes 2.6.0",
+      "url": "https://id.embark.games/arc-raiders/support/faq/300-live-update-2-6-0",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-11-17"
+    },
+    {
+      "id": "faq-src-pn-230",
+      "title": "Patch notes 2.3.0",
+      "url": "https://id.embark.games/arc-raiders/support/faq/296-live-update-2-3-0",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-10-27"
+    },
+    {
+      "id": "faq-src-pn-20",
+      "title": "Patch notes 2.0 Frozen Trail",
+      "url": "https://id.embark.games/arc-raiders/support/faq/282-2-0-frozen-trail-update",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-10-08"
+    },
+    {
+      "id": "faq-src-pn-145",
+      "title": "Patch notes 1.45.0",
+      "url": "https://id.embark.games/arc-raiders/support/faq/276-live-update-1-45-0",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-09-08"
+    },
+    {
+      "id": "faq-src-pn-142",
+      "title": "Patch notes 1.42.0",
+      "url": "https://id.embark.games/arc-raiders/support/faq/273-live-update-1-42-0",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-08-18"
+    },
+    {
+      "id": "faq-src-pn-139",
+      "title": "Patch notes 1.39.0",
+      "url": "https://id.embark.games/arc-raiders/support/faq/269-live-update-1-39-0",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "faq-src-pn-122",
+      "title": "Patch notes 1.22.0",
+      "url": "https://id.embark.games/arc-raiders/support/faq/242-patch-notes-1-22-0",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-03-31"
+    },
+    {
+      "id": "faq-src-mm-notes",
+      "title": "Notes on the matchmaking system",
+      "url": "https://arcraiders.com/news/notes-on-the-matchmaking-system",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-05-20"
+    },
+    {
+      "id": "faq-src-ceasefire",
+      "title": "PvE returns as a map condition",
+      "url": "https://arcraiders.com/news/pve-returns-as-map-condition",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "faq-src-pve-test",
+      "title": "PvE toggle: what to know",
+      "url": "https://arcraiders.com/news/pve-toggle-what-to-know",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-10-12"
+    },
+    {
+      "id": "faq-src-trials6",
+      "title": "Trials Season 6",
+      "url": "https://arcraiders.com/news/trials-season-6",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-10-12"
+    },
+    {
+      "id": "faq-src-ft-pass",
+      "title": "Frozen Trail Reward Pass",
+      "url": "https://arcraiders.com/news/frozen-trail-reward-pass",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-09-28"
+    },
+    {
+      "id": "faq-src-exp5",
+      "title": "The 5th Expedition",
+      "url": "https://arcraiders.com/news/the-5th-expedition",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "faq-src-ac-update",
+      "title": "Update on anti-cheat",
+      "url": "https://arcraiders.com/news/update-on-anti-cheat",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "faq-src-fairplay",
+      "title": "Ensuring fair play",
+      "url": "https://arcraiders.com/news/ensuring-fair-play",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-05-07"
+    },
+    {
+      "id": "faq-src-pass29",
+      "title": "2.9 Reward Pass and DLC",
+      "url": "https://arcraiders.com/news/29-reward-pass-and-dlc",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "faq-src-winter-tips",
+      "title": "Winter condition: dev top tips",
+      "url": "https://arcraiders.com/news/winter-condition-dev-top-tips",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2025-12-20"
+    },
+    {
+      "id": "faq-src-pn-2110",
+      "title": "Patch notes 2.11.0",
+      "url": "https://arcraiders.com/news/store-update-2-11-0",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "faq-src-pn-136",
+      "title": "Patch notes 1.36.0",
+      "url": "https://arcraiders.com/news/live-update-1-36-0",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-07-07"
+    },
+    {
+      "id": "faq-src-pn-115",
+      "title": "Patch notes 1.15.0",
+      "url": "https://arcraiders.com/news/patch-notes-1-15-0",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "faq-src-wiki-getting-started",
+      "title": "ARC Raiders Wiki: Getting Started",
+      "url": "https://arcraiders.wiki/wiki/Getting_Started",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-06-27"
+    },
+    {
+      "id": "faq-src-wiki-loadout",
+      "title": "ARC Raiders Wiki: Loadout",
+      "url": "https://arcraiders.wiki/wiki/Loadout",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-06-21"
+    },
+    {
+      "id": "faq-src-wiki-free-loadout-augment",
+      "title": "ARC Raiders Wiki: Free Loadout Augment",
+      "url": "https://arcraiders.wiki/wiki/Free_Loadout_Augment",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-05-19"
+    },
+    {
+      "id": "faq-src-wiki-experience",
+      "title": "ARC Raiders Wiki: Experience",
+      "url": "https://arcraiders.wiki/wiki/Experience",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-11-16"
+    },
+    {
+      "id": "faq-src-wiki-skills",
+      "title": "ARC Raiders Wiki: Skills",
+      "url": "https://arcraiders.wiki/wiki/Skills",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "faq-src-wiki-extraction-points",
+      "title": "ARC Raiders Wiki: Extraction Points",
+      "url": "https://arcraiders.wiki/wiki/Extraction_Points",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "faq-src-wiki-raider-hatch",
+      "title": "ARC Raiders Wiki: Raider Hatch",
+      "url": "https://arcraiders.wiki/wiki/Raider_Hatch",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-04-12"
+    },
+    {
+      "id": "faq-src-wiki-raider-hatch-key",
+      "title": "ARC Raiders Wiki: Raider Hatch Key",
+      "url": "https://arcraiders.wiki/wiki/Raider_Hatch_Key",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "faq-src-wiki-scrappy",
+      "title": "ARC Raiders Wiki: Scrappy",
+      "url": "https://arcraiders.wiki/wiki/Scrappy",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "faq-src-wiki-blueprints",
+      "title": "ARC Raiders Wiki: Blueprints",
+      "url": "https://arcraiders.wiki/wiki/Blueprints",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "faq-src-wiki-nomadic-envoys",
+      "title": "ARC Raiders Wiki: Nomadic Envoys",
+      "url": "https://arcraiders.wiki/wiki/Nomadic_Envoys",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "faq-src-wiki-settings",
+      "title": "ARC Raiders Wiki: Settings",
+      "url": "https://arcraiders.wiki/wiki/Settings",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-01-15"
+    },
+    {
+      "id": "faq-src-wiki-trinkets",
+      "title": "ARC Raiders Wiki: Trinkets",
+      "url": "https://arcraiders.wiki/wiki/Trinkets",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "faq-src-wiki-currency",
+      "title": "ARC Raiders Wiki: Currency",
+      "url": "https://arcraiders.wiki/wiki/Currency",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-10-10"
+    },
+    {
+      "id": "faq-src-wiki-motor",
+      "title": "ARC Raiders Wiki: Motor",
+      "url": "https://arcraiders.wiki/wiki/Motor",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-01-17"
+    },
+    {
+      "id": "faq-src-wiki-frigate-inductor",
+      "title": "ARC Raiders Wiki: Frigate Inductor",
+      "url": "https://arcraiders.wiki/wiki/Frigate_Inductor",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "faq-src-wiki-maps",
+      "title": "ARC Raiders Wiki: Maps",
+      "url": "https://arcraiders.wiki/wiki/Maps",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "faq-src-wiki-expedition",
+      "title": "ARC Raiders Wiki: Expedition",
+      "url": "https://arcraiders.wiki/wiki/Expedition",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-10-08"
+    },
+    {
+      "id": "faq-src-wiki-outpost",
+      "title": "ARC Raiders Wiki: Outpost",
+      "url": "https://arcraiders.wiki/wiki/Outpost",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "faq-src-wiki-amplified-weapons",
+      "title": "ARC Raiders Wiki: Amplified Weapons",
+      "url": "https://arcraiders.wiki/wiki/Amplified_Weapons",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "faq-src-wiki-trials",
+      "title": "ARC Raiders Wiki: Trials",
+      "url": "https://arcraiders.wiki/wiki/Trials",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "faq-src-wiki-flickering-flames-2026",
+      "title": "ARC Raiders Wiki: Flickering Flames 2026",
+      "url": "https://arcraiders.wiki/wiki/Flickering_Flames_2026",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "faq-src-wiki-speranza",
+      "title": "ARC Raiders Wiki: Speranza",
+      "url": "https://arcraiders.wiki/wiki/Speranza",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-11-19"
+    },
+    {
+      "id": "faq-src-wiki-defibrillator",
+      "title": "ARC Raiders Wiki: Defibrillator",
+      "url": "https://arcraiders.wiki/wiki/Defibrillator",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "faq-src-wiki-projects",
+      "title": "ARC Raiders Wiki: Projects",
+      "url": "https://arcraiders.wiki/wiki/Projects",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "faq-src-wiki-raider-tokens",
+      "title": "ARC Raiders Wiki: Raider Tokens",
+      "url": "https://arcraiders.wiki/wiki/Raider_Tokens",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-11-16"
+    },
+    {
+      "id": "faq-src-wiki-night-raid",
+      "title": "ARC Raiders Wiki: Night Raid",
+      "url": "https://arcraiders.wiki/wiki/Night_Raid",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "faq-src-wiki-cold-snap",
+      "title": "ARC Raiders Wiki: Cold Snap",
+      "url": "https://arcraiders.wiki/wiki/Cold_Snap",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "faq-src-wiki-arc",
+      "title": "ARC Raiders Wiki: ARC",
+      "url": "https://arcraiders.wiki/wiki/ARC",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "faq-src-wiki-workshop",
+      "title": "ARC Raiders Wiki: Workshop",
+      "url": "https://arcraiders.wiki/wiki/Workshop",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "faq-src-wiki-reward-points",
+      "title": "ARC Raiders Wiki: Reward Points",
+      "url": "https://arcraiders.wiki/wiki/Reward_Points",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-10-10"
+    },
+    {
+      "id": "faq-src-wiki-shields",
+      "title": "ARC Raiders Wiki: Shields",
+      "url": "https://arcraiders.wiki/wiki/Shields",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "faq-src-wiki-keys",
+      "title": "ARC Raiders Wiki: Keys",
+      "url": "https://arcraiders.wiki/wiki/Keys",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "faq-src-wiki-practice-range",
+      "title": "ARC Raiders Wiki: Practice Range",
+      "url": "https://arcraiders.wiki/wiki/Practice_Range",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-10-09"
+    },
+    {
+      "id": "faq-src-wiki-photoelectric-cloak",
+      "title": "ARC Raiders Wiki: Photoelectric Cloak",
+      "url": "https://arcraiders.wiki/wiki/Photoelectric_Cloak",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "faq-src-wiki-security-locker",
+      "title": "ARC Raiders Wiki: Security Locker",
+      "url": "https://arcraiders.wiki/wiki/Security_Locker",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-01-31"
+    },
+    {
+      "id": "faq-src-wiki-assorted-seeds",
+      "title": "ARC Raiders Wiki: Assorted Seeds",
+      "url": "https://arcraiders.wiki/wiki/Assorted_Seeds",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "faq-src-wiki-looting-mk-3-safekeeper",
+      "title": "ARC Raiders Wiki: Looting Mk. 3 (Safekeeper)",
+      "url": "https://arcraiders.wiki/wiki/Looting_Mk._3_(Safekeeper)",
+      "kind": "wiki",
+      "author": "arcraiders.wiki editors",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "faq-src-steam",
+      "title": "Steam store page",
+      "url": "https://store.steampowered.com/app/1808500/ARC_Raiders/",
+      "kind": "official",
+      "author": "Embark Studios",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "faq-src-pcg-late",
+      "title": "Arc Raiders' latest update makes late spawns less awful",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/arc-raiders-latest-update-brings-its-best-improvement-yet-making-late-spawns-less-awful/",
+      "kind": "article",
+      "author": "PC Gamer",
+      "date": "2026-03-31"
+    },
+    {
+      "id": "faq-src-deck",
+      "title": "Arc Raiders is now Steam Deck Verified",
+      "url": "https://www.windowscentral.com/gaming/good-news-arc-raiders-is-now-steam-deck-verified-after-the-proton-10-release",
+      "kind": "article",
+      "author": "Windows Central",
+      "date": "2025-11-21"
+    },
+    {
+      "id": "faq-src-proton",
+      "title": "Valve update Proton Hotfix for ARC Raiders",
+      "url": "https://www.gamingonlinux.com/2026/06/valve-update-proton-hotfix-for-arc-raiders-compatibility-on-linux-steamos/",
+      "kind": "article",
+      "author": "GamingOnLinux",
+      "date": "2026-06-18"
+    },
+    {
+      "id": "faq-src-crash-loot",
+      "title": "What happens to loot after a crash (fan site)",
+      "url": "https://arcstatus.com/arc-raiders-crash-loot",
+      "kind": "community",
+      "author": "arcstatus.com",
+      "date": null
+    },
+    {
+      "id": "faq-src-steam-ceasefire-kill",
+      "title": "Steam discussion: killed in Ceasefire",
+      "url": "https://steamcommunity.com/app/1808500/discussions/0/743820933934977346/",
+      "kind": "community",
+      "author": "Steam players",
+      "date": null
+    },
+    {
+      "id": "faq-src-steam-research",
+      "title": "Steam discussion: research page shows placeholder text",
+      "url": "https://steamcommunity.com/app/1808500/discussions/0/743820756921676098/",
+      "kind": "community",
+      "author": "Steam players",
+      "date": null
+    },
+    {
+      "id": "faq-src-steam-research2",
+      "title": "Steam discussion: research page restart and reinstall reports",
+      "url": "https://steamcommunity.com/app/1808500/discussions/0/567053171230259485/",
+      "kind": "community",
+      "author": "Steam players",
+      "date": null
+    },
+    {
+      "id": "faq-src-steam-research3",
+      "title": "Steam discussion: research page workaround",
+      "url": "https://steamcommunity.com/app/1808500/discussions/0/743820496266855076/",
+      "kind": "community",
+      "author": "Steam players",
+      "date": null
+    },
+    {
+      "id": "faq-src-steam-matriarch",
+      "title": "Steam discussion: Matriarch kill credit",
+      "url": "https://steamcommunity.com/app/1808500/discussions/0/743820756921751668/",
+      "kind": "community",
+      "author": "Steam players",
+      "date": null
+    },
+    {
+      "id": "faq-src-steam-crosshair",
+      "title": "Steam discussion: Crosshair X",
+      "url": "https://steamcommunity.com/app/1808500/discussions/0/564785528365642890/",
+      "kind": "community",
+      "author": "Steam players",
+      "date": null
+    },
+    {
+      "id": "faq-src-steam-ahk",
+      "title": "Steam discussion: AutoHotkey",
+      "url": "https://steamcommunity.com/app/1808500/discussions/0/743820933934989774/",
+      "kind": "community",
+      "author": "Steam players",
+      "date": null
+    },
+    {
+      "id": "faq-src-steam-family",
+      "title": "Steam discussion: Family Sharing error ARAU0387",
+      "url": "https://steamcommunity.com/app/1808500/discussions/0/652621963510006016/",
+      "kind": "community",
+      "author": "Steam players",
+      "date": null
+    },
+    {
+      "id": "faq-src-steam-wefall",
+      "title": "Steam discussion: When Everything Falls photo step",
+      "url": "https://steamcommunity.com/app/1808500/discussions/0/581684714275866870/",
+      "kind": "community",
+      "author": "Steam players",
+      "date": null
+    },
+    {
+      "id": "faq-src-xbox-wire",
+      "title": "Xbox Wire: ARC Raiders on Game Pass",
+      "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/",
+      "kind": "official",
+      "author": "Aleksander Grøndal, Embark Studios",
+      "date": "2026-12-03"
+    }
+  ],
+  "faq": [
+    {
+      "id": "faq-lose-on-death",
+      "topic": "getting-started",
+      "question": "What do I lose when I die?",
+      "answer": "Everything you carried except what is in your safe pocket. You still keep the XP you earned in that raid, so a failed raid is not wasted time.",
+      "sources": [
+        "faq-src-wiki-getting-started",
+        "faq-src-wiki-loadout",
+        "faq-src-wiki-experience"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-raid-length",
+      "topic": "getting-started",
+      "question": "How long is a raid?",
+      "answer": "30 minutes on most raids, 35 during ARC Frigate, and 40 during the Hidden Bunker and Locked Gate conditions. You can be placed in a raid that has already started, so your own clock may be shorter.",
+      "sources": [
+        "faq-src-wiki-maps"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-late-spawn",
+      "topic": "getting-started",
+      "question": "Why did I join a raid that was already half over?",
+      "answer": "The game fills raids that are in progress. Since patch 1.22.0 (March 31, 2026), going in with your own gear instead of a free loadout makes a fresh raid more likely, but it does not guarantee one.",
+      "sources": [
+        "faq-src-pn-122",
+        "faq-src-pcg-late"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-free-loadout",
+      "topic": "getting-started",
+      "question": "Is a free loadout worth using, and is there a limit?",
+      "answer": "Yes, and you can use one every raid. It gives you basic gear at no cost, with 14 backpack slots and a weight limit of 35. The catch is that it has no safe pocket, so you lose everything if you die. Some conditions, such as Night Raid, do not allow free loadouts.",
+      "sources": [
+        "faq-src-wiki-free-loadout-augment",
+        "faq-src-wiki-loadout",
+        "faq-src-wiki-night-raid"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-free-augment-trade",
+      "topic": "getting-started",
+      "question": "What do I do with the free loadout augment after I extract?",
+      "answer": "Trade it to Lance for a Mk. 1 augment. You need free stash space to do it.",
+      "sources": [
+        "faq-src-wiki-free-loadout-augment"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-no-loadout",
+      "topic": "getting-started",
+      "question": "Can I go in with nothing at all?",
+      "answer": "Yes. The wiki lists 10 slots and 1 safe pocket for a raider with no augment, so an empty run protects one item, which a free loadout does not. This was written before 2.0, so check the slot count in your loadout screen.",
+      "sources": [
+        "faq-src-wiki-getting-started"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-practice-range",
+      "topic": "getting-started",
+      "question": "Where can I test guns without risk?",
+      "answer": "In the Practice Range. Ammo and durability you spend there are given back when you leave, and items you pick up there do not come home with you. It unlocks after 4 rounds.",
+      "sources": [
+        "faq-src-wiki-practice-range",
+        "faq-src-wiki-maps"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-worth-late",
+      "topic": "getting-started",
+      "question": "Is it too late to start, since everyone else is ahead?",
+      "answer": "No. Matchmaking looks mainly at how you play, and your gear is not part of it, so you can meet veterans, but bringing cheap gear is not punished. The game also joined Xbox Game Pass on December 3, 2026.",
+      "sources": [
+        "faq-src-mm-notes",
+        "faq-src-gamepass"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-wipe",
+      "topic": "getting-started",
+      "question": "Will the game wipe my progress?",
+      "answer": "There is no forced wipe. The Expedition is an optional reset that you choose, and the next one is paused until early 2027.",
+      "sources": [
+        "faq-src-exp5",
+        "faq-src-wiki-expedition"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-gamepass",
+      "topic": "getting-started",
+      "question": "Is ARC Raiders on Game Pass?",
+      "answer": "Yes, since December 3, 2026. Ultimate, Premium and PC Game Pass include it; Essential does not. The Deluxe upgrade needs the base game, and your progress stays on your Embark ID if you buy the game later.",
+      "sources": [
+        "faq-src-gamepass",
+        "faq-src-xbox-wire"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-price",
+      "topic": "getting-started",
+      "question": "How much does it cost on Steam?",
+      "answer": "$39.99 at full price. The Steam page we read on December 18, 2026 showed it 50% off at $19.99 until January 4.",
+      "sources": [
+        "faq-src-steam"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-embark-id",
+      "topic": "getting-started",
+      "question": "Do I need an Embark account?",
+      "answer": "Yes, an Embark ID is required. It holds your progress and lets you carry it between Steam, PlayStation and Xbox. Things bought with real money stay on the platform where you bought them.",
+      "sources": [
+        "faq-src-embark-id",
+        "faq-src-manage-id"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-unlink",
+      "topic": "getting-started",
+      "question": "Can I unlink my Steam, Xbox or PlayStation account?",
+      "answer": "You can unlink any platform except the first one you linked. Only Embark Support can remove that one, if you ask them. You also cannot unlink the platform you are signed in with at that moment.",
+      "sources": [
+        "faq-src-manage-id"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-change-name",
+      "topic": "getting-started",
+      "question": "Can I change my name?",
+      "answer": "Yes, once every 30 days.",
+      "sources": [
+        "faq-src-display-name"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-aggression-mm",
+      "topic": "pvp",
+      "question": "Is there really aggression-based matchmaking?",
+      "answer": "Yes, but it is a sliding scale, not friendly lobbies and hostile lobbies. You are more likely to meet players who act like you, and that is never guaranteed.",
+      "sources": [
+        "faq-src-mm-notes"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-one-kill",
+      "topic": "pvp",
+      "question": "Does shooting one player put me in aggressive lobbies?",
+      "answer": "No. One shot or one kill does not flip your matchmaking. It moves gradually with how you play over time.",
+      "sources": [
+        "faq-src-mm-notes"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-gear-mm",
+      "topic": "pvp",
+      "question": "Does better gear put me against better players?",
+      "answer": "No. Embark says your loadout does not affect matchmaking.",
+      "sources": [
+        "faq-src-mm-notes"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-loot-bodies",
+      "topic": "pvp",
+      "question": "Does looting dead players make my lobbies worse?",
+      "answer": "No. Embark lists this as something that does not count.",
+      "sources": [
+        "faq-src-mm-notes"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-survey",
+      "topic": "pvp",
+      "question": "Does the survey after a raid change my matchmaking?",
+      "answer": "No, the answers are not used for matchmaking.",
+      "sources": [
+        "faq-src-mm-notes"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-patch-reset",
+      "topic": "pvp",
+      "question": "Does matchmaking reset on patch day?",
+      "answer": "No. The first minutes after an update can feel rough because few players are online and the game has less choice.",
+      "sources": [
+        "faq-src-mm-notes"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-self-defense",
+      "topic": "pvp",
+      "question": "Does shooting back count against me?",
+      "answer": "It was changed to count for nothing in a test that began with patch 1.39.0 (July 28, 2026). In that test, the first squad to do damage started the fight, and joining a fight that is already going counts as starting one. We found no later note saying whether the test ended.",
+      "sources": [
+        "faq-src-pn-139"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-mm-per-squad-size",
+      "topic": "pvp",
+      "question": "Do my squad fights affect my solo lobbies?",
+      "answer": "No, not since patch 1.36.0 (July 7, 2026). Solo, duo and trio play are tracked separately.",
+      "sources": [
+        "faq-src-pn-136"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-squad-average",
+      "topic": "pvp",
+      "question": "Does my aggressive friend ruin my matchmaking?",
+      "answer": "They count, but no more than you do. Every member of a squad has equal weight.",
+      "sources": [
+        "faq-src-mm-notes"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-crossplay-friendly",
+      "topic": "pvp",
+      "question": "Does turning off crossplay give friendlier lobbies?",
+      "answer": "No. Embark says it does not change how friendly your matches are. It can make queues longer, because fewer players are available.",
+      "sources": [
+        "faq-src-mm-notes",
+        "faq-src-fix-matchmaking"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-solo-vs-squads",
+      "topic": "solo",
+      "question": "Will I be matched against full squads when I play solo?",
+      "answer": "Usually not, because the game tries to match equal squad sizes, but that is a priority and not a promise. The exception is Ceasefire, which mixes solos, duos and trios and turns off damage between players. The old Solo vs Squads option was removed in 2.0 (October 8, 2026).",
+      "sources": [
+        "faq-src-mm-notes",
+        "faq-src-ceasefire",
+        "faq-src-pn-20"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-gear-fear",
+      "topic": "solo",
+      "question": "I am scared to lose my good gear. What should I do?",
+      "answer": "Use cheap or free loadouts until dying stops hurting. Free loadouts have no limit, you keep raid XP when you die, and your gear does not affect matchmaking. Ceasefire is also a way to learn a map without players shooting you.",
+      "sources": [
+        "faq-src-wiki-loadout",
+        "faq-src-wiki-experience",
+        "faq-src-mm-notes",
+        "faq-src-ceasefire"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-pve-mode",
+      "topic": "pvp",
+      "question": "Is there a PvE mode?",
+      "answer": "Not a separate mode, but there is a map condition called Ceasefire, added in 2.9.0 (December 8, 2026). Players cannot damage each other in it, and at least one map always has it.",
+      "sources": [
+        "faq-src-ceasefire",
+        "faq-src-pn-290"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-ceasefire-progress",
+      "topic": "quests",
+      "question": "Does progress in Ceasefire count?",
+      "answer": "Yes. Embark says progression is not split between Ceasefire and normal raids.",
+      "sources": [
+        "faq-src-ceasefire"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-ceasefire-loot",
+      "topic": "looting",
+      "question": "Is loot worse in Ceasefire?",
+      "answer": "Slightly. The very rarest drops are replaced with more items one tier lower. Embark says a typical raid pays about the same as a friendly normal raid. Expect tougher ARC and other players racing you to the same loot.",
+      "sources": [
+        "faq-src-ceasefire",
+        "faq-src-pn-290"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-ceasefire-killed",
+      "topic": "pvp",
+      "question": "Why was I killed by a player in Ceasefire?",
+      "answer": "We cannot say for certain. Players on Steam guess that the raid was not a Ceasefire one, because you must pick the Ceasefire condition itself and not just a map that has it. Nobody has proved it. Look for the condition on the map screen before you queue.",
+      "sources": [
+        "faq-src-ceasefire",
+        "faq-src-steam-ceasefire-kill"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-ceasefire-block",
+      "topic": "pvp",
+      "question": "Can players still grief me in Ceasefire?",
+      "answer": "They can still take loot first, but they cannot damage you. Bull Rush does not affect players there, and you can push past someone who blocks a doorway.",
+      "sources": [
+        "faq-src-ceasefire"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-extract-shutdown",
+      "topic": "extraction",
+      "question": "Can I still leave if the extraction is about to shut down?",
+      "answer": "Yes, if you start it in time. An extraction terminal used just before the shutdown still works.",
+      "sources": [
+        "faq-src-wiki-extraction-points"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-downed-extract",
+      "topic": "extraction",
+      "question": "Can I extract while I am knocked down?",
+      "answer": "Yes. A downed raider can crawl to an extraction terminal and use it, and can also use hatches. Since 2.0 you can open your map while downed, too.",
+      "sources": [
+        "faq-src-wiki-extraction-points",
+        "faq-src-pn-20"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-hatch-key",
+      "topic": "extraction",
+      "question": "How do I get a Raider Hatch Key?",
+      "answer": "Buy one from Shani for 9,000 coins, at most 2 a day, or craft one at Utility Station 2 with 1 Advanced Electrical Components and 3 Sensors.",
+      "sources": [
+        "faq-src-wiki-raider-hatch-key"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-hatch-open",
+      "topic": "extraction",
+      "question": "How long does a Raider Hatch stay open?",
+      "answer": "Only about 10 to 15 seconds, so be next to it with your squad ready before you use the key. The key is used up.",
+      "sources": [
+        "faq-src-wiki-raider-hatch",
+        "faq-src-wiki-keys"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-night-exits",
+      "topic": "extraction",
+      "question": "Why can't I find a hatch at night?",
+      "answer": "Night Raid has none. Neither do some other big conditions, such as Electromagnetic Storm, Hidden Bunker, Locked Gate and ARC Frigate, and Pendola Pass has no hatches at all. Night Raid also has fewer working exits, so plan your way out before you loot.",
+      "sources": [
+        "faq-src-wiki-night-raid",
+        "faq-src-wiki-maps",
+        "faq-src-wiki-extraction-points"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-gondolas",
+      "topic": "extraction",
+      "question": "Do the gondolas on Pendola Pass close during the raid?",
+      "answer": "No. The wiki says they stay active for the whole round, unlike extractions with a shutdown timer.",
+      "sources": [
+        "faq-src-wiki-extraction-points"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-disconnect",
+      "topic": "extraction",
+      "question": "Do I lose my gear if I crash or disconnect?",
+      "answer": "Not always, because the game lets you reconnect. Restart it straight away. Patch 1.15.0 (February 10, 2026) improved cases where reconnecting failed. A fan site gives a window of 3 to 5 minutes, but it names no source, so treat that as a guess.",
+      "sources": [
+        "faq-src-pn-115",
+        "faq-src-crash-loot"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-shield-charge",
+      "topic": "combat",
+      "question": "Is a nearly empty shield still useful?",
+      "answer": "Yes. A shield with any charge left gives its full damage reduction. It stops helping only when the charge is gone.",
+      "sources": [
+        "faq-src-wiki-shields"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-shield-types",
+      "topic": "combat",
+      "question": "What is the difference between light, medium and heavy shields?",
+      "answer": "Light has 40 charge and blocks 40% of damage. Medium has 70 charge and blocks 42.5%. Heavy now has 90 charge but slows you by 10%. The wiki's shield page still shows old Heavy numbers (80 charge, 15% slow), from before the 2.0 and 2.3.0 changes.",
+      "sources": [
+        "faq-src-pn-230",
+        "faq-src-pn-20",
+        "faq-src-wiki-shields"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-defib",
+      "topic": "combat",
+      "question": "Can I revive a stranger?",
+      "answer": "Yes. A Defibrillator works on any downed raider and brings them back with 50 health after 1.5 seconds. Lance sells it for 3,000 coins. Patch 2.6.0 (November 17, 2026) stopped people being knocked out again the instant they were revived.",
+      "sources": [
+        "faq-src-wiki-defibrillator",
+        "faq-src-pn-260"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-encumbered",
+      "topic": "combat",
+      "question": "Why can't I sprint or jump?",
+      "answer": "You are probably carrying far too much. Since 1.45.0 (September 8, 2026), severe over-encumbrance leaves you able only to walk. Drop something heavy.",
+      "sources": [
+        "faq-src-pn-145"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-arc-lights",
+      "topic": "arc-enemies",
+      "question": "What do the colors on ARC machines mean?",
+      "answer": "Blue means it has not noticed anything, yellow means it is suspicious, and red means it is attacking. Get out of sight on yellow.",
+      "sources": [
+        "faq-src-wiki-arc"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-arc-downed",
+      "topic": "arc-enemies",
+      "question": "Will ARC keep shooting me when I am down?",
+      "answer": "Sources disagree, so assume it can. The wiki's starter page (June 2026) says ARC ignores downed raiders. Embark's note on the October PvE test said ARC could target them again after 8 seconds. We could not confirm how 2.11.0 behaves in normal raids.",
+      "sources": [
+        "faq-src-pve-test",
+        "faq-src-wiki-getting-started"
+      ],
+      "checked": "disputed"
+    },
+    {
+      "id": "faq-boss-credit",
+      "topic": "arc-enemies",
+      "question": "Why did I get no credit for the Matriarch kill?",
+      "answer": "Players say only the raider who lands the final hit gets credit for some kill objectives. That comes from one Steam discussion and Embark has not confirmed it.",
+      "sources": [
+        "faq-src-steam-matriarch"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-cloak",
+      "topic": "stealth",
+      "question": "Does the Photoelectric Cloak hide me from players?",
+      "answer": "It is made to hide you from ARC, not players. ARC loses sight of you even in the middle of a fight, but you can only walk slowly. Carrying two does not help, because they share one energy bar.",
+      "sources": [
+        "faq-src-wiki-photoelectric-cloak"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-safe-pocket-gun",
+      "topic": "looting",
+      "question": "Can I put a gun in my safe pocket?",
+      "answer": "Not normally. The Looting Mk. 3 (Safekeeper) augment has a safe pocket that takes any item, weapons included.",
+      "sources": [
+        "faq-src-wiki-looting-mk-3-safekeeper"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-trinkets",
+      "topic": "looting",
+      "question": "What are trinkets for?",
+      "answer": "Mostly for selling, but check first. Some are needed for upgrades or projects. For example, one of Scrappy's upgrades takes a Cat Bed. Sell only the ones nothing you are working on asks for.",
+      "sources": [
+        "faq-src-wiki-trinkets",
+        "faq-src-wiki-scrappy"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-keys-once",
+      "topic": "looting",
+      "question": "Can I use a key more than once?",
+      "answer": "No. Keys are used up when you open the door. Each one names its map and location, so save it until you are going there.",
+      "sources": [
+        "faq-src-wiki-keys"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-security-locker",
+      "topic": "looting",
+      "question": "Why can't I open a Security Locker?",
+      "answer": "You need the Security Breach skill, near the end of the Conditioning branch. It needs at least 30 points in that branch. Without it, those lockers stay shut.",
+      "sources": [
+        "faq-src-wiki-security-locker",
+        "faq-src-wiki-skills"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-motors",
+      "topic": "looting",
+      "question": "Where do I find Motors?",
+      "answer": "Try the Water Treatment area on Dam Battlegrounds, and look under car hoods. You need 3 for Refiner level 3. The location notes date from January 2026.",
+      "sources": [
+        "faq-src-wiki-motor"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-seeds",
+      "topic": "looting",
+      "question": "What are Assorted Seeds for?",
+      "answer": "They are the currency for trading with Celeste. Find them in places like fridges, lockers and wicker baskets, or get them by recycling most nature items.",
+      "sources": [
+        "faq-src-wiki-assorted-seeds"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-scrappy-how",
+      "topic": "looting",
+      "question": "How do I get more from Scrappy?",
+      "answer": "Stay in the raid. Scrappy collects only while you are topside, starts after 1 minute and reaches the most at 15 minutes. It fills up after 5 rounds, so collect often.",
+      "sources": [
+        "faq-src-wiki-scrappy"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-scrappy-death",
+      "topic": "looting",
+      "question": "Does Scrappy still give me items if I die?",
+      "answer": "Yes, and more than if you extract. At level 1, a raid over 15 minutes gives 12 of each resource when you do not make it out, against 6 when you do.",
+      "sources": [
+        "faq-src-wiki-scrappy"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-blueprints",
+      "topic": "crafting",
+      "question": "Do I keep a blueprint after I learn it?",
+      "answer": "No, learning it uses it up. After that you can craft the item for good, so you can sell extra copies.",
+      "sources": [
+        "faq-src-wiki-blueprints"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-rare-blueprints",
+      "topic": "crafting",
+      "question": "Why can't I find the best blueprints?",
+      "answer": "Some only drop during major map conditions. The wiki lists Bobcat, Tempest, Dolabra, Vulcano, Jupiter and Equalizer. Normal raids will not give you those.",
+      "sources": [
+        "faq-src-wiki-blueprints"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-frigate-inductor",
+      "topic": "crafting",
+      "question": "Where do I get a Frigate Inductor?",
+      "answer": "Only from the ARC Frigate. You need 1 for Research Station level 4.",
+      "sources": [
+        "faq-src-wiki-frigate-inductor"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-amplified",
+      "topic": "crafting",
+      "question": "How do I make amplified weapons, and can I undo it?",
+      "answer": "You need Research Station 4 and Gunsmith 4. It cannot be undone: an amplification stays on the weapon.",
+      "sources": [
+        "faq-src-wiki-amplified-weapons"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-workbench-start",
+      "topic": "crafting",
+      "question": "What can I craft at the very start?",
+      "answer": "The Workbench opens after 1 round. It makes basics such as the Ferro, Hairpin, Kettle and Stitcher, a Light Shield, bandages, Shield Rechargers and ammo.",
+      "sources": [
+        "faq-src-wiki-workshop"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-max-level",
+      "topic": "skills",
+      "question": "What is the max level?",
+      "answer": "75, which takes 2,816,000 XP in total. The early part is far quicker: level 10 takes 124,000 and level 20 takes 354,000.",
+      "sources": [
+        "faq-src-wiki-experience"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-xp",
+      "topic": "skills",
+      "question": "How do I level up fast?",
+      "answer": "Stay alive topside and search things. You get XP for searching, for damage, for time topside (3 XP a second), for extracting and, since 2.0, for quests. Guides that say quests give no XP are out of date.",
+      "sources": [
+        "faq-src-wiki-experience",
+        "faq-src-pn-20"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-skill-reset",
+      "topic": "skills",
+      "question": "Can I reset my skills?",
+      "answer": "Yes, but only the whole tree, at 2,000 coins for each point. You cannot take back a single point.",
+      "sources": [
+        "faq-src-wiki-skills"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-skill-total",
+      "topic": "skills",
+      "question": "Can I unlock every skill?",
+      "answer": "No. The wiki counts 76 points from leveling, plus up to 15 from Expeditions. Deeper skills also need 10, 30 or 40 points already spent in the same branch.",
+      "sources": [
+        "faq-src-wiki-skills"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-trials-unlock",
+      "topic": "quests",
+      "question": "When do Trials unlock?",
+      "answer": "At level 15. Trials Season 6 runs from October 8, 2026 to January 12, 2027.",
+      "sources": [
+        "faq-src-trials6",
+        "faq-src-wiki-trials"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-envoy",
+      "topic": "quests",
+      "question": "Why can't I see the Envoy's offers?",
+      "answer": "You need to be level 25. In 2.11.0 there is also a known issue where players below 25 cannot see the calendar offers. The daily deals run December 14 to 25, 2026.",
+      "sources": [
+        "faq-src-pn-2110",
+        "faq-src-wiki-nomadic-envoys"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-projects-unlock",
+      "topic": "quests",
+      "question": "When do projects unlock?",
+      "answer": "Sources differ. The 1.39.0 notes (July 28, 2026) say after 5 rounds, while the wiki says level 20. Level 20 is right for the Expedition, so other projects probably open sooner.",
+      "sources": [
+        "faq-src-pn-139",
+        "faq-src-wiki-projects"
+      ],
+      "checked": "disputed"
+    },
+    {
+      "id": "faq-wefall-photo",
+      "topic": "quests",
+      "question": "Why won't the photo in When Everything Falls work?",
+      "answer": "Probably a bug. The 2.9.0 notes (December 8, 2026) say two things: the quest should work now, and, under known issues, the photo of the Launch Towers still does not register for some players. If yours fails on the current version, you are likely one of them.",
+      "sources": [
+        "faq-src-pn-290",
+        "faq-src-steam-wefall"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-research-placeholder",
+      "topic": "quests",
+      "question": "Why does my research page show {0} and {1}?",
+      "answer": "It is a bug that several players have reported, and we found no confirmed fix. For one player it went away after a restart, but others say restarting, repairing or reinstalling did not help. Restart once, then report it to Embark Support. One player posted a workaround that deletes game folders, but nobody has confirmed that it works, so we do not recommend it.",
+      "sources": [
+        "faq-src-steam-research",
+        "faq-src-steam-research2",
+        "faq-src-steam-research3"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-outpost-walk",
+      "topic": "quests",
+      "question": "Can I walk around my Outpost?",
+      "answer": "No. You see it and upgrade it, but you cannot walk around inside it.",
+      "sources": [
+        "faq-src-wiki-outpost"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-stash-cost",
+      "topic": "economy",
+      "question": "How much does more stash space cost?",
+      "answer": "You start with 64 slots. The steps are: 88 for 5,000 coins, 112 for 10,000, 136 for 15,000, 160 for 25,000, 184 for 40,000, 208 for 60,000, 232 for 90,000, 256 for 130,000, 280 for 300,000, 304 for 750,000 and 328 for 1,500,000. The first few are cheap, and the whole set costs 2,925,000.",
+      "sources": [
+        "faq-src-wiki-speranza"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-cred",
+      "topic": "economy",
+      "question": "What happened to Cred?",
+      "answer": "It was removed with 2.0 on October 8, 2026. Reward Points replaced it, and they go to the pass you have active.",
+      "sources": [
+        "faq-src-wiki-currency",
+        "faq-src-wiki-reward-points"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-pay-to-win",
+      "topic": "economy",
+      "question": "Is the game pay to win?",
+      "answer": "The premium reward pass holds no gameplay items. The weapons and gadgets are on its free track, and Raider Tokens buy cosmetics.",
+      "sources": [
+        "faq-src-ft-pass",
+        "faq-src-wiki-raider-tokens"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-pass-value",
+      "topic": "economy",
+      "question": "Does the premium pass pay for itself?",
+      "answer": "The Frozen Trail one does if you finish it. It costs 1,150 Raider Tokens and gives 1,150 back.",
+      "sources": [
+        "faq-src-ft-pass"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-pass-expire",
+      "topic": "economy",
+      "question": "Do reward passes expire?",
+      "answer": "Frozen Trail and the Legacy passes do not. The free Flickering Flames pass ends December 28, 2026. Embark says its project runs until December 28 too, but the wiki says December 27, so finish it by the 27th to be safe. The premium Flickering Flames pass has no end date once you own it.",
+      "sources": [
+        "faq-src-ft-pass",
+        "faq-src-pass29",
+        "faq-src-xbox-wire",
+        "faq-src-wiki-flickering-flames-2026"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-expedition",
+      "topic": "economy",
+      "question": "Should I do the Expedition?",
+      "answer": "You do not need to decide yet. It is paused until early 2027 and always optional. You must be level 20, and you give up things like your levels and items for permanent account bonuses. Since 1.45.0 (September 8, 2026) you keep your quests unless you choose to reset them.",
+      "sources": [
+        "faq-src-exp5",
+        "faq-src-pn-145",
+        "faq-src-wiki-expedition"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-map-unlocks",
+      "topic": "maps",
+      "question": "How do I unlock more maps?",
+      "answer": "By playing rounds. Dam Battlegrounds is open from the start. Buried City opens after 8 (its own wiki page says 6), Spaceport after 12, Blue Gate after 18, Riven Tides after 20, Stella Montis after 24 and Pendola Pass after 25.",
+      "sources": [
+        "faq-src-wiki-maps"
+      ],
+      "checked": "disputed"
+    },
+    {
+      "id": "faq-conditions-gray",
+      "topic": "maps",
+      "question": "Why are map conditions grayed out?",
+      "answer": "Your device clock may be wrong. Embark's first fix is to sync it in your system settings. Also check that you have unlocked the map.",
+      "sources": [
+        "faq-src-clock",
+        "faq-src-fix-matchmaking"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-conditions-region",
+      "topic": "maps",
+      "question": "Why does my friend see different map conditions?",
+      "answer": "Conditions have followed a schedule for each region since 1.42.0 (August 18, 2026). Since 2.9.0 the game also shows what is coming in the next hour.",
+      "sources": [
+        "faq-src-pn-142",
+        "faq-src-pn-290"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-cold-snap",
+      "topic": "maps",
+      "question": "How do I stop freezing in Cold Snap?",
+      "answer": "Get out of the cold and warm up. The developers' own tip (December 2025) is that being on fire is the quickest way to warm up.",
+      "sources": [
+        "faq-src-winter-tips",
+        "faq-src-wiki-cold-snap"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-squad-size",
+      "topic": "squad",
+      "question": "How many people can be in a squad?",
+      "answer": "Three. The game matches solos, duos and trios.",
+      "sources": [
+        "faq-src-mm-notes"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-queue-teaming",
+      "topic": "squad",
+      "question": "Can I be banned for teaming up with strangers?",
+      "answer": "Not for making friends in the raid. Teaming with people you meet through proximity chat is allowed. Groups that queue together on purpose to end up in the same raid are different: Embark works to keep them apart.",
+      "sources": [
+        "faq-src-ac-update"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-crossplay-queue",
+      "topic": "squad",
+      "question": "Why can't my squad find a match?",
+      "answer": "Check everyone's settings. The strictest setting in the party applies to all of you, so one person with crossplay off slows the queue. Also set Server to Automatic under gear icon, Gameplay, and sync your clocks.",
+      "sources": [
+        "faq-src-fix-matchmaking",
+        "faq-src-clock"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-crossplay-party",
+      "topic": "squad",
+      "question": "Did they fix crossplay for three-person squads?",
+      "answer": "Yes, patch 2.9.0 (December 8, 2026) fixed a crossplay problem with three-person parties. Update every player's game first.",
+      "sources": [
+        "faq-src-pn-290"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-fov",
+      "topic": "settings",
+      "question": "What is the highest field of view?",
+      "answer": "80. The slider goes from 60 to 80 and starts at 70. These figures date from January 2026.",
+      "sources": [
+        "faq-src-wiki-settings"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-crashing",
+      "topic": "settings",
+      "question": "What should I try if the game keeps crashing on PC?",
+      "answer": "Embark's suggestions include updating your graphics driver, turning off Raider Voice (Beta), verifying the game files, and closing overlays. You can try them in any order. If you have a 13th or 14th generation Intel CPU, update your motherboard BIOS too. That may stop the known instability from developing, but Embark does not promise that it fixes a PC that already crashes.",
+      "sources": [
+        "faq-src-fix-crash",
+        "faq-src-cpu"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-run-admin",
+      "topic": "settings",
+      "question": "Should I run the game as administrator?",
+      "answer": "No, if you get exit code 0 or 0x1. Embark's newest crash page (September 30, 2026) says to turn that option off. Its older loading page and many forum posts say to turn it on, so start with the newer advice.",
+      "sources": [
+        "faq-src-fix-crash",
+        "faq-src-fix-loading"
+      ],
+      "checked": "disputed"
+    },
+    {
+      "id": "faq-error-0x3",
+      "topic": "settings",
+      "question": "How do I fix crash code 0x3?",
+      "answer": "Embark's fix is to delete the file Cerebro.dll from the game folder, then verify the game files so a clean copy downloads.",
+      "sources": [
+        "faq-src-fix-crash"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-error-30005",
+      "topic": "settings",
+      "question": "How do I fix error 30005 or the maximum instances message?",
+      "answer": "Restart your PC. For the maximum instances message, you can first end the leftover game process in Task Manager.",
+      "sources": [
+        "faq-src-fix-crash",
+        "faq-src-fix-loading"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-black-screen",
+      "topic": "settings",
+      "question": "Why do I get a black screen at launch?",
+      "answer": "Your antivirus may be blocking Easy Anti-Cheat. Embark suggests allowing it in your antivirus, then reinstalling the game if that does not help.",
+      "sources": [
+        "faq-src-fix-loading",
+        "faq-src-fix-crash"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-voice-pc",
+      "topic": "settings",
+      "question": "Why can't people hear me on PC?",
+      "answer": "Check that Windows lets the game use your microphone, that the right input device is chosen in the game, and whether you are on push-to-talk or open mic.",
+      "sources": [
+        "faq-src-fix-voice-pc"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-voice-console",
+      "topic": "settings",
+      "question": "Why does voice chat not work on console?",
+      "answer": "On PlayStation 5, make sure Mute Game Voice Chat is off. On Xbox, switch from party chat to game chat.",
+      "sources": [
+        "faq-src-fix-voice-console"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-audio-console",
+      "topic": "settings",
+      "question": "Why does the sound seem wrong on my console?",
+      "answer": "Turn off 3D Audio on PlayStation 5, or Dolby on Xbox, and test again. That is Embark's own suggestion.",
+      "sources": [
+        "faq-src-fix-audio-console"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-specs",
+      "topic": "settings",
+      "question": "Can my PC run it?",
+      "answer": "Minimum: 64-bit Windows 10, Core i5-6600K or Ryzen 5 1600, 12 GB of memory, and a GTX 1050 Ti, RX 580 or Arc A380. Recommended: Core i5-9600K or Ryzen 5 3600, 16 GB, and an RTX 2070, RX 5700 XT or Arc B570.",
+      "sources": [
+        "faq-src-steam"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-steam-deck",
+      "topic": "settings",
+      "question": "Does it work on Steam Deck and Linux?",
+      "answer": "Yes. It has been Steam Deck Verified since November 2025. New anti-cheat broke it for many Linux players in June 2026, and Valve fixed that with the Proton Hotfix version, which became the default. If it will not start, update Proton Hotfix. We did not find a newer check.",
+      "sources": [
+        "faq-src-deck",
+        "faq-src-proton"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-family-share-error",
+      "topic": "settings",
+      "question": "Why do I get error ARAU0387 with Steam Family Sharing?",
+      "answer": "Players report it when the owner and a friend play on the shared copy at the same time. It disconnects both of them, and it is not a ban. We found no official explanation or reliable fix. Playing at different times, or each owning a copy, avoids sharing one license.",
+      "sources": [
+        "faq-src-steam-family"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-overlays",
+      "topic": "settings",
+      "question": "Can I be banned for using an overlay or helper app?",
+      "answer": "It depends on the app. Embark allows overlays only if they do not interfere with the game or give an unfair advantage. It publishes no approved list and says not to use a program you are unsure about, or to ask Support. That applies to ShotCaller too.",
+      "sources": [
+        "faq-src-anticheat-faq"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-crosshair-app",
+      "topic": "settings",
+      "question": "Can I use Crosshair X or AutoHotkey?",
+      "answer": "Safest answer: do not. Players reported in June 2026 that Crosshair X was blocked, and we found no official ruling on AutoHotkey. Embark's rule is to skip anything you are unsure of.",
+      "sources": [
+        "faq-src-anticheat-faq",
+        "faq-src-steam-crosshair",
+        "faq-src-steam-ahk"
+      ],
+      "checked": "single-source"
+    },
+    {
+      "id": "faq-streaming",
+      "topic": "settings",
+      "question": "How do I stop stream snipers?",
+      "answer": "Turn on Matchmaking Privacy, under General, Streaming, before you queue. It adds a random delay to your matchmaking and makes the server information on your screen harder to use. In a party, only the leader's setting counts. It makes you harder to follow, but does not guarantee it.",
+      "sources": [
+        "faq-src-streamer"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-anticheat",
+      "topic": "pvp",
+      "question": "What anti-cheat does it use?",
+      "answer": "Kernel-level anti-cheat, with Denuvo Anti-Cheat and Anybrain named by Embark. You cannot play in a virtual machine. Denuvo Anti-Cheat has to be removed separately after you uninstall the game.",
+      "sources": [
+        "faq-src-ac-update",
+        "faq-src-fairplay",
+        "faq-src-anticheat-faq",
+        "faq-src-steam"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-cheater-loot",
+      "topic": "pvp",
+      "question": "Do I get my gear back if a cheater kills me?",
+      "answer": "Sometimes, and it is automatic. If Embark confirms the cheater, items are sent to your in-game inbox. Keep stash space free. Support cannot hand out compensation by request.",
+      "sources": [
+        "faq-src-compensation"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-mass-report",
+      "topic": "pvp",
+      "question": "Can people get me banned by reporting me a lot?",
+      "answer": "No. The number of reports does not cause a ban by itself.",
+      "sources": [
+        "faq-src-reporting"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-cheat-ban",
+      "topic": "pvp",
+      "question": "How long are cheating bans?",
+      "answer": "Permanent. Embark says any account caught cheating is banned for good, even for a first offense. You get one appeal per restriction, and hardware bans are final.",
+      "sources": [
+        "faq-src-ac-update",
+        "faq-src-bans",
+        "faq-src-appeals",
+        "faq-src-hwban"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-rmt",
+      "topic": "economy",
+      "question": "Can I buy items or accounts for real money?",
+      "answer": "No. Buying or selling items or accounts is against the rules and can get you banned.",
+      "sources": [
+        "faq-src-bans"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-hacked",
+      "topic": "settings",
+      "question": "Am I responsible if someone cheats on my account?",
+      "answer": "Yes, Embark holds you responsible for your account, including linked ones. Protect every account you link.",
+      "sources": [
+        "faq-src-security",
+        "faq-src-bans"
+      ],
+      "checked": "confirmed"
+    },
+    {
+      "id": "faq-family-share",
+      "topic": "settings",
+      "question": "Can I play through Steam Family Sharing after someone was banned?",
+      "answer": "Probably not. If the shared copy was used by a banned player, that license is restricted on the platform.",
+      "sources": [
+        "faq-src-shared-license"
+      ],
+      "checked": "confirmed"
+    }
+  ]
+}

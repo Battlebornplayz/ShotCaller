@@ -24,6 +24,9 @@ let game: RunningGame | null = null;
 let preview = false;
 /** User-facing visibility, toggled by the popup hotkey. */
 let shown = false;
+/** The ARC Raiders card glides out before its window hides. */
+let leaving: NodeJS.Timeout | null = null;
+const LEAVE_MS = 240;
 let altHeld = false;
 let altHookOk = false;
 let size = { ...OVERLAY_DEFAULT_SIZE };
@@ -41,7 +44,7 @@ export function overlaysShown(): boolean {
 
 export function getOverlayState(): OverlayState {
   const s = getSettings().overlay;
-  const visible = !!win && !win.isDestroyed() && win.isVisible();
+  const visible = !!win && !win.isDestroyed() && win.isVisible() && !leaving;
   return {
     visible,
     // Without the Alt hook the corner overlay can't toggle click-through, so it stays interactive.
@@ -75,6 +78,13 @@ function defaultCornerPosition(): { x: number; y: number } {
   // Stay below the game's own top-right buttons (e.g. Skillshot City's QUIT).
   const clearance = game?.moduleId ? (moduleById(game.moduleId).overlayTopClearance ?? 0) : 0;
   const top = Math.max(wa.y + MARGIN, display.bounds.y + Math.round(display.bounds.height * clearance) + MARGIN);
+  if (game?.moduleId === 'arc-raiders') {
+    const [vertical, side] = getSettings().arc.corner.split('-');
+    return {
+      x: side === 'left' ? wa.x + MARGIN : wa.x + wa.width - size.width - MARGIN,
+      y: vertical === 'top' ? top : wa.y + wa.height - size.height - MARGIN,
+    };
+  }
   return { x: wa.x + wa.width - size.width - MARGIN, y: top };
 }
 
@@ -143,7 +153,13 @@ function ensureWindow(): BrowserWindow {
   return win;
 }
 
+function stopLeaving(): void {
+  if (leaving) clearTimeout(leaving);
+  leaving = null;
+}
+
 function destroyWindow(): void {
+  stopLeaving();
   if (win && !win.isDestroyed()) win.destroy();
   win = null;
   winMode = null;
@@ -167,12 +183,19 @@ function sync(): void {
   // Fortnite set to "second monitor only": no overlay card.
   const fnMonitorOnly = game?.moduleId === 'fortnite' && !preview && getSettings().fortnite.display === 'monitor';
   if (shown && !fnMonitorOnly) {
+    stopLeaving();
     if (!w.isVisible()) {
       if (isCorner()) w.showInactive(); // never steal focus from the game
       else w.show();
     }
-  } else if (w.isVisible()) {
-    w.hide();
+  } else if (w.isVisible() && !leaving) {
+    if (game?.moduleId === 'arc-raiders' && isCorner())
+      leaving = setTimeout(() => {
+        leaving = null;
+        if (!w.isDestroyed()) w.hide();
+        broadcast();
+      }, LEAVE_MS);
+    else w.hide();
   }
   broadcast();
 }
@@ -280,6 +303,15 @@ export function cornerOverlayVisible(): boolean {
 /** Re-applies settings (mode, opacity, display) to an open overlay. */
 export function applyOverlaySettings(next: Settings, prev: Settings): void {
   if (next.fortnite.display !== prev.fortnite.display) sync();
+  // Picking a corner puts the card there, wherever it was dragged to.
+  if (next.arc.corner !== prev.arc.corner && next.overlay.position) {
+    updateSettings({ overlay: { position: null } });
+    return;
+  }
+  if (next.arc.corner !== prev.arc.corner && win && !win.isDestroyed() && isCorner()) {
+    const p = defaultCornerPosition();
+    win.setPosition(p.x, p.y);
+  }
   const a = next.overlay;
   const b = prev.overlay;
   if (a.mode !== b.mode || (a.mode === 'monitor' && a.monitorDisplayId !== b.monitorDisplayId)) {

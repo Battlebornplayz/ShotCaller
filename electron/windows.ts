@@ -9,7 +9,7 @@ export const APP_ICON = nativeImage.createFromPath(iconPath);
 
 export const OVERLAY_DEFAULT_SIZE = { width: 300, height: 260 };
 
-type WindowName = 'splash' | 'main' | 'overlay' | 'popup' | 'fnmonitor' | 'fnmaplayer' | 'fnaudio' | 'aichat' | 'modpreview' | 'modmonitor';
+type WindowName = 'splash' | 'main' | 'overlay' | 'popup' | 'fnmonitor' | 'arcmonitor' | 'fnmaplayer' | 'fnaudio' | 'aichat' | 'modpreview' | 'modmonitor';
 
 export const POPUP_SIZE = { width: 440, height: 150 };
 
@@ -174,6 +174,22 @@ export function createFortniteAudioWindow(): BrowserWindow {
     webPreferences: { ...webPreferences, backgroundThrottling: false, autoplayPolicy: 'no-user-gesture-required' },
   });
   loadRenderer(win, 'fnaudio');
+  return win;
+}
+
+export function createArcMonitorWindow(bounds: Electron.Rectangle): BrowserWindow {
+  const win = new BrowserWindow({
+    ...bounds,
+    minWidth: 800,
+    minHeight: 500,
+    frame: false,
+    show: false,
+    backgroundColor: BG,
+    title: 'ShotCaller · ARC Raiders',
+    icon: APP_ICON,
+    webPreferences,
+  });
+  loadRenderer(win, 'arcmonitor');
   return win;
 }
 

@@ -3,6 +3,8 @@
 import type { ModulesApi } from './modules';
 import type { MatchRecord, ScreenPreview, ScreenReadStatus, SkillshotData, SkillshotLiveState } from './skillshot';
 import type { SkillCollection } from './skillshotCollection';
+import type { ArcConditions } from './arcConditions';
+import type { ArcLiveState, ArcSettings } from './arcRaiders';
 import type { DbdData, DbdPatchNote, DbdPopularList, DbdSettingsPatch, DbdState } from './dbd';
 import type { AiChatState, AiCliInfo, AiClient, AiProvider, McpInfo } from './ai';
 
@@ -32,9 +34,9 @@ export type Channel = 'stable' | 'beta';
 /** always = shown whenever a game runs; popup = hidden until the popup hotkey; monitor = normal window on another display. */
 export type OverlayMode = 'always' | 'popup' | 'monitor';
 
-export type HotkeyAction = 'popup' | 'pick1' | 'pick2' | 'nextRound' | 'endMatch' | 'huntList' | 'fnChest';
+export type HotkeyAction = 'popup' | 'pick1' | 'pick2' | 'nextRound' | 'endMatch' | 'huntList' | 'fnChest' | 'arcCard' | 'arcSay' | 'arcRaid';
 
-export const HOTKEY_ACTIONS: HotkeyAction[] = ['popup', 'pick1', 'pick2', 'nextRound', 'endMatch', 'huntList', 'fnChest'];
+export const HOTKEY_ACTIONS: HotkeyAction[] = ['popup', 'pick1', 'pick2', 'nextRound', 'endMatch', 'huntList', 'fnChest', 'arcCard', 'arcSay', 'arcRaid'];
 
 /** Default bindings. Next round is Alt+N, not Alt+R: the NVIDIA overlay owns Alt+R on many PCs. */
 export const DEFAULT_HOTKEYS: Record<HotkeyAction, string> = {
@@ -45,6 +47,9 @@ export const DEFAULT_HOTKEYS: Record<HotkeyAction, string> = {
   endMatch: 'Alt+E',
   huntList: 'Alt+H',
   fnChest: 'Alt+C',
+  arcCard: 'Alt+X',
+  arcSay: 'Alt+V',
+  arcRaid: 'Alt+T',
 };
 
 export type GameLaunchAction = 'overlay' | 'window' | 'nothing';
@@ -135,6 +140,7 @@ export interface Settings {
   startup: StartupSettings;
   skillshot: SkillshotSettings;
   fortnite: FortniteSettings;
+  arc: ArcSettings;
   mcp: McpSettings;
 }
 
@@ -153,6 +159,7 @@ export interface SettingsPatch {
     monitor?: Partial<FortniteSettings['monitor']>;
     mapLayer?: Partial<FortniteSettings['mapLayer']>;
   };
+  arc?: Partial<ArcSettings>;
   mcp?: Partial<McpSettings>;
 }
 
@@ -726,6 +733,14 @@ export interface ShotCallerApi extends ModulesApi {
   refreshDbd(): Promise<void>;
   getDbdNews(force?: boolean): Promise<DbdPatchNote[]>;
   getDbdPopular(): Promise<DbdPopularList>;
+  /** ARC Raiders: what the screen reader sees. */
+  getArcLive(): Promise<ArcLiveState>;
+  onArcLive(callback: (state: ArcLiveState) => void): Unsubscribe;
+  openArcShots(): Promise<void>;
+  /** Opens the ARC Raiders page for the second monitor, even without the game or a second screen. */
+  showArcMonitor(): Promise<void>;
+  /** Which condition is on which map, for the region in the settings. */
+  getArcConditions(): Promise<ArcConditions | null>;
   /** Opens the second-monitor map window now. */
   showFortniteMonitor(): Promise<void>;
   getFortniteStats(): Promise<FnStatsState>;

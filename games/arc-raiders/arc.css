@@ -1,0 +1,507 @@
+/* ARC Raiders hub: ShotCaller's own look; orange only marks the module's own headings. */
+
+.arc {
+  --arc: #f08a4b;
+  display: grid;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.arc p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.arc-top {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.arc-top input[type='search'] {
+  flex: 1 1 220px;
+}
+.arc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 10px;
+  align-items: start;
+}
+.arc-tile {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  text-align: left;
+  align-content: start;
+}
+button.arc-tile:hover {
+  background: var(--card-hover);
+}
+button.arc-tile:focus-visible {
+  outline: 2px solid var(--accent);
+}
+.arc-step {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  font-size: 13.5px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+.arc-step input {
+  margin-top: 3px;
+}
+.arc-step.done b {
+  color: var(--muted);
+}
+.arc-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  gap: 8px 14px;
+  margin: 0;
+  font-size: 13px;
+}
+.arc-facts .wide {
+  grid-column: 1 / -1;
+}
+.arc-facts .wide dd {
+  font-weight: 400;
+  line-height: 1.45;
+}
+.arc-facts dt {
+  color: var(--muted);
+  font-size: 11.5px;
+}
+.arc-facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+.arc-list {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 5px;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.arc-sources {
+  font-size: 12px;
+}
+.arc-sources summary {
+  color: var(--muted);
+  cursor: pointer;
+}
+.arc-sources ul {
+  margin: 6px 0 0;
+  padding-left: 16px;
+}
+.arc-sources button {
+  color: var(--accent);
+  text-align: left;
+}
+.arc-bars {
+  display: grid;
+  gap: 6px;
+  font-size: 12.5px;
+}
+.arc-bar {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr) 110px;
+  gap: 8px;
+  align-items: center;
+}
+.arc-bar-track {
+  position: relative;
+  height: 8px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+}
+.arc-bar-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 4px;
+  background: var(--accent);
+}
+.arc-bar-fill.better {
+  background: var(--green);
+}
+.arc-bar-fill.worse {
+  background: var(--gold);
+}
+.arc-bar-average {
+  position: absolute;
+  left: 50%;
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  background: var(--text);
+}
+
+/* Setup: choices on the left, the card they make on the right. */
+.arc-setup {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+.arc-choice {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 13.5px;
+}
+.arc-choice legend {
+  padding: 0 0 6px;
+  font-weight: 700;
+}
+.arc-choice label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Names, and the sunset look: pink to orange, one color per gun type, and the border shows rarity. */
+.arc-name {
+  display: block;
+  color: var(--muted);
+}
+.arc-name.big {
+  color: var(--text);
+  font-weight: 800;
+  line-height: 1.2;
+}
+.arc-name.type {
+  font-weight: 800;
+}
+.arc-look {
+  overflow: hidden;
+  min-width: 0;
+  border: 2px solid var(--rarity, var(--border));
+  border-radius: 12px;
+  animation: arc-in 0.42s var(--arc-ease) both;
+}
+/* Pop-ups glide in from the side of the screen they sit on, their lines follow one by one, and they glide out. */
+:root {
+  --arc-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+.arc-look.right,
+.arc-pop.right {
+  --arc-from: 32px;
+}
+.arc-look.leaving {
+  animation: arc-out 0.22s ease-in both;
+}
+.arc-look-body > *,
+.arc-answers > div,
+.arc-rise {
+  animation: arc-rise 0.36s var(--arc-ease) both;
+}
+.arc-look-body > :nth-child(n + 2) {
+  animation-delay: 0.12s;
+}
+.arc-answers > :nth-child(1) {
+  animation-delay: 0.06s;
+}
+.arc-answers > :nth-child(2) {
+  animation-delay: 0.09s;
+}
+.arc-answers > :nth-child(3) {
+  animation-delay: 0.12s;
+}
+.arc-answers > :nth-child(4) {
+  animation-delay: 0.15s;
+}
+.arc-answers > :nth-child(5) {
+  animation-delay: 0.18s;
+}
+.arc-answers > :nth-child(6) {
+  animation-delay: 0.21s;
+}
+/* Only what's in view: hundreds at once would stutter. */
+.arc-grid > :nth-child(-n + 12),
+.arc-monitor .arc-tile,
+.arc details[open] > :not(summary),
+.arc-monitor details[open] > :not(summary) {
+  animation: arc-rise 0.36s var(--arc-ease) both;
+}
+.overlay-panel.arc-pop {
+  transition:
+    opacity 0.22s var(--arc-ease),
+    transform 0.32s var(--arc-ease);
+}
+.overlay-panel.arc-pop.away {
+  transform: translateX(var(--arc-from, -32px));
+}
+@keyframes arc-in {
+  from {
+    transform: translateX(var(--arc-from, -32px)) scale(0.97);
+    opacity: 0;
+  }
+}
+@keyframes arc-out {
+  to {
+    transform: translateX(var(--arc-from, -32px));
+    opacity: 0;
+  }
+}
+@keyframes arc-rise {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .arc-look,
+  .arc-look-body > *,
+  .arc-answers > div,
+  .arc-rise,
+  .arc-grid > *,
+  .arc-monitor .arc-tile,
+  .arc details[open] > *,
+  .arc-monitor details[open] > * {
+    animation: none !important;
+  }
+  .arc-pop {
+    transition: none;
+  }
+}
+.arc-look-name,
+.arc-look-body {
+  padding: 10px 12px;
+}
+.arc-look-body {
+  display: grid;
+  gap: 8px;
+}
+.arc-look .segmented {
+  flex-wrap: wrap;
+}
+.arc-look .arc-bar {
+  grid-template-columns: 112px minmax(0, 1fr) 84px;
+}
+.arc-look.sunset .arc-look-name {
+  background: linear-gradient(115deg, #3b1056 0%, #84215f 58%, #b8433a 100%);
+}
+.arc-look.sunset .arc-look-body {
+  background: #1c0f27;
+}
+.arc-look.sunset .muted,
+.arc-look.sunset .arc-name:not(.big, .type) {
+  color: #e6cdea;
+}
+.arc-look.sunset .arc-name.big {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.arc-look.sunset .arc-name.type {
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.7);
+}
+.arc-line {
+  font-size: 13px;
+  line-height: 1.4;
+}
+.arc-shoot {
+  display: grid;
+  gap: 2px;
+  font-size: 15px;
+  line-height: 1.35;
+}
+.arc-shoot .muted {
+  font-size: 12px;
+}
+.arc-answers {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.arc-answers > div {
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr);
+  gap: 8px;
+}
+.arc-answers dt {
+  opacity: 0.75;
+}
+.arc-answers dd {
+  margin: 0;
+  font-weight: 700;
+}
+.arc-answers .good {
+  color: var(--green);
+}
+.arc-answers .bad {
+  color: var(--gold);
+}
+.arc.sunset {
+  --arc: #ff7fa8;
+}
+.arc.sunset > .card,
+.arc-monitor.sunset .card {
+  border-image: none;
+  background: linear-gradient(160deg, rgba(132, 33, 95, 0.34), rgba(184, 67, 58, 0.14) 50%, var(--card));
+}
+.arc-tile.rarity {
+  border-left: 3px solid var(--rarity);
+}
+.arc-presets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 8px;
+}
+.arc-colors {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 6px 12px;
+}
+.arc-choice label input[type='color'] {
+  width: 34px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+/* The page for a second screen. */
+.arc-monitor {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+.arc-monitor-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  padding: 4px 16px 12px;
+}
+.arc-monitor-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+.arc-monitor-columns {
+  padding: 0 16px 16px;
+  columns: 360px;
+  column-gap: 12px;
+}
+.arc-monitor-columns > * {
+  break-inside: avoid;
+  margin-bottom: 12px;
+}
+.arc-monitor p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.arc-lights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  font-size: 13px;
+}
+.arc-lights i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 50%;
+}
+
+.arc-versus {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.arc-versus > div {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 8px;
+}
+.arc-versus .better,
+.arc-versus .worse {
+  display: block;
+  font-weight: 600;
+}
+.arc-versus .better {
+  color: var(--green);
+}
+.arc-versus .worse {
+  color: var(--gold);
+}
+
+.arc-shots {
+  justify-self: start;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.arc-shots th,
+.arc-shots td {
+  padding: 4px 18px 4px 0;
+  text-align: left;
+}
+.arc-shots tbody th {
+  color: var(--muted);
+  font-weight: 400;
+}
+.arc-shots td {
+  font-weight: 700;
+}
+
+/* The raid you're in. */
+.arc-raid-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  padding-bottom: 8px;
+  font-size: 13px;
+}
+.arc-leave {
+  color: var(--gold);
+  font-weight: 700;
+}
+.arc-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.arc-ways {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  gap: 8px;
+}
+.arc-ways > div {
+  display: grid;
+  grid-template-rows: auto auto auto auto 1fr;
+  gap: 8px;
+  padding: 10px;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+}
+.arc-ways > .picked {
+  border-color: var(--arc, #ff7fa8);
+}
+.arc-ways p {
+  font-size: 13px;
+}
+.arc-ways .btn {
+  align-self: end;
+}
+.arc-words {
+  display: grid;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.arc-words .btn {
+  justify-self: start;
+}

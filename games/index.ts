@@ -1,3 +1,4 @@
+import { arcRaiders } from './arc-raiders';
 import { dbd } from './dbd';
 import { fortnite } from './fortnite';
 import { genericModule } from './generic';
@@ -8,7 +9,7 @@ import type { GameModule } from './types';
  * Registry of game modules with dedicated support, shown at the top of the game-icon rail.
  * Add a new game by creating games/<id>/index.ts and listing it here.
  */
-export const games: GameModule[] = [skillshotCity, fortnite, dbd];
+export const games: GameModule[] = [skillshotCity, fortnite, dbd, arcRaiders];
 
 export { genericModule };
 

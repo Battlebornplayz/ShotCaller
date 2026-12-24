@@ -1,0 +1,931 @@
+{
+ "checked": "2026-12-24",
+ "gameVersion": "2.11.0",
+ "xpSource": "https://arcraiders.wiki/wiki/Experience",
+ "shopSource": "https://arctracker.io/traders",
+ "shopNote": "Level 0 means available from the start. Item levels come from ARC Tracker alone; stock and prices match the wiki shop pages of December 19, 2026.",
+ "levels": [
+  {
+   "level": 0,
+   "xpForThisLevel": 0,
+   "totalXp": 0
+  },
+  {
+   "level": 1,
+   "xpForThisLevel": 5000,
+   "totalXp": 5000
+  },
+  {
+   "level": 2,
+   "xpForThisLevel": 10000,
+   "totalXp": 15000
+  },
+  {
+   "level": 3,
+   "xpForThisLevel": 11000,
+   "totalXp": 26000
+  },
+  {
+   "level": 4,
+   "xpForThisLevel": 11000,
+   "totalXp": 37000
+  },
+  {
+   "level": 5,
+   "xpForThisLevel": 12000,
+   "totalXp": 49000
+  },
+  {
+   "level": 6,
+   "xpForThisLevel": 13000,
+   "totalXp": 62000
+  },
+  {
+   "level": 7,
+   "xpForThisLevel": 14000,
+   "totalXp": 76000
+  },
+  {
+   "level": 8,
+   "xpForThisLevel": 15000,
+   "totalXp": 91000
+  },
+  {
+   "level": 9,
+   "xpForThisLevel": 16000,
+   "totalXp": 107000
+  },
+  {
+   "level": 10,
+   "xpForThisLevel": 17000,
+   "totalXp": 124000
+  },
+  {
+   "level": 11,
+   "xpForThisLevel": 18000,
+   "totalXp": 142000
+  },
+  {
+   "level": 12,
+   "xpForThisLevel": 19000,
+   "totalXp": 161000
+  },
+  {
+   "level": 13,
+   "xpForThisLevel": 20000,
+   "totalXp": 181000
+  },
+  {
+   "level": 14,
+   "xpForThisLevel": 21000,
+   "totalXp": 202000
+  },
+  {
+   "level": 15,
+   "xpForThisLevel": 22000,
+   "totalXp": 224000
+  },
+  {
+   "level": 16,
+   "xpForThisLevel": 24000,
+   "totalXp": 248000
+  },
+  {
+   "level": 17,
+   "xpForThisLevel": 25000,
+   "totalXp": 273000
+  },
+  {
+   "level": 18,
+   "xpForThisLevel": 26000,
+   "totalXp": 299000
+  },
+  {
+   "level": 19,
+   "xpForThisLevel": 27000,
+   "totalXp": 326000
+  },
+  {
+   "level": 20,
+   "xpForThisLevel": 28000,
+   "totalXp": 354000
+  },
+  {
+   "level": 21,
+   "xpForThisLevel": 29000,
+   "totalXp": 383000
+  },
+  {
+   "level": 22,
+   "xpForThisLevel": 31000,
+   "totalXp": 414000
+  },
+  {
+   "level": 23,
+   "xpForThisLevel": 32000,
+   "totalXp": 446000
+  },
+  {
+   "level": 24,
+   "xpForThisLevel": 33000,
+   "totalXp": 479000
+  },
+  {
+   "level": 25,
+   "xpForThisLevel": 34000,
+   "totalXp": 513000
+  },
+  {
+   "level": 26,
+   "xpForThisLevel": 35000,
+   "totalXp": 548000
+  },
+  {
+   "level": 27,
+   "xpForThisLevel": 36000,
+   "totalXp": 584000
+  },
+  {
+   "level": 28,
+   "xpForThisLevel": 37000,
+   "totalXp": 621000
+  },
+  {
+   "level": 29,
+   "xpForThisLevel": 38000,
+   "totalXp": 659000
+  },
+  {
+   "level": 30,
+   "xpForThisLevel": 38000,
+   "totalXp": 697000
+  },
+  {
+   "level": 31,
+   "xpForThisLevel": 39000,
+   "totalXp": 736000
+  },
+  {
+   "level": 32,
+   "xpForThisLevel": 40000,
+   "totalXp": 776000
+  },
+  {
+   "level": 33,
+   "xpForThisLevel": 41000,
+   "totalXp": 817000
+  },
+  {
+   "level": 34,
+   "xpForThisLevel": 41000,
+   "totalXp": 858000
+  },
+  {
+   "level": 35,
+   "xpForThisLevel": 42000,
+   "totalXp": 900000
+  },
+  {
+   "level": 36,
+   "xpForThisLevel": 43000,
+   "totalXp": 943000
+  },
+  {
+   "level": 37,
+   "xpForThisLevel": 43000,
+   "totalXp": 986000
+  },
+  {
+   "level": 38,
+   "xpForThisLevel": 44000,
+   "totalXp": 1030000
+  },
+  {
+   "level": 39,
+   "xpForThisLevel": 44000,
+   "totalXp": 1074000
+  },
+  {
+   "level": 40,
+   "xpForThisLevel": 45000,
+   "totalXp": 1119000
+  },
+  {
+   "level": 41,
+   "xpForThisLevel": 45000,
+   "totalXp": 1164000
+  },
+  {
+   "level": 42,
+   "xpForThisLevel": 46000,
+   "totalXp": 1210000
+  },
+  {
+   "level": 43,
+   "xpForThisLevel": 46000,
+   "totalXp": 1256000
+  },
+  {
+   "level": 44,
+   "xpForThisLevel": 46000,
+   "totalXp": 1302000
+  },
+  {
+   "level": 45,
+   "xpForThisLevel": 47000,
+   "totalXp": 1349000
+  },
+  {
+   "level": 46,
+   "xpForThisLevel": 47000,
+   "totalXp": 1396000
+  },
+  {
+   "level": 47,
+   "xpForThisLevel": 47000,
+   "totalXp": 1443000
+  },
+  {
+   "level": 48,
+   "xpForThisLevel": 47000,
+   "totalXp": 1490000
+  },
+  {
+   "level": 49,
+   "xpForThisLevel": 48000,
+   "totalXp": 1538000
+  },
+  {
+   "level": 50,
+   "xpForThisLevel": 48000,
+   "totalXp": 1586000
+  },
+  {
+   "level": 51,
+   "xpForThisLevel": 48000,
+   "totalXp": 1634000
+  },
+  {
+   "level": 52,
+   "xpForThisLevel": 48000,
+   "totalXp": 1682000
+  },
+  {
+   "level": 53,
+   "xpForThisLevel": 48000,
+   "totalXp": 1730000
+  },
+  {
+   "level": 54,
+   "xpForThisLevel": 48000,
+   "totalXp": 1778000
+  },
+  {
+   "level": 55,
+   "xpForThisLevel": 49000,
+   "totalXp": 1827000
+  },
+  {
+   "level": 56,
+   "xpForThisLevel": 49000,
+   "totalXp": 1876000
+  },
+  {
+   "level": 57,
+   "xpForThisLevel": 49000,
+   "totalXp": 1925000
+  },
+  {
+   "level": 58,
+   "xpForThisLevel": 49000,
+   "totalXp": 1974000
+  },
+  {
+   "level": 59,
+   "xpForThisLevel": 49000,
+   "totalXp": 2023000
+  },
+  {
+   "level": 60,
+   "xpForThisLevel": 49000,
+   "totalXp": 2072000
+  },
+  {
+   "level": 61,
+   "xpForThisLevel": 49000,
+   "totalXp": 2121000
+  },
+  {
+   "level": 62,
+   "xpForThisLevel": 49000,
+   "totalXp": 2170000
+  },
+  {
+   "level": 63,
+   "xpForThisLevel": 49000,
+   "totalXp": 2219000
+  },
+  {
+   "level": 64,
+   "xpForThisLevel": 49000,
+   "totalXp": 2268000
+  },
+  {
+   "level": 65,
+   "xpForThisLevel": 49000,
+   "totalXp": 2317000
+  },
+  {
+   "level": 66,
+   "xpForThisLevel": 49000,
+   "totalXp": 2366000
+  },
+  {
+   "level": 67,
+   "xpForThisLevel": 50000,
+   "totalXp": 2416000
+  },
+  {
+   "level": 68,
+   "xpForThisLevel": 50000,
+   "totalXp": 2466000
+  },
+  {
+   "level": 69,
+   "xpForThisLevel": 50000,
+   "totalXp": 2516000
+  },
+  {
+   "level": 70,
+   "xpForThisLevel": 50000,
+   "totalXp": 2566000
+  },
+  {
+   "level": 71,
+   "xpForThisLevel": 50000,
+   "totalXp": 2616000
+  },
+  {
+   "level": 72,
+   "xpForThisLevel": 50000,
+   "totalXp": 2666000
+  },
+  {
+   "level": 73,
+   "xpForThisLevel": 50000,
+   "totalXp": 2716000
+  },
+  {
+   "level": 74,
+   "xpForThisLevel": 50000,
+   "totalXp": 2766000
+  },
+  {
+   "level": 75,
+   "xpForThisLevel": 50000,
+   "totalXp": 2816000
+  }
+ ],
+ "traderItems": [
+  {
+   "trader": "Tian Wen",
+   "level": 0,
+   "item": "Ferro I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 0,
+   "item": "Ferro IV"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 0,
+   "item": "Kettle I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 0,
+   "item": "Stitcher I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 0,
+   "item": "Light Ammo"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 0,
+   "item": "Medium Ammo"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 0,
+   "item": "Heavy Ammo"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 0,
+   "item": "Shotgun Ammo"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Arpeggio I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Bantam I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Burletta I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Il Toro I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Angled Grip I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Angled Grip II"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Angled Grip III"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Extended Light Mag I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Extended Light Mag II"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Extended Medium Mag II"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Muzzle Brake I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Shotgun Choke II"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Silencer I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Stable Stock III"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 7,
+   "item": "Vertical Grip II"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 12,
+   "item": "Osprey I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 12,
+   "item": "Rascal I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 12,
+   "item": "Renegade I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 12,
+   "item": "Torrente I"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 12,
+   "item": "Energy Clip"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 12,
+   "item": "Launcher Ammo"
+  },
+  {
+   "trader": "Tian Wen",
+   "level": 20,
+   "item": "Padded Stock"
+  },
+  {
+   "trader": "Lance",
+   "level": 0,
+   "item": "Adrenaline Shot"
+  },
+  {
+   "trader": "Lance",
+   "level": 0,
+   "item": "Bandage"
+  },
+  {
+   "trader": "Lance",
+   "level": 0,
+   "item": "Shield Recharger"
+  },
+  {
+   "trader": "Lance",
+   "level": 0,
+   "item": "Light Shield"
+  },
+  {
+   "trader": "Lance",
+   "level": 0,
+   "item": "Combat Mk. 1"
+  },
+  {
+   "trader": "Lance",
+   "level": 0,
+   "item": "Looting Mk. 1"
+  },
+  {
+   "trader": "Lance",
+   "level": 0,
+   "item": "Tactical Mk. 1"
+  },
+  {
+   "trader": "Lance",
+   "level": 7,
+   "item": "Combat Mk. 2"
+  },
+  {
+   "trader": "Lance",
+   "level": 7,
+   "item": "Looting Mk. 2"
+  },
+  {
+   "trader": "Lance",
+   "level": 7,
+   "item": "Tactical Mk. 2"
+  },
+  {
+   "trader": "Lance",
+   "level": 7,
+   "item": "Defibrillator"
+  },
+  {
+   "trader": "Lance",
+   "level": 7,
+   "item": "Herbal Bandage"
+  },
+  {
+   "trader": "Lance",
+   "level": 7,
+   "item": "Surge Shield Recharger"
+  },
+  {
+   "trader": "Lance",
+   "level": 12,
+   "item": "Combat Mk. 3 (Flanking)"
+  },
+  {
+   "trader": "Lance",
+   "level": 12,
+   "item": "Looting Mk. 3 (Cautious)"
+  },
+  {
+   "trader": "Lance",
+   "level": 12,
+   "item": "Tactical Mk. 3 (Healing)"
+  },
+  {
+   "trader": "Lance",
+   "level": 12,
+   "item": "Medium Shield"
+  },
+  {
+   "trader": "Lance",
+   "level": 12,
+   "item": "Sterilized Bandage"
+  },
+  {
+   "trader": "Lance",
+   "level": 20,
+   "item": "Heavy Shield"
+  },
+  {
+   "trader": "Apollo",
+   "level": 0,
+   "item": "Door Blocker"
+  },
+  {
+   "trader": "Apollo",
+   "level": 0,
+   "item": "Gas Grenade"
+  },
+  {
+   "trader": "Apollo",
+   "level": 0,
+   "item": "Light Impact Grenade"
+  },
+  {
+   "trader": "Apollo",
+   "level": 0,
+   "item": "Noisemaker"
+  },
+  {
+   "trader": "Apollo",
+   "level": 7,
+   "item": "Barricade Kit"
+  },
+  {
+   "trader": "Apollo",
+   "level": 7,
+   "item": "Dockmaster's Detector"
+  },
+  {
+   "trader": "Apollo",
+   "level": 7,
+   "item": "Pulse Mine"
+  },
+  {
+   "trader": "Apollo",
+   "level": 7,
+   "item": "Recorder"
+  },
+  {
+   "trader": "Apollo",
+   "level": 7,
+   "item": "Seeker Grenade"
+  },
+  {
+   "trader": "Apollo",
+   "level": 7,
+   "item": "Shrapnel Grenade"
+  },
+  {
+   "trader": "Apollo",
+   "level": 7,
+   "item": "Snap Blast Grenade"
+  },
+  {
+   "trader": "Apollo",
+   "level": 12,
+   "item": "Blaze Grenade"
+  },
+  {
+   "trader": "Apollo",
+   "level": 12,
+   "item": "Heavy Fuze Grenade"
+  },
+  {
+   "trader": "Apollo",
+   "level": 12,
+   "item": "Smoke Grenade"
+  },
+  {
+   "trader": "Apollo",
+   "level": 12,
+   "item": "Surge Coil"
+  },
+  {
+   "trader": "Apollo",
+   "level": 12,
+   "item": "Tagging Grenade"
+  },
+  {
+   "trader": "Apollo",
+   "level": 12,
+   "item": "Trigger 'Nade"
+  },
+  {
+   "trader": "Apollo",
+   "level": 12,
+   "item": "Zipline"
+  },
+  {
+   "trader": "Celeste",
+   "level": 0,
+   "item": "Chemicals"
+  },
+  {
+   "trader": "Celeste",
+   "level": 0,
+   "item": "Fabric"
+  },
+  {
+   "trader": "Celeste",
+   "level": 0,
+   "item": "Metal Parts"
+  },
+  {
+   "trader": "Celeste",
+   "level": 0,
+   "item": "Planks"
+  },
+  {
+   "trader": "Celeste",
+   "level": 0,
+   "item": "Plastic Parts"
+  },
+  {
+   "trader": "Celeste",
+   "level": 0,
+   "item": "Rubber Parts"
+  },
+  {
+   "trader": "Celeste",
+   "level": 0,
+   "item": "Sheet Metal"
+  },
+  {
+   "trader": "Celeste",
+   "level": 7,
+   "item": "Battery"
+  },
+  {
+   "trader": "Celeste",
+   "level": 7,
+   "item": "Canister"
+  },
+  {
+   "trader": "Celeste",
+   "level": 7,
+   "item": "Duct Tape"
+  },
+  {
+   "trader": "Celeste",
+   "level": 7,
+   "item": "Great Mullein"
+  },
+  {
+   "trader": "Celeste",
+   "level": 7,
+   "item": "Magnet"
+  },
+  {
+   "trader": "Celeste",
+   "level": 7,
+   "item": "Oil"
+  },
+  {
+   "trader": "Celeste",
+   "level": 7,
+   "item": "Simple Gun Parts"
+  },
+  {
+   "trader": "Celeste",
+   "level": 7,
+   "item": "Steel Spring"
+  },
+  {
+   "trader": "Celeste",
+   "level": 7,
+   "item": "Wires"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Heavy Gun Parts"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Light Gun Parts"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Medium Gun Parts"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Moss"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Processor"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Rope"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Sensors"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Speaker Component"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Steel Cable"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Synthesized Fuel"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Syringe"
+  },
+  {
+   "trader": "Celeste",
+   "level": 12,
+   "item": "Voltage Converter"
+  },
+  {
+   "trader": "Celeste",
+   "level": 20,
+   "item": "Complex Gun Parts"
+  },
+  {
+   "trader": "Celeste",
+   "level": 20,
+   "item": "Exodus Modules"
+  },
+  {
+   "trader": "Shani",
+   "level": 0,
+   "item": "Basic Camera"
+  },
+  {
+   "trader": "Shani",
+   "level": 0,
+   "item": "Binoculars"
+  },
+  {
+   "trader": "Shani",
+   "level": 0,
+   "item": "Firecracker"
+  },
+  {
+   "trader": "Shani",
+   "level": 0,
+   "item": "Remote Raider Flare"
+  },
+  {
+   "trader": "Shani",
+   "level": 0,
+   "item": "Blue Light Stick"
+  },
+  {
+   "trader": "Shani",
+   "level": 0,
+   "item": "Green Light Stick"
+  },
+  {
+   "trader": "Shani",
+   "level": 0,
+   "item": "Red Light Stick"
+  },
+  {
+   "trader": "Shani",
+   "level": 0,
+   "item": "Yellow Light Stick"
+  },
+  {
+   "trader": "Shani",
+   "level": 7,
+   "item": "Raider Hatch Key"
+  },
+  {
+   "trader": "Shani",
+   "level": 12,
+   "item": "Advanced Camera"
+  },
+  {
+   "trader": "Shani",
+   "level": 12,
+   "item": "Fireworks Box"
+  }
+ ]
+}

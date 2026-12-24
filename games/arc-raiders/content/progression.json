@@ -1,0 +1,1589 @@
+{
+ "sources": [
+  {
+   "id": "prog-src-off-20",
+   "title": "Frozen Trail 2.0 update notes",
+   "url": "https://arcraiders.com/news/frozen-trail-2-0-update",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "prog-src-off-pass",
+   "title": "Reward Passes: our new progression mechanic, explained",
+   "url": "https://arcraiders.com/news/frozen-trail-reward-pass",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-09-28"
+  },
+  {
+   "id": "prog-src-off-29pass",
+   "title": "Gear Up for 2.9: Reward Pass and Shepherd Set DLC",
+   "url": "https://arcraiders.com/news/29-reward-pass-and-dlc",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "prog-src-off-trials",
+   "title": "Trials Season 6: Frozen Trials",
+   "url": "https://arcraiders.com/news/trials-season-6",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-10-12"
+  },
+  {
+   "id": "prog-src-off-exp5",
+   "title": "The 5th Expedition",
+   "url": "https://arcraiders.com/news/the-5th-expedition",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": null
+  },
+  {
+   "id": "prog-src-off-139",
+   "title": "Live Update 1.39.0 patch notes",
+   "url": "https://id.embark.games/arc-raiders/support/faq/269-live-update-1-39-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-07-30"
+  },
+  {
+   "id": "prog-src-off-290",
+   "title": "Live Update 2.9.0",
+   "url": "https://arcraiders.com/news/live-update-2-9-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "prog-src-xbox",
+   "title": "ARC Raiders on Game Pass (post by the executive producer at Embark)",
+   "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/",
+   "kind": "official",
+   "author": "Aleksander Grøndal, Embark Studios",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "prog-src-off-210",
+   "title": "Store Update 2.1.0",
+   "url": "https://arcraiders.com/news/store-update-2-1-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "prog-src-v-huuge",
+   "title": "ARC Raiders 2.3: Don't Waste Your Skill Points",
+   "url": "https://www.youtube.com/watch?v=iql_yVYSXYk",
+   "kind": "video",
+   "author": "Huuge",
+   "date": "2026-10-31"
+  },
+  {
+   "id": "prog-src-v-diggy",
+   "title": "12 Things I Wish I Knew Sooner With Frozen Trail",
+   "url": "https://www.youtube.com/watch?v=6LqNInSDYKc",
+   "kind": "video",
+   "author": "Diggy",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "prog-src-off-211",
+   "title": "Store Update 2.11.0",
+   "url": "https://arcraiders.com/news/store-update-2-11-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "prog-src-off-pve",
+   "title": "PvE is returning to Topside: Ceasefire map condition",
+   "url": "https://arcraiders.com/news/pve-returns-as-map-condition",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "prog-src-wiki-xp",
+   "title": "Experience",
+   "url": "https://arcraiders.wiki/wiki/Experience",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-11-16"
+  },
+  {
+   "id": "prog-src-wiki-trials",
+   "title": "Trials",
+   "url": "https://arcraiders.wiki/wiki/Trials",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "prog-src-wiki-stash",
+   "title": "Stash",
+   "url": "https://arcraiders.wiki/wiki/Stash",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-11-19"
+  },
+  {
+   "id": "prog-src-wiki-projects",
+   "title": "Projects",
+   "url": "https://arcraiders.wiki/wiki/Projects",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "prog-src-wiki-exp",
+   "title": "Expedition",
+   "url": "https://arcraiders.wiki/wiki/Expedition",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "prog-src-wiki-skills",
+   "title": "Skills",
+   "url": "https://arcraiders.wiki/wiki/Skills",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "prog-src-wiki-envoy",
+   "title": "Nomadic Envoys",
+   "url": "https://arcraiders.wiki/wiki/Nomadic_Envoys",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "prog-src-wiki-feats",
+   "title": "Feats",
+   "url": "https://arcraiders.wiki/wiki/Feats",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-10-23"
+  },
+  {
+   "id": "prog-src-wiki-scrappy",
+   "title": "Scrappy",
+   "url": "https://arcraiders.wiki/wiki/Scrappy",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "prog-src-wiki-outpost",
+   "title": "Outpost",
+   "url": "https://arcraiders.wiki/wiki/Outpost",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "prog-src-wiki-maps",
+   "title": "Maps",
+   "url": "https://arcraiders.wiki/wiki/Maps",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "prog-src-wiki-flames",
+   "title": "Flickering Flames 2026",
+   "url": "https://arcraiders.wiki/wiki/Flickering_Flames_2026",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "prog-src-at-tian-wen",
+   "title": "Tian Wen shop by unlock level",
+   "url": "https://arctracker.io/traders/tian-wen",
+   "kind": "community",
+   "author": "ARC Tracker",
+   "date": null
+  },
+  {
+   "id": "prog-src-at-lance",
+   "title": "Lance shop by unlock level",
+   "url": "https://arctracker.io/traders/lance",
+   "kind": "community",
+   "author": "ARC Tracker",
+   "date": null
+  },
+  {
+   "id": "prog-src-at-apollo",
+   "title": "Apollo shop by unlock level",
+   "url": "https://arctracker.io/traders/apollo",
+   "kind": "community",
+   "author": "ARC Tracker",
+   "date": null
+  },
+  {
+   "id": "prog-src-at-celeste",
+   "title": "Celeste shop by unlock level",
+   "url": "https://arctracker.io/traders/celeste",
+   "kind": "community",
+   "author": "ARC Tracker",
+   "date": null
+  },
+  {
+   "id": "prog-src-at-shani",
+   "title": "Shani shop by unlock level",
+   "url": "https://arctracker.io/traders/shani",
+   "kind": "community",
+   "author": "ARC Tracker",
+   "date": null
+  },
+  {
+   "id": "prog-src-at-trials",
+   "title": "Trials: this week, rewards and ranks",
+   "url": "https://arctracker.io/trials",
+   "kind": "community",
+   "author": "ARC Tracker",
+   "date": null
+  },
+  {
+   "id": "prog-src-mf-traders",
+   "title": "Trader database",
+   "url": "https://metaforge.app/arc-raiders/database/traders/page/1",
+   "kind": "community",
+   "author": "MetaForge",
+   "date": null
+  },
+  {
+   "id": "prog-src-mf-trials",
+   "title": "Weekly trials",
+   "url": "https://metaforge.app/arc-raiders/weekly-trials",
+   "kind": "community",
+   "author": "MetaForge",
+   "date": null
+  },
+  {
+   "id": "prog-src-dataset",
+   "title": "Community dataset (quest XP), patch 2.4.1",
+   "url": "https://github.com/djuvinall/arc-raiders-data",
+   "kind": "community",
+   "author": "djuvinall",
+   "date": "2026-11-15"
+  },
+  {
+   "id": "prog-src-wiki-quests",
+   "title": "Quests (XP is on each quest page)",
+   "url": "https://arcraiders.wiki/wiki/Quests",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-11-02"
+  },
+  {
+   "id": "prog-src-mf-skills",
+   "title": "Skill tree builder",
+   "url": "https://metaforge.app/arc-raiders/skill-builder",
+   "kind": "community",
+   "author": "MetaForge",
+   "date": null
+  },
+  {
+   "id": "prog-src-skycoach",
+   "title": "Leveling guide (site sells game services)",
+   "url": "https://skycoach.gg/blog/arc-raiders/articles/arc-raiders-leveling-guide",
+   "kind": "article",
+   "author": "Skycoach",
+   "date": "2026-02-26"
+  },
+  {
+   "id": "prog-src-wiki-shani",
+   "title": "Shani",
+   "url": "https://arcraiders.wiki/wiki/Shani",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "prog-src-keen",
+   "title": "Outpost storage: how to get more stash space",
+   "url": "https://www.keengamer.com/articles/guides/arc-raiders-outpost-storage-how-to-get-more-stash-space/",
+   "kind": "article",
+   "author": "KeenGamer",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "prog-src-ath-outpost",
+   "title": "Outpost: how to unlock, upgrade and use the Research workstation",
+   "url": "https://allthings.how/arc-raiders-outpost-how-to-unlock-upgrade-and-use-the-research-workstation/",
+   "kind": "article",
+   "author": "allthings.how",
+   "date": "2026-10-16"
+  },
+  {
+   "id": "prog-src-outputlag",
+   "title": "Nomadic Envoys this week, reset and calendar",
+   "url": "https://outputlag.com/guides/arc-raiders-nomadic-envoys/",
+   "kind": "article",
+   "author": "outputlag.com",
+   "date": null
+  },
+  {
+   "id": "prog-src-ggpass",
+   "title": "Frozen Trail Reward Pass guide",
+   "url": "https://games.gg/arc-raiders/guides/arc-raiders-frozen-trail-reward-pass/",
+   "kind": "article",
+   "author": "games.gg",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "prog-src-timesaver",
+   "title": "Research Points: what to unlock first (site sells game services)",
+   "url": "https://timesaver.gg/blog/arc-raiders-research-points-what-to-unlock-first",
+   "kind": "article",
+   "author": "timesaver.gg",
+   "date": "2026-10-12"
+  },
+  {
+   "id": "prog-src-grindout",
+   "title": "Leveling guide (sample raid XP screen)",
+   "url": "https://grindout.com/arc-raiders/guides/leveling",
+   "kind": "article",
+   "author": "grindout.com",
+   "date": "2026-07-20"
+  },
+  {
+   "id": "prog-src-gradar",
+   "title": "Embark may scrap Expeditions altogether",
+   "url": "https://www.gamesradar.com/games/third-person-shooter/after-ending-expeditions-until-2027-arc-raiders-may-scrap-the-whole-system-altogether-following-frozen-trail/",
+   "kind": "article",
+   "author": "GamesRadar",
+   "date": "2026-09-14"
+  },
+  {
+   "id": "prog-src-v-level",
+   "title": "The Fastest Way to Level Up in ARC Raiders (No Gear Fear)",
+   "url": "https://www.youtube.com/watch?v=2eLFZtVXg-0",
+   "kind": "video",
+   "author": "McBread",
+   "date": "2026-11-16"
+  },
+  {
+   "id": "prog-src-v-willy",
+   "title": "ARC Raiders FAST Leveling Guide after the Frozen Trail Update",
+   "url": "https://www.youtube.com/watch?v=pNAzYXBm_0c",
+   "kind": "video",
+   "author": "wilde willy gaming",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "prog-src-v-willy2",
+   "title": "15,000 XP in one quick raid",
+   "url": "https://www.youtube.com/watch?v=5_1JqPThmRo",
+   "kind": "video",
+   "author": "wilde willy gaming",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "prog-src-v-money",
+   "title": "How to Make Money Fast in ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=p0zlJROu1_g",
+   "kind": "video",
+   "author": "Raider Logic",
+   "date": "2026-11-08"
+  },
+  {
+   "id": "prog-src-v-stella",
+   "title": "9 minute route to farm money",
+   "url": "https://www.youtube.com/watch?v=D9J3_WVLHJo",
+   "kind": "video",
+   "author": "Dawsxon",
+   "date": "2026-10-11"
+  },
+  {
+   "id": "prog-src-v-stash",
+   "title": "How to Manage Your Stash and Outpost",
+   "url": "https://www.youtube.com/watch?v=F0lUvFtM_7Q",
+   "kind": "video",
+   "author": "Raider Logic",
+   "date": "2026-11-02"
+  },
+  {
+   "id": "prog-src-v-research",
+   "title": "How to Get Research Points (I Counted Every Run)",
+   "url": "https://www.youtube.com/watch?v=K9O_fNIe3m0",
+   "kind": "video",
+   "author": "Raider Logic",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "prog-src-v-outpost",
+   "title": "ARC Raiders Outpost: How to Unlock It",
+   "url": "https://www.youtube.com/watch?v=B4nspVyYiyY",
+   "kind": "video",
+   "author": "McBread",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "prog-src-v-arekkz",
+   "title": "Outpost and Research Station Guide",
+   "url": "https://www.youtube.com/watch?v=CQm-DOIVLLY",
+   "kind": "video",
+   "author": "Arekkz Gaming",
+   "date": "2026-10-11"
+  },
+  {
+   "id": "prog-src-v-pass",
+   "title": "The Fastest Way To Level Up Your Reward Pass",
+   "url": "https://www.youtube.com/watch?v=xPkJx0zI7CY",
+   "kind": "video",
+   "author": "alcurist",
+   "date": "2026-10-30"
+  },
+  {
+   "id": "prog-src-v-tree",
+   "title": "Frozen Trail Skill Tree: Everything You Need to Know",
+   "url": "https://www.youtube.com/watch?v=b2RXLEv0zI8",
+   "kind": "video",
+   "author": "McBread",
+   "date": "2026-10-07"
+  },
+  {
+   "id": "prog-src-v-perks",
+   "title": "The Actual BEST Arc Raiders Skill Tree Perks",
+   "url": "https://www.youtube.com/watch?v=aYGkbPccis0",
+   "kind": "video",
+   "author": "Fallout Plays",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "prog-src-v-trials",
+   "title": "How To Get 3 Stars Easy On The NEW Trials",
+   "url": "https://www.youtube.com/watch?v=k8MWAK5eKtU",
+   "kind": "video",
+   "author": "CrazyShoot2.0",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "prog-src-v-exp",
+   "title": "Every ARC Raiders Expedition Explained",
+   "url": "https://www.youtube.com/watch?v=nl7SWKD9Z2M",
+   "kind": "video",
+   "author": "Gen X Gaming",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "prog-src-v-break",
+   "title": "Took a Break From ARC Raiders? Here is Everything You Missed",
+   "url": "https://www.youtube.com/watch?v=wS81-ypAcAI",
+   "kind": "video",
+   "author": "Raider Logic",
+   "date": "2026-10-05"
+  },
+  {
+   "id": "prog-src-v-boss",
+   "title": "This Is The Best XP Farm in ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=fa8DsWqtej8",
+   "kind": "video",
+   "author": "VanyP",
+   "date": "2026-09-30"
+  }
+ ],
+ "guides": [
+  {
+   "id": "prog-fast-xp",
+   "title": "Level up quickly and safely",
+   "level": "beginner",
+   "summary": "Search as many containers as you can on a cheap kit, then leave alive.",
+   "steps": [
+    {
+     "title": "Pick up quests first",
+     "text": "Take every quest you can do on the map. Quests give XP since 2.0."
+    },
+    {
+     "title": "Bring a cheap kit",
+     "text": "A basic gun, light shield, bandages and rechargers. Do not bring anything you would miss."
+    },
+    {
+     "title": "Go to the nearest big building",
+     "text": "On Dam at first, then Buried City once it opens. Do not cross the map to reach a favourite spot."
+    },
+    {
+     "title": "Search everything",
+     "text": "Each ordinary container gives 200 XP, even if the container is empty. Search downed ARC too."
+    },
+    {
+     "title": "Avoid fights",
+     "text": "A search pays more than most small fights, and shooting brings company. If you hear a fight, choose another building."
+    },
+    {
+     "title": "Leave alive",
+     "text": "Getting out adds about 20% to your XP. Go when the buildings near you are done."
+    }
+   ],
+   "sources": [
+    "prog-src-v-level",
+    "prog-src-v-willy",
+    "prog-src-v-willy2",
+    "prog-src-wiki-xp",
+    "prog-src-off-20"
+   ]
+  },
+  {
+   "id": "prog-levels-0-25",
+   "title": "What to do at each level, 0 to 25",
+   "level": "beginner",
+   "summary": "The unlocks that matter and what to do when you reach them.",
+   "steps": [
+    {
+     "title": "Levels 0 to 6",
+     "text": "Basic guns, Mk. 1 augments and Light Shields are in the shops already. Do quests, buy the first stash upgrades and put points in Mobility."
+    },
+    {
+     "title": "Level 7",
+     "text": "More guns, attachments, Looting Mk. 2 and Hatch Keys appear in the shops. Move to a Looting Mk. 2 for loot runs."
+    },
+    {
+     "title": "Level 12",
+     "text": "Medium Shield, rare (blue) guns, gun parts and smoke grenades appear. Start using Medium Shields when you can afford to lose them."
+    },
+    {
+     "title": "Level 15",
+     "text": "Trials open. Do the easy ones each week for blueprints."
+    },
+    {
+     "title": "Level 18",
+     "text": "The Outpost project opens. Take a camera to Blue Gate."
+    },
+    {
+     "title": "Level 20",
+     "text": "The shops add Heavy Shield and Complex Gun Parts. The wiki says projects open here, but Embark said after 5 rounds in July, so look at the Projects tab earlier."
+    },
+    {
+     "title": "Level 25",
+     "text": "The Nomadic Envoys open. Save valuable ARC parts for 12 more stash slots."
+    }
+   ],
+   "sources": [
+    "prog-src-at-tian-wen",
+    "prog-src-at-lance",
+    "prog-src-at-apollo",
+    "prog-src-at-celeste",
+    "prog-src-at-shani",
+    "prog-src-wiki-trials",
+    "prog-src-ath-outpost",
+    "prog-src-wiki-projects",
+    "prog-src-wiki-envoy",
+    "prog-src-off-139"
+   ]
+  },
+  {
+   "id": "prog-skill-plan",
+   "title": "A skill point plan for a new player",
+   "level": "beginner",
+   "summary": "My plan, adapted from two creators' picks and checked against the 2.0 tree rules. The choice at point 32 is mine, because creators disagree on it. Points are listed in the order to spend them.",
+   "steps": [
+    {
+     "title": "Points 1 to 11: early Mobility",
+     "text": "Youthful Lungs 1, Nimble Climber 5, Fight Or Flight 5."
+    },
+    {
+     "title": "Point 12: free vaulting",
+     "text": "Vaults On Vaults On Vaults, the choice that opens at 10 points in Mobility."
+    },
+    {
+     "title": "Points 13 to 22: run longer",
+     "text": "Marathon Runner 5, then Swift Start 5."
+    },
+    {
+     "title": "Point 23: craft in raids",
+     "text": "In-round Crafting 1, in Survival."
+    },
+    {
+     "title": "Points 24 to 31: reach the end of Mobility",
+     "text": "Effortless Roll 5, Slip And Slide 3. That makes 30 points in Mobility."
+    },
+    {
+     "title": "Point 32: Wall Run",
+     "text": "You will be about level 31. It lets you run a few steps up a wall to reach a ledge. Creators disagree on this pick: Sprinting On Fumes goes further, but stamina items have not worked during its cooldown since update 2.1.0."
+    },
+    {
+     "title": "Points 33 to 43: start Conditioning",
+     "text": "Used To The Weight 1, Three Deep Breaths 5, Vigorous Vaulter 1, Stubborn Mule 3, then Mule's Gallop 1."
+    },
+    {
+     "title": "Points 44 to 54: carry more",
+     "text": "Broad Shoulders 5, Loaded Arms 1, Proficient Pryer 5."
+    },
+    {
+     "title": "Points 55 to 63: open Security Lockers",
+     "text": "Speedy Mule 5, Stubborn Mule 2 more, Downed But Determined 1, then Security Breach 1. Spend the last 13 as you like."
+    }
+   ],
+   "sources": [
+    "prog-src-v-perks",
+    "prog-src-v-tree",
+    "prog-src-wiki-skills",
+    "prog-src-off-210"
+   ]
+  },
+  {
+   "id": "prog-spend-coins",
+   "title": "What to spend Coins on first",
+   "level": "beginner",
+   "summary": "An order that keeps you playing and stops your stash from filling up.",
+   "steps": [
+    {
+     "title": "A cheap kit in reserve",
+     "text": "Keep enough for three spare kits before you buy anything big."
+    },
+    {
+     "title": "The first four stash upgrades",
+     "text": "55,000 Coins in total, for 96 more slots."
+    },
+    {
+     "title": "Workshop benches",
+     "text": "Benches take parts and not Coins, so keep the parts they need. Upgrade the ones you use most."
+    },
+    {
+     "title": "Stash up to 256 slots",
+     "text": "The next four upgrades cost 320,000 Coins together."
+    },
+    {
+     "title": "A skill reset, if you need one",
+     "text": "2,000 Coins for each point you have spent."
+    },
+    {
+     "title": "The expensive slots last",
+     "text": "280 slots cost 300,000. The Envoy slots at level 25 come next, then 304 and 328."
+    }
+   ],
+   "sources": [
+    "prog-src-wiki-stash",
+    "prog-src-wiki-skills",
+    "prog-src-wiki-envoy",
+    "prog-src-keen"
+   ]
+  },
+  {
+   "id": "prog-weekly",
+   "title": "Your weekly checklist",
+   "level": "beginner",
+   "summary": "Small jobs that pay for themselves.",
+   "steps": [
+    {
+     "title": "Every day",
+     "text": "Do the easy, medium and hard feat, and swap any that do not suit you."
+    },
+    {
+     "title": "Twice a week at least",
+     "text": "Finish all three feats on two days to reach all three pass milestones."
+    },
+    {
+     "title": "Tuesday",
+     "text": "Look at the new Trials from level 15, and the Envoy offers from level 25."
+    },
+    {
+     "title": "Every five raids",
+     "text": "Empty Scrappy, because he stops collecting when full."
+    }
+   ],
+   "sources": [
+    "prog-src-wiki-feats",
+    "prog-src-off-20",
+    "prog-src-wiki-trials",
+    "prog-src-outputlag",
+    "prog-src-wiki-scrappy"
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "id": "prog-search-xp",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Searching is the fastest safe XP",
+   "text": "An ordinary container gives 200 XP when you search it. It pays even if the container is empty or someone else opened it first, because you are paid for the search and not for the loot. Two creators showed this in raids after the 2.0 update. A February guide lists up to 500 for airdrops and some bodies, which I could not confirm for 2.0.",
+   "sources": [
+    "prog-src-v-level",
+    "prog-src-v-willy",
+    "prog-src-v-willy2",
+    "prog-src-skycoach"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-search-cancel",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "You can back out once the search starts",
+   "text": "If you only want XP, start the search, listen for the sound, then leave the menu and go to the next container. Stay for the loot when you need money or parts.",
+   "sources": [
+    "prog-src-v-level",
+    "prog-src-v-willy2"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-safe-return",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Getting out alive adds a fifth",
+   "text": "Leaving the raid alive adds a Safe Return Bonus of about 20% of the other XP you earned. A July raid screen shows 4,230 on top of 21,148, which is 20%, and a November video gives the same share. Surrendering or dying loses the bonus.",
+   "sources": [
+    "prog-src-v-level",
+    "prog-src-grindout"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-xp-kept",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "You keep XP when you die",
+   "text": "Your bag is lost, but the XP from searching, fighting and time still counts. One creator died early and still got nearly 4,500 XP.",
+   "sources": [
+    "prog-src-v-level"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-time-xp",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Time alone is slow XP",
+   "text": "You get 3 XP per second on the surface, or 180 a minute. One search is worth more than a minute of waiting, so keep moving between containers.",
+   "sources": [
+    "prog-src-wiki-xp",
+    "prog-src-v-level"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-fight-xp",
+   "topic": "getting-started",
+   "level": "advanced",
+   "title": "What fighting pays",
+   "text": "Damage to other players gives 5 XP per point. Wasps, Hornets and Surveyors give 3 per point. Leapers, Bastions, Bombardiers, Rocketeers and Matriarchs give 2. The wiki page is marked as unfinished and was last edited in November.",
+   "sources": [
+    "prog-src-wiki-xp"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-quest-xp",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "Quests pay XP now",
+   "text": "Since 2.0 (October 8, 2026) quests and their steps give XP. In the community dataset most quests give 2,500 to 10,000, and the first few give 1,000. Guides from before October say quests give no XP, which is out of date.",
+   "sources": [
+    "prog-src-off-20",
+    "prog-src-dataset",
+    "prog-src-at-tian-wen"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-quest-total",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "Quests alone can carry your early levels",
+   "text": "The 123 quests on the wiki add up to about 656,500 XP. That is as much as reaching level 28 from zero. This sum is our own, from the XP on each quest page, and it leaves out any extra XP for single steps.",
+   "sources": [
+    "prog-src-wiki-quests",
+    "prog-src-dataset",
+    "prog-src-wiki-xp"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-buried-city-route",
+   "topic": "looting",
+   "level": "beginner",
+   "title": "Buried City is the favourite XP map",
+   "text": "Two creators pick Buried City because its buildings are packed with drawers and lockers. They name the Hospital, Library, Research, Space Travel and Grandioso Apartments. Start with whichever is closest to where you land. The wiki says the map opens after 8 raids on one page and 6 on another.",
+   "sources": [
+    "prog-src-v-level",
+    "prog-src-v-willy",
+    "prog-src-wiki-maps"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-xp-rates",
+   "topic": "getting-started",
+   "level": "advanced",
+   "title": "What creators actually earn",
+   "text": "One creator showed 15,000 XP in 11 minutes and another 15,700 in one raid. The first says good runs pass 20,000 and claims about 100,000 an hour including menus. Expect much less while you are learning the buildings.",
+   "sources": [
+    "prog-src-v-level",
+    "prog-src-v-willy2"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-naked-run",
+   "topic": "getting-started",
+   "level": "advanced",
+   "title": "Bring almost nothing on XP runs",
+   "text": "Go in with only the Raider Tool or a cheap kit. If you find something good, put it in your Safe Pocket. Leaving alive is worth the walk for the 20% bonus; surrendering is faster but gives that up.",
+   "sources": [
+    "prog-src-v-willy",
+    "prog-src-v-level"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-boss-xp-old",
+   "topic": "getting-started",
+   "level": "advanced",
+   "title": "Old boss XP farms may not work",
+   "text": "A September 30 video got about 64,000 XP in 10 minutes by shooting inside a Matriarch with an Equalizer. That was before 2.0, and update 2.9.0 on December 8 changed Matriarch and Queen health. I found no test of it since, so do not plan around it.",
+   "sources": [
+    "prog-src-v-boss"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "prog-level-curve",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Levels get slower",
+   "text": "Level 1 needs 5,000 XP, level 10 needs 17,000, level 20 needs 28,000, and levels 67 to 75 need 50,000 each. Reaching level 75 takes 2,816,000 XP in total.",
+   "sources": [
+    "prog-src-wiki-xp"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-raids-to-level",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "How many raids to each unlock",
+   "text": "At 10,000 XP a raid, level 7 takes about 8 raids, level 12 about 17, level 15 about 23, level 20 about 36 and level 25 about 52. Quest XP makes it faster. This is arithmetic from the wiki XP table, not a measured result.",
+   "sources": [
+    "prog-src-wiki-xp"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-max-level",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "The top level is 75",
+   "text": "Level 75 is the cap and there is no season reset of your level. Only an Expedition, which you choose to join, sets your level back.",
+   "sources": [
+    "prog-src-wiki-xp",
+    "prog-src-wiki-skills",
+    "prog-src-wiki-exp"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-trader-levels",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Shops open up at levels 7, 12 and 20",
+   "text": "Traders show more items at Raider levels 7, 12 and 20. ARC Tracker lists the level for each item, and its stock matches the wiki shop pages edited on December 19. I found the levels themselves on that one current site, so check the lock shown in your own shop.",
+   "sources": [
+    "prog-src-at-tian-wen",
+    "prog-src-at-lance",
+    "prog-src-at-apollo",
+    "prog-src-at-celeste",
+    "prog-src-at-shani"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-hatch-key-level",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Hatch keys open at level 7 now",
+   "text": "Shani sells the Raider Hatch Key from level 7, for 9,000 Coins and two a day. Lists from before 2.0 say level 12.",
+   "sources": [
+    "prog-src-at-shani"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-unlocks-rounds",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "Maps open by raids played",
+   "text": "Maps do not use your level. The wiki lists Buried City at 8 raids, Spaceport 12, Blue Gate 18, Riven Tides 20, Stella Montis 24 and Pendola Pass 25. Its own Buried City page says 6.",
+   "sources": [
+    "prog-src-wiki-maps"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "prog-points",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "You get 76 skill points from levels",
+   "text": "Each level gives one point, for 76 at level 75. Expeditions gave up to 15 more, but they are paused.",
+   "sources": [
+    "prog-src-wiki-skills",
+    "prog-src-off-exp5"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-one-point",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "One point is enough to move on",
+   "text": "You only need one point in a small skill to open the next small skill on that path. You do not have to max it. The big choices also need 10, 30 or 40 points spent in that branch.",
+   "sources": [
+    "prog-src-wiki-skills",
+    "prog-src-v-tree"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-respec",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "Changing your mind costs 2,000 Coins a point",
+   "text": "A reset clears the whole tree, never just one branch. With 20 points spent it costs 40,000 Coins, and with all 76 it costs 152,000. Reset early if you want to, while it is cheap.",
+   "sources": [
+    "prog-src-wiki-skills",
+    "prog-src-v-break"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-fumes",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "Think twice about Sprinting On Fumes",
+   "text": "This choice at 30 Mobility points keeps you sprinting on empty, but your stamina then takes long to come back. Since update 2.1.0 (October 13, 2026) stamina items do not work during that cooldown. Creators disagree: Fallout Plays and McBread picked it first in early October, Huuge later timed about 30 seconds of exhaustion, and Diggy says it gets him downed more often. If you are unsure, take Wall Run.",
+   "sources": [
+    "prog-src-off-210",
+    "prog-src-v-perks",
+    "prog-src-v-tree",
+    "prog-src-v-huuge",
+    "prog-src-v-diggy"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "prog-free-vault",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "Take free vaulting at 10 points",
+   "text": "At the first Mobility choice, Vaults On Vaults On Vaults removes the stamina cost of vaulting. Two creators prefer it to Vault Spring.",
+   "sources": [
+    "prog-src-v-perks",
+    "prog-src-v-tree"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-craft-one",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "Put one point in In-round Crafting",
+   "text": "This first Survival skill costs one point and lets you make bandages, shield rechargers and adrenaline shots during a raid.",
+   "sources": [
+    "prog-src-v-perks",
+    "prog-src-v-tree"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-loaded-arms",
+   "topic": "skills",
+   "level": "advanced",
+   "title": "Loaded Arms is a cheap way to carry more",
+   "text": "This one-point skill halves the weight of equipped guns. In one test it went from 18.5 to 9.2. Broad Shoulders adds up to 10 more weight for five points.",
+   "sources": [
+    "prog-src-v-perks",
+    "prog-src-mf-skills"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-skip-skills",
+   "topic": "skills",
+   "level": "advanced",
+   "title": "Skills one tester would skip",
+   "text": "Fallout Plays tested every skill and rated Weapon Bash, Off The Wall, Sure-Footed Scrambler, Stylish Landing and Vault 'N' Carry as poor. This is one person's opinion from October.",
+   "sources": [
+    "prog-src-v-perks"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-stash-costs",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "What each stash upgrade costs",
+   "text": "You start with 64 slots and each upgrade adds 24. The prices are 5,000, 10,000, 15,000, 25,000, 40,000, 60,000, 90,000, 130,000, 300,000, 750,000 and 1,500,000 Coins, ending at 328 slots. The full list comes from the wiki; a second site confirms the last two prices.",
+   "sources": [
+    "prog-src-wiki-stash",
+    "prog-src-keen"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-stash-order",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Buy the first four stash upgrades early",
+   "text": "The first four cost 55,000 Coins together and give 96 slots. The last two cost 2,250,000 for 48 slots, so leave those until you have nothing better to buy.",
+   "sources": [
+    "prog-src-wiki-stash"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-stash-value",
+   "topic": "economy",
+   "level": "advanced",
+   "title": "The Envoy is cheaper than the last stash upgrades",
+   "text": "From level 25 the Nomadic Envoys give 12 slots for ARC parts worth 200,000, then 12 more for 400,000. That is about 16,700 and 33,300 a slot. The last two Coin upgrades cost about 31,300 and 62,500 a slot. An Expedition would reset the Envoy slots.",
+   "sources": [
+    "prog-src-wiki-envoy",
+    "prog-src-keen",
+    "prog-src-wiki-stash"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-sell-five-k",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Blueprints and designs sell for 5,000",
+   "text": "Blueprints you already know, furniture designs and weapon stencils each sold for 5,000 Coins in a November video. Learn a new blueprint before you sell spares.",
+   "sources": [
+    "prog-src-v-money",
+    "prog-src-v-stella"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-loot-run",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "A loot run for Coins",
+   "text": "Run the same Buried City buildings, but wait for the loot and take trinkets first, because they are small and sell well. One creator did 15 raids in a little over 2 hours, got out of 13, and ended more than 400,000 Coins up.",
+   "sources": [
+    "prog-src-v-level"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-mk2",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Looting Mk. 2 suits money runs",
+   "text": "Its extra trinket slots and second Safe Pocket let you bring home more. Two creators use it for money. Lance sells one a day for 6,000 Coins, from level 7.",
+   "sources": [
+    "prog-src-v-level",
+    "prog-src-v-money",
+    "prog-src-at-lance"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-old-town",
+   "topic": "economy",
+   "level": "advanced",
+   "title": "Old Town on Pendola Pass pays well",
+   "text": "Raider Logic counted eight raids of an Old Town route and averaged about 110,000 Coins in 14 minutes, with a best of 196,000. Start at the pharmacy. The map opens after 25 raids, and this was measured in November.",
+   "sources": [
+    "prog-src-v-money",
+    "prog-src-wiki-maps"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-stella-run",
+   "topic": "economy",
+   "level": "advanced",
+   "title": "Stella Montis for quick money",
+   "text": "One creator aims for 40,000 to 60,000 Coins a raid, going to Assembly first and Medical second and taking blue and purple items left on tables. The raid shown made 68,000. It relied on friendly solo lobbies.",
+   "sources": [
+    "prog-src-v-stella"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-buy-on-demand",
+   "topic": "economy",
+   "level": "advanced",
+   "title": "Buy basics just before you need them",
+   "text": "Once you have plenty of Coins, stop storing shield rechargers, adrenaline shots, common ammo and defibrillators. Lance and Tian Wen sell them without a daily limit, so they do not need a stash slot. Keep launcher ammo and energy clips, which are limited.",
+   "sources": [
+    "prog-src-v-stash",
+    "prog-src-at-lance",
+    "prog-src-at-tian-wen"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-mods-on-guns",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Keep attachments on your guns",
+   "text": "A loose attachment takes a whole stash slot. Put it on a stored gun, or sell or recycle it.",
+   "sources": [
+    "prog-src-v-stash"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-cheap-kit",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Use a kit you can lose",
+   "text": "A Burletta, a light shield, healing, rechargers and a looting augment is enough for loot runs. One good raid pays for several of these, so a lost kit does not set you back.",
+   "sources": [
+    "prog-src-v-level"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-ceasefire-money",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Ceasefire is safer but pays less",
+   "text": "Embark lowers the loot in Ceasefire raids: the rarest drops become more items one tier down. Use it to learn a map or finish a quest.",
+   "sources": [
+    "prog-src-off-pve"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-envoy",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "The Nomadic Envoys open at level 25",
+   "text": "They trade for items instead of Coins, and new offers come every Tuesday at 13:00 UTC. As of December 22 a bug hides the holiday calendar from players below level 25.",
+   "sources": [
+    "prog-src-wiki-envoy",
+    "prog-src-outputlag",
+    "prog-src-off-211"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-outpost-18",
+   "topic": "crafting",
+   "level": "beginner",
+   "title": "The Outpost opens at level 18",
+   "text": "The Sheltered Retreat project appears in the Outpost tab at level 18. It is separate from other projects, which open after 5 rounds or at level 20, depending on the source.",
+   "sources": [
+    "prog-src-ath-outpost",
+    "prog-src-v-arekkz",
+    "prog-src-keen",
+    "prog-src-off-139",
+    "prog-src-wiki-projects"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-outpost-steps",
+   "topic": "crafting",
+   "level": "beginner",
+   "title": "Three steps to your Outpost",
+   "text": "First photograph a farmland house at the Ruined Homestead on Blue Gate. Then hand in 3 Planks, 5 Sheet Metal, 10 ARC Alloy and 3 Advanced Electrical Components. Last, deal 800 damage to flying ARC and 300 to Bullies. Damage adds up across raids.",
+   "sources": [
+    "prog-src-wiki-outpost",
+    "prog-src-v-outpost",
+    "prog-src-ath-outpost"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-camera",
+   "topic": "crafting",
+   "level": "beginner",
+   "title": "Get the camera cheaply",
+   "text": "The Frozen Trail pass has a basic camera at level 2. Shani also sells one for 1,920 Coins. Put it in a quick use slot before the raid.",
+   "sources": [
+    "prog-src-v-outpost",
+    "prog-src-ggpass",
+    "prog-src-at-shani",
+    "prog-src-wiki-shani"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-seeds-planks",
+   "topic": "crafting",
+   "level": "beginner",
+   "title": "Save seeds for Planks and Sheet Metal",
+   "text": "Celeste sells both for 3 Assorted Seeds each from the start. The Outpost and Research Station need a lot of them.",
+   "sources": [
+    "prog-src-at-celeste",
+    "prog-src-v-outpost",
+    "prog-src-v-arekkz"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-racks",
+   "topic": "crafting",
+   "level": "advanced",
+   "title": "Weapon racks free stash slots",
+   "text": "A gun on an Outpost rack no longer uses a stash slot. The Sturdy rack holds 4 guns for 10 Sheet Metal, which is better value than the Battered one, which holds 3 for the same price.",
+   "sources": [
+    "prog-src-keen",
+    "prog-src-v-stash",
+    "prog-src-ath-outpost"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-paperbacks",
+   "topic": "crafting",
+   "level": "beginner",
+   "title": "Keep research books",
+   "text": "Study them at the Research Station for points: Battered Paperback 50, Raider Logbook 100, Exodus Technical Handbook 150, ARC Data Module 200 and Frigate Diagnostic Node 1,000. Keep 5 Paperbacks aside, because the station itself needs them.",
+   "sources": [
+    "prog-src-v-research",
+    "prog-src-v-outpost",
+    "prog-src-wiki-outpost"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-research-spend",
+   "topic": "crafting",
+   "level": "advanced",
+   "title": "Use research points for blueprints you lack",
+   "text": "The Research Station can make blueprints you never found, mostly for 1,000 to 4,500 points plus parts. Weapon amplification costs 5,000 points for each upgrade and needs level 4, so it comes last.",
+   "sources": [
+    "prog-src-v-research",
+    "prog-src-timesaver",
+    "prog-src-v-outpost"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-scrappy-time",
+   "topic": "crafting",
+   "level": "beginner",
+   "title": "Longer raids mean more from Scrappy",
+   "text": "What Scrappy brings steps up after 1, 6 and 15 minutes in a raid. He fills up after 5 raids, so empty him often.",
+   "sources": [
+    "prog-src-wiki-scrappy"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-candleberry",
+   "topic": "crafting",
+   "level": "advanced",
+   "title": "Feed Scrappy Candleberries for Outpost parts",
+   "text": "You can queue up to six items to change what he finds. Candleberries bring Planks, Sheet Metal and Research Station materials.",
+   "sources": [
+    "prog-src-wiki-scrappy",
+    "prog-src-v-stash"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "prog-activate-pass",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Check which reward pass is active",
+   "text": "Your points go only to the active pass, and you must pick it yourself in the Reward Pass tab. Start with the free Frozen Trail track, which has guns and gadgets.",
+   "sources": [
+    "prog-src-off-20",
+    "prog-src-ggpass",
+    "prog-src-v-pass"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-pass-gear",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "The free pass gives real gear",
+   "text": "The free Frozen Trail track includes a Bantam at level 4, a Grappling Hook at 6, a Stiletto at 8 and the Grappling Hook blueprint at 12. The paid track has no guns or gear, only cosmetics and about 1,100 Raider Tokens.",
+   "sources": [
+    "prog-src-ggpass",
+    "prog-src-off-pass"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-feats",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Do your three daily feats",
+   "text": "You get one easy, one medium and one hard feat a day, worth 15, 25 and 50 points. You can swap each up to three times.",
+   "sources": [
+    "prog-src-wiki-feats",
+    "prog-src-off-20"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-milestones",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Hit the weekly pass milestones first",
+   "text": "Feats also give 1, 2 or 3 progress, and 4, 8 and 12 progress each pay 250 points. Finishing all three feats on two days is enough for all 750.",
+   "sources": [
+    "prog-src-off-20",
+    "prog-src-wiki-feats",
+    "prog-src-v-pass"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-pass-time",
+   "topic": "getting-started",
+   "level": "advanced",
+   "title": "The full pass takes about seven weeks",
+   "text": "It has 60 levels at 150 points each, or 9,000 in total. Every feat plus every milestone gives about 1,380 a week. Embark says the Frozen Trail and Legacy passes do not expire, so there is no rush.",
+   "sources": [
+    "prog-src-ggpass",
+    "prog-src-v-pass",
+    "prog-src-off-29pass",
+    "prog-src-off-20"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-flames-pass",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "The free Flickering Flames pass ends December 28",
+   "text": "This small holiday pass gives the base Ragno outfit for free until December 28, 2026. Embark gives no hour, so finish by December 27. It does not replace the Frozen Trail pass. Points go to one pass at a time, so choose the outfit or the gear.",
+   "sources": [
+    "prog-src-off-29pass",
+    "prog-src-off-20"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-flames-project",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "The holiday project ends on December 28",
+   "text": "Flickering Flames gives guns and attachments for hand-ins such as Durable Cloth, Batteries and Candleberries. Embark says it runs until December 28, 2026 and gives no hour. The wiki says December 27, so finish before then. Part 2 needs Part 1 done first. Sources disagree on when projects open: Embark said after 5 rounds in July, and the wiki said level 20 in November. Look at your Projects tab after five raids.",
+   "sources": [
+    "prog-src-xbox",
+    "prog-src-wiki-flames",
+    "prog-src-off-290",
+    "prog-src-wiki-projects",
+    "prog-src-off-139"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "prog-trials-15",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "Trials open at level 15",
+   "text": "You get five weekly challenges. Reaching 1,000, 2,000 and 3,000 points on one gives an item or blueprint each time. Only your best raid for each challenge counts, and points are added when you leave alive.",
+   "sources": [
+    "prog-src-wiki-trials",
+    "prog-src-at-trials"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-trials-why",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "Trials are a steady source of blueprints",
+   "text": "The rewards are random, but the pool includes gun blueprints. Look at the five challenges each Tuesday and do the easy ones with quests on the same map.",
+   "sources": [
+    "prog-src-wiki-trials",
+    "prog-src-mf-trials"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-trials-week12",
+   "topic": "quests",
+   "level": "advanced",
+   "title": "Easy trials until December 29",
+   "text": "Opening containers in the Buried City Hospital gives 200 points each, so 15 reach the top reward. Looting ARC parts gives 120 each, so 25 are enough. Someone else having opened the container does not matter.",
+   "sources": [
+    "prog-src-mf-trials",
+    "prog-src-v-trials"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-trials-rank",
+   "topic": "quests",
+   "level": "advanced",
+   "title": "No trials score means you drop a rank",
+   "text": "If you score nothing in a week, you are demoted automatically. Ranks only affect cosmetics at the end of Season 6, on January 12, 2027.",
+   "sources": [
+    "prog-src-at-trials",
+    "prog-src-off-trials"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-expeditions",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "Ignore Expeditions for now",
+   "text": "An Expedition is an optional reset of level, stash, Coins, blueprints and workshop. The fifth ended on September 29, 2026 and they are paused until early 2027 with no date. In September Embark's producer said the system may even be scrapped.",
+   "sources": [
+    "prog-src-off-exp5",
+    "prog-src-wiki-exp",
+    "prog-src-gradar",
+    "prog-src-v-exp"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "prog-no-wipe",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Nothing you earn now is on a timer",
+   "text": "There is no forced wipe. Only a player who signs up for an Expedition is reset, and none is open. Your level, stash and blueprints stay.",
+   "sources": [
+    "prog-src-wiki-exp",
+    "prog-src-off-exp5",
+    "prog-src-v-exp"
+   ],
+   "checked": "confirmed"
+  }
+ ],
+ "unlocks": [
+  {
+   "level": 7,
+   "what": "Tian Wen (guns) adds: Arpeggio I, Bantam I, Burletta I, Il Toro I, Angled Grip I, Angled Grip II, Angled Grip III, Extended Light Mag I, Extended Light Mag II, Extended Medium Mag II, Muzzle Brake I, Shotgun Choke II, Silencer I, Stable Stock III, Vertical Grip II",
+   "sources": [
+    "prog-src-at-tian-wen"
+   ]
+  },
+  {
+   "level": 7,
+   "what": "Lance (healing and armor) adds: Combat Mk. 2, Looting Mk. 2, Tactical Mk. 2, Defibrillator, Herbal Bandage, Surge Shield Recharger",
+   "sources": [
+    "prog-src-at-lance"
+   ]
+  },
+  {
+   "level": 7,
+   "what": "Apollo (grenades and gadgets) adds: Barricade Kit, Dockmaster's Detector, Pulse Mine, Recorder, Seeker Grenade, Shrapnel Grenade, Snap Blast Grenade",
+   "sources": [
+    "prog-src-at-apollo"
+   ]
+  },
+  {
+   "level": 7,
+   "what": "Celeste (materials, paid in seeds) adds: Battery, Canister, Duct Tape, Great Mullein, Magnet, Oil, Simple Gun Parts, Steel Spring, Wires",
+   "sources": [
+    "prog-src-at-celeste"
+   ]
+  },
+  {
+   "level": 7,
+   "what": "Shani (cameras and keys) adds: Raider Hatch Key",
+   "sources": [
+    "prog-src-at-shani"
+   ]
+  },
+  {
+   "level": 12,
+   "what": "Tian Wen (guns) adds: Osprey I, Rascal I, Renegade I, Torrente I, Energy Clip, Launcher Ammo",
+   "sources": [
+    "prog-src-at-tian-wen"
+   ]
+  },
+  {
+   "level": 12,
+   "what": "Lance (healing and armor) adds: Combat Mk. 3 (Flanking), Looting Mk. 3 (Cautious), Tactical Mk. 3 (Healing), Medium Shield, Sterilized Bandage",
+   "sources": [
+    "prog-src-at-lance"
+   ]
+  },
+  {
+   "level": 12,
+   "what": "Apollo (grenades and gadgets) adds: Blaze Grenade, Heavy Fuze Grenade, Smoke Grenade, Surge Coil, Tagging Grenade, Trigger 'Nade, Zipline",
+   "sources": [
+    "prog-src-at-apollo"
+   ]
+  },
+  {
+   "level": 12,
+   "what": "Celeste (materials, paid in seeds) adds: Heavy Gun Parts, Light Gun Parts, Medium Gun Parts, Moss, Processor, Rope, Sensors, Speaker Component, Steel Cable, Synthesized Fuel, Syringe, Voltage Converter",
+   "sources": [
+    "prog-src-at-celeste"
+   ]
+  },
+  {
+   "level": 12,
+   "what": "Shani (cameras and keys) adds: Advanced Camera, Fireworks Box",
+   "sources": [
+    "prog-src-at-shani"
+   ]
+  },
+  {
+   "level": 15,
+   "what": "Trials: five weekly challenges that give items and blueprints",
+   "sources": [
+    "prog-src-wiki-trials"
+   ]
+  },
+  {
+   "level": 18,
+   "what": "The Sheltered Retreat project, which unlocks your Outpost and Research Station",
+   "sources": [
+    "prog-src-ath-outpost",
+    "prog-src-keen",
+    "prog-src-v-arekkz"
+   ]
+  },
+  {
+   "level": 20,
+   "what": "Tian Wen (guns) adds: Padded Stock",
+   "sources": [
+    "prog-src-at-tian-wen"
+   ]
+  },
+  {
+   "level": 20,
+   "what": "Lance (healing and armor) adds: Heavy Shield",
+   "sources": [
+    "prog-src-at-lance"
+   ]
+  },
+  {
+   "level": 20,
+   "what": "Celeste (materials, paid in seeds) adds: Complex Gun Parts, Exodus Modules",
+   "sources": [
+    "prog-src-at-celeste"
+   ]
+  },
+  {
+   "level": 20,
+   "what": "Projects: hand in items for guns, gear and Raider Tokens. Disputed: the wiki says level 20, but Embark said after 5 rounds in July 2026",
+   "sources": [
+    "prog-src-wiki-projects",
+    "prog-src-off-139"
+   ]
+  },
+  {
+   "level": 25,
+   "what": "Nomadic Envoys: weekly item trades and up to 24 more stash slots",
+   "sources": [
+    "prog-src-wiki-envoy",
+    "prog-src-mf-traders",
+    "prog-src-outputlag"
+   ]
+  },
+  {
+   "level": 75,
+   "what": "The highest level, with 76 skill points earned from levels",
+   "sources": [
+    "prog-src-wiki-skills",
+    "prog-src-wiki-xp"
+   ]
+  }
+ ]
+}

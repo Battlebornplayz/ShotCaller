@@ -1,7 +1,9 @@
-import { useEffect, useRef, useState, type ComponentType } from 'react';
-import type { HotkeyAction, RunningGame, Settings } from '../shared/types';
+import { useEffect, useState, type ComponentType } from 'react';
+import type { RunningGame, Settings } from '../shared/types';
 import { SkillshotPanel } from './skillshot-city/overlay';
 import { FortniteCard } from './fortnite/overlay';
+import { useOverlayActions } from './overlayActions';
+import { ArcLookPanel } from './arc-raiders/overlay';
 
 /**
  * Renderer-side registry of overlay panels, keyed "<moduleId>/<panelId>" to match the
@@ -14,15 +16,6 @@ export interface PanelProps {
   hotkeys: Settings['hotkeys'] | null;
   /** Second-monitor window: room for the richer layout. */
   wide: boolean;
-}
-
-/** Runs `fn` for every hotkey action sent to the overlay. */
-export function useOverlayActions(fn: (action: HotkeyAction) => void): void {
-  const ref = useRef(fn);
-  useEffect(() => {
-    ref.current = fn;
-  });
-  useEffect(() => window.shotcaller.onOverlayAction((e) => ref.current(e.action)), []);
 }
 
 function Keycap({ accel }: { accel: string | undefined }) {
@@ -88,4 +81,5 @@ export const overlayPanels: Record<string, ComponentType<PanelProps>> = {
   'skillshot-city/round': SkillshotRoundPanel,
   'generic/session': GenericSessionPanel,
   'fortnite/card': FortniteCard,
+  'arc-raiders/look': ArcLookPanel,
 };

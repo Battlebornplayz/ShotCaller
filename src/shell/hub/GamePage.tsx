@@ -6,6 +6,7 @@ import { GameHero } from '../games/GameHero';
 import { SkillshotHub } from '../../../games/skillshot-city/SkillshotHub';
 import { FortniteHub } from '../../../games/fortnite/FortniteHub';
 import { DbdHub } from '../../../games/dbd/DbdHub';
+import { ArcHub } from '../../../games/arc-raiders/ArcHub';
 import { GameModules } from '../../modules/Placements';
 
 type Filter = 'all' | 'unlocked' | 'locked';
@@ -41,6 +42,7 @@ export function GamePage({ game }: { game: LibraryGame }) {
       {game.moduleId === 'skillshot-city' && <SkillshotHub />}
       {game.moduleId === 'fortnite' && <FortniteHub />}
       {game.moduleId === 'dbd' && <DbdHub />}
+      {game.moduleId === 'arc-raiders' && <ArcHub />}
 
       <GameModules game={game} />
 

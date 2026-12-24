@@ -12,6 +12,9 @@ import {
   type SettingsPatch,
 } from '../shared/types';
 import { DEFAULT_FORTNITE_SETTINGS } from '../shared/fortnite';
+import { ARC_REGIONS, type ArcRegion } from '../shared/arcConditions';
+import { ARC_BENCHES, ARC_LEAVE, ARC_RISKS } from '../shared/arcRaid';
+import { ARC_CARD_PARTS, ARC_COMPARE, ARC_CORNERS, ARC_GUN_TYPES, ARC_TOP_LINES, DEFAULT_ARC_SETTINGS } from '../shared/arcRaiders';
 import type { AiProvider } from '../shared/ai';
 
 const DEFAULTS: Settings = {
@@ -25,6 +28,7 @@ const DEFAULTS: Settings = {
   startup: { launchAtLogin: true, onGameLaunch: 'overlay', closeToTray: true },
   skillshot: { offerSound: true, memoryReader: false, screenReader: true, cardScale: 1 },
   fortnite: { ...DEFAULT_FORTNITE_SETTINGS, card: { ...DEFAULT_FORTNITE_SETTINGS.card }, mapLayer: { ...DEFAULT_FORTNITE_SETTINGS.mapLayer } },
+  arc: { ...DEFAULT_ARC_SETTINGS },
   mcp: { enabled: false, allowActions: false, chat: false, provider: 'claude', chatMonitor: false, modules: false, modulesSafeMode: false },
 };
 
@@ -66,6 +70,11 @@ export function isValidAccelerator(value: string): boolean {
   return mods.length > 0 || isFunctionKey(key);
 }
 
+/** The known values in a list, in their usual order. An empty list is a choice; anything else falls back. */
+function someOf<T extends string>(value: unknown, allowed: readonly T[], fallback: T[]): T[] {
+  return Array.isArray(value) ? allowed.filter((a) => value.includes(a)) : fallback;
+}
+
 function oneOf<T extends string>(value: unknown, allowed: readonly T[], fallback: T): T {
   return allowed.includes(value as T) ? (value as T) : fallback;
 }
@@ -93,6 +102,7 @@ function sanitize(input: unknown): Settings {
   const fortnite = obj(raw.fortnite);
   const fnCard = obj(fortnite.card);
   const FN = DEFAULTS.fortnite;
+  const arc = obj(raw.arc);
   const mcp = obj(raw.mcp);
   const hotkeysRaw = obj(raw.hotkeys);
   const popups = obj(raw.popups);
@@ -143,6 +153,52 @@ function sanitize(input: unknown): Settings {
       chatMonitor: bool(mcp.chatMonitor, DEFAULTS.mcp.chatMonitor),
       modules: bool(mcp.modules, DEFAULTS.mcp.modules),
       modulesSafeMode: bool(mcp.modulesSafeMode, DEFAULTS.mcp.modulesSafeMode),
+    },
+    arc: {
+      look: oneOf(arc.look, ['sunset', 'plain'], DEFAULTS.arc.look),
+      typeColors: Object.fromEntries(
+        ARC_GUN_TYPES.flatMap((t) => {
+          const color = obj(arc.typeColors)[t];
+          return typeof color === 'string' && /^#[0-9a-f]{6}$/i.test(color) ? [[t, color]] : [];
+        }),
+      ),
+      big: oneOf(arc.big, ['name', 'type'], DEFAULTS.arc.big),
+      cardSize: oneOf(arc.cardSize, ['small', 'full'], DEFAULTS.arc.cardSize),
+      corner: oneOf(arc.corner, [...ARC_CORNERS], DEFAULTS.arc.corner),
+      top: someOf(arc.top, ARC_TOP_LINES, DEFAULTS.arc.top),
+      parts: someOf(arc.parts, ARC_CARD_PARTS, DEFAULTS.arc.parts),
+      compare: someOf(arc.compare, ARC_COMPARE, DEFAULTS.arc.compare),
+      myGun: typeof arc.myGun === 'string' ? arc.myGun.slice(0, 80) : null,
+      region: typeof arc.region === 'string' && Object.hasOwn(ARC_REGIONS, arc.region) ? (arc.region as ArcRegion) : null,
+      map: typeof arc.map === 'string' ? arc.map.slice(0, 80) : null,
+      trip: oneOf(arc.trip, ['loot', 'fight'], DEFAULTS.arc.trip),
+      squad: bool(arc.squad, DEFAULTS.arc.squad),
+      monitor: {
+        on: bool(obj(arc.monitor).on, DEFAULTS.arc.monitor.on),
+        displayId: finite(obj(arc.monitor).displayId) ? (obj(arc.monitor).displayId as number) : null,
+      },
+      voice: bool(arc.voice, DEFAULTS.arc.voice),
+      approaches: oneOf(arc.approaches, ['all', 'mine'], DEFAULTS.arc.approaches),
+      risk: oneOf(arc.risk, ARC_RISKS, DEFAULTS.arc.risk),
+      leaveAt: ARC_LEAVE.find((m) => m === arc.leaveAt) ?? DEFAULTS.arc.leaveAt,
+      bagWorth: finite(arc.bagWorth) ? Math.min(9_999_999, Math.max(0, Math.round(arc.bagWorth))) : DEFAULTS.arc.bagWorth,
+      raid:
+        finite(obj(arc.raid).endsAt) && finite(obj(arc.raid).bag)
+          ? { endsAt: obj(arc.raid).endsAt as number, bag: Math.max(0, obj(arc.raid).bag as number) }
+          : null,
+      buildFirst: oneOf(arc.buildFirst, ARC_BENCHES, DEFAULTS.arc.buildFirst),
+      built: Object.fromEntries(
+        ARC_BENCHES.flatMap((b) => {
+          const level = obj(arc.built)[b];
+          return finite(level) && level >= 1 ? [[b, Math.min(5, Math.round(level))]] : [];
+        }),
+      ),
+      explainTerms: bool(arc.explainTerms, DEFAULTS.arc.explainTerms),
+      escapes: finite(arc.escapes) ? Math.min(99_999, Math.max(0, Math.round(arc.escapes))) : 0,
+      setupDone: bool(arc.setupDone, DEFAULTS.arc.setupDone),
+      screenReader: bool(arc.screenReader, DEFAULTS.arc.screenReader),
+      recorder: bool(arc.recorder, DEFAULTS.arc.recorder),
+      level: finite(arc.level) && arc.level >= 1 ? Math.min(999, Math.round(arc.level)) : null,
     },
     startup: {
       launchAtLogin: bool(startup.launchAtLogin, DEFAULTS.startup.launchAtLogin),
@@ -229,6 +285,7 @@ export function updateSettings(patch: SettingsPatch): Settings {
       monitor: { ...prev.fortnite.monitor, ...obj(obj(p.fortnite).monitor) },
       mapLayer: { ...prev.fortnite.mapLayer, ...obj(obj(p.fortnite).mapLayer) },
     },
+    arc: { ...prev.arc, ...obj(p.arc) },
     mcp: { ...prev.mcp, ...obj(p.mcp) },
   };
   // Rebinding a combination another action already uses moves it: the old action is unbound.

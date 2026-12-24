@@ -141,6 +141,12 @@ export const IPC = {
   fortniteSquadJoin: 'fortnite:squad-join',
   fortniteSquadLeave: 'fortnite:squad-leave',
   fortniteDisplays: 'fortnite:displays',
+  arcLiveGet: 'arc:live-get',
+  arcLiveChanged: 'arc:live-changed',
+  arcConditions: 'arc:conditions',
+  arcOpenShots: 'arc:open-shots',
+  arcShowMonitor: 'arc:show-monitor',
+
   dbdGet: 'dbd:get',
   dbdChanged: 'dbd:changed',
   dbdData: 'dbd:data',

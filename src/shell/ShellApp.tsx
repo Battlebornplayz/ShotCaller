@@ -106,8 +106,8 @@ export function ShellApp() {
           {game ? (
             <>
               <GamePage game={game} />
-              {/* DbD has its own Ask AI tab. */}
-              {game.moduleId !== 'dbd' && <AiChatDrawer page={game.name} />}
+              {/* These have their own Ask AI tab. */}
+              {game.moduleId !== 'dbd' && game.moduleId !== 'arc-raiders' && <AiChatDrawer page={game.name} />}
             </>
           ) : section === 'home' ? (
             <HomePage onOpenGame={onSelectGame} />

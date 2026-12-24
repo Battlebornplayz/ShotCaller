@@ -34,8 +34,8 @@ type Ev = Record<string, any>;
 const RUN_LIMIT_MS = 5 * 60_000;
 const MAX_MESSAGES = 200;
 
-const CHAT_PROMPT = `You are Ask AI inside ShotCaller, a game companion app on the player's PC (game library, achievements, and helpers for Dead by Daylight, Fortnite and Skillshot City). Each message starts with the ShotCaller page the player is on, in brackets: use it as context, not as something to answer.
-- Use ShotCaller's tools to check facts (games_ for the library and achievements, dbd_, fortnite_, skillshot_ for each game) and to save things. You have no other tools: you can't run commands, read files or browse.
+const CHAT_PROMPT = `You are Ask AI inside ShotCaller, a game companion app on the player's PC (game library, achievements, and helpers for Dead by Daylight, Fortnite, Skillshot City and ARC Raiders). Each message starts with the ShotCaller page the player is on, in brackets: use it as context, not as something to answer.
+- Use ShotCaller's tools to check facts (games_ for the library and achievements, dbd_, fortnite_, skillshot_, arc_ for each game) and to save things. You have no other tools: you can't run commands, read files or browse.
 - Replies show in a small chat panel: keep them short (a few lines or a short list), plain words, basic Markdown only (bold, lists). No tables, no headings.
 - When asked for a Dead by Daylight build: look the perks up, save it with dbd_save_build and give one line per perk on why. If a tool that changes things isn't available, give the answer in chat and say they can turn on "Let the AI change things" in ShotCaller's Settings → Ask AI.`;
 
@@ -113,6 +113,16 @@ function toolLabel(name: string, a: Record<string, unknown>): string {
       return 'Deleted a build';
     case 'dbd_status':
       return 'Checked your DbD info';
+    case 'arc_search':
+      return `Searched the ARC Raiders guide for “${q('query')}”`;
+    case 'arc_get':
+      return `Read ${q('name')}`;
+    case 'arc_list':
+      return `Listed ARC Raiders ${q('kind')}s`;
+    case 'arc_tips':
+      return 'Read ARC Raiders tips';
+    case 'arc_now':
+      return 'Checked what you’re looking at';
     case 'games_list':
       return 'Looked at your games';
     case 'games_now_playing':

@@ -14,6 +14,8 @@ ShotCaller is a polished Electron desktop app: a cross-game achievement hub plus
 - Phases 1-3, 5 done; Phase 4 dormant; Skillshot paused. Fortnite F1-F3 done, F4 built but its real-match check is paused (docs/handoff-fortnite-F4.md). Games tab L1 + L2 done. DbD D1 (beta.23) and D2 Ask AI (beta.24) done.
 - Phase M1 (just finished, 2026-11-18, on branch `phaseD1/dbd-foundation`, NOT committed or released yet): data/kit AI modules. One JSON doc per module in userData/modules/<id>/ with versions, storage, assets and an error log. The AI only makes waiting changes (proposals): the player looks at them side by side and clicks Apply. Mistake checker, offscreen preview with a picture, saved tests, 32 kit blocks, options page, tour, templates, permissions per module, share code/file with a look-first import (updates keep the friend's data; locked shares), backup/restore, safe mode, AI log, "Ask AI to fix" for broken modules. Shows on the Modules page (menu), the game page, as add-ons under built-in hubs, as Home cards and in a second-monitor window. MCP tool set `modules_` (behind "Let AI make modules"). Tests: `npm.cmd run test:modules` (12). Checked end to end with Claude Code and Antigravity (Palworld module: made, edited, applied, rolled back, shared to a second install).
 
+- ARC Raiders module (2026-12-24, released as v0.0.4-beta.26 "ShotCaller Topside"): `games/arc-raiders/`, `shared/arc*.ts`, `electron/arc/`. Guide, gun card, second-monitor page, raid timer, screen reader (off by default). Tests: `npm run test:arc`. Not yet tried on Windows or in the game: the screen reader, speech, hotkeys, a real second screen and the live map schedule.
+
 ## Phase M2 goal
 Code modules and live tools (see PROJECT_PLAN.md "Phase M2").
 Deliverables:

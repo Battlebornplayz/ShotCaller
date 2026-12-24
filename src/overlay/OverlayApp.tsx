@@ -24,9 +24,14 @@ export function OverlayApp() {
   const interactive = state?.interactive ?? false;
   // Fortnite's card has its own opacity (60% by default) and size, set in its hub's Options.
   const isFortnite = mod.id === 'fortnite';
+  const isArc = mod.id === 'arc-raiders';
   const idle = isFortnite ? (settings?.fortnite.cardOpacity ?? 0.6) : (state?.idleOpacity ?? 0.7);
   const opacity = kind === 'monitor' || interactive ? 1 : idle;
   const scale = kind !== 'corner' ? 1 : isFortnite ? (settings?.fortnite.cardScale ?? 1) : mod.id === 'skillshot-city' ? (settings?.skillshot.cardScale ?? 1) : 1;
+
+  const corner = settings?.overlay.position ? 'top-left' : (settings?.arc.corner ?? 'top-left');
+  const atBottom = corner.startsWith('bottom');
+  const atRight = corner.endsWith('right');
 
   // Keep the corner window exactly as big as the card.
   useLayoutEffect(() => {
@@ -34,12 +39,25 @@ export function OverlayApp() {
     const el = rootRef.current;
     const report = () => {
       const r = el.getBoundingClientRect();
-      window.shotcaller.reportOverlaySize(Math.ceil(r.width), Math.ceil(r.height));
+      // A panel gliding to a new height (Smooth): make room before it grows, and shrink only after it has.
+      const smooth = el.querySelector<HTMLElement>('[data-smooth]');
+      const left = smooth?.dataset.smooth ? Number(smooth.dataset.smooth) - smooth.getBoundingClientRect().height : 0;
+      if (left < -1) return;
+      window.shotcaller.reportOverlaySize(Math.ceil(r.width), Math.ceil(r.height + left));
     };
     report();
-    const ro = new ResizeObserver(report);
+    let frame = 0;
+    // The panel's own observer has to run first, or a shrinking card would be cut off for a moment.
+    const ro = new ResizeObserver(() => {
+      cancelAnimationFrame(frame);
+      if (el.querySelector('[data-smooth]')) frame = requestAnimationFrame(report);
+      else report();
+    });
     ro.observe(el);
-    return () => ro.disconnect();
+    return () => {
+      cancelAnimationFrame(frame);
+      ro.disconnect();
+    };
   }, []);
 
   useEffect(() => {
@@ -81,8 +99,20 @@ export function OverlayApp() {
   }
 
   return (
-    <div ref={rootRef} style={{ width: mod.id === 'skillshot-city' ? 360 : isFortnite ? 230 : 300, padding: 8, zoom: scale }}>
-      <div className={`overlay-panel enter${interactive ? ' interactive' : ''}`} style={{ opacity }}>
+    <div
+      ref={rootRef}
+      style={{
+        width: mod.id === 'skillshot-city' ? 360 : isArc ? 340 : isFortnite ? 230 : 300,
+        padding: 8,
+        zoom: scale,
+        // In a bottom corner the window grows upward, so the card has to sit on its bottom edge.
+        ...(isArc && atBottom ? { position: 'fixed', bottom: 0 } : {}),
+      }}
+    >
+      <div
+        className={`overlay-panel ${isArc ? `arc-pop${state?.visible ? '' : ' away'}${atRight ? ' right' : ''}` : 'enter'}${interactive ? ' interactive' : ''}`}
+        style={{ opacity: isArc && !state?.visible ? 0 : opacity }}
+      >
         <div
           className={interactive ? 'drag-region' : undefined}
           title={interactive ? 'Drag to move' : undefined}
