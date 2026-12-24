@@ -272,15 +272,15 @@ const settled = (v: ArcVerdict | undefined): ArcStatus | null => (v && v.verdict
 export const fieldStatus = (verdicts: ArcVerdict[], field: string): ArcStatus =>
   settled(verdicts.find((v) => v.field === field)) ?? 'unchecked';
 
-/** Facts that are our own advice, so there is nothing to look up. */
-export const OUR_ADVICE = ['Keep or recycle', 'Why'];
+/** False for facts that are our own advice, or that already say the sources disagree. */
+export const checkable = (label: string) => !['Keep or recycle', 'Why'].includes(label) && !/sources disagree/i.test(label);
 
 /** What an entry shows that can be checked. */
 export const entryFields = (e: ArcEntry): string[] => [
   ...(e.summary ? ['summary'] : []),
   ...(e.plainUse?.length ? ['plainUse'] : []),
   ...(e.tips?.length ? ['tips'] : []),
-  ...(e.facts ?? []).map((f) => f.label).filter((l) => !OUR_ADVICE.includes(l)),
+  ...(e.facts ?? []).map((f) => f.label).filter(checkable),
   ...Object.keys(e.stats ?? {}),
 ];
 

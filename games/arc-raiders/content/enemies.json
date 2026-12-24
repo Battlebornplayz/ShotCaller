@@ -391,6 +391,510 @@
    "kind": "community",
    "author": "ratwatch.gg",
    "date": null
+  },
+  {
+   "id": "en-src-gg-skulker",
+   "title": "How to kill Skulker",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-skulker/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "en-src-rb-skulker",
+   "title": "Skulker data",
+   "url": "https://raiderbuddy.com/arc/skulker",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-shredder",
+   "title": "How to kill Shredder",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-shredder/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "en-src-rb-shredder",
+   "title": "Shredder data",
+   "url": "https://raiderbuddy.com/arc/shredder",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-bully",
+   "title": "How to kill Bully",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-bully/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "en-src-rb-bully",
+   "title": "Bully data",
+   "url": "https://raiderbuddy.com/arc/bully",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-tick",
+   "title": "How to kill Tick",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-tick/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "en-src-rb-tick",
+   "title": "Tick data",
+   "url": "https://raiderbuddy.com/arc/tick",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-pop",
+   "title": "How to kill Pop",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-pop/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "en-src-rb-pop",
+   "title": "Pop data",
+   "url": "https://raiderbuddy.com/arc/pop",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-fireball",
+   "title": "How to kill Fireball",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-fireball/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "en-src-rb-fireball",
+   "title": "Fireball data",
+   "url": "https://raiderbuddy.com/arc/fireball",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-comet",
+   "title": "How to kill Comet",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-comet/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "en-src-rb-comet",
+   "title": "Comet data",
+   "url": "https://raiderbuddy.com/arc/comet",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-surveyor",
+   "title": "How to kill Surveyor",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-surveyor/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "en-src-rb-surveyor",
+   "title": "Surveyor data",
+   "url": "https://raiderbuddy.com/arc/surveyor",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-wasp",
+   "title": "How to kill Wasp",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-wasp/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "en-src-rb-wasp",
+   "title": "Wasp data",
+   "url": "https://raiderbuddy.com/arc/wasp",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-hornet",
+   "title": "How to kill Hornet",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-hornet/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "en-src-rb-hornet",
+   "title": "Hornet data",
+   "url": "https://raiderbuddy.com/arc/hornet",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-firefly",
+   "title": "How to kill Firefly",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-firefly/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "en-src-rb-firefly",
+   "title": "Firefly data",
+   "url": "https://raiderbuddy.com/arc/firefly",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-snitch",
+   "title": "How to kill Snitch",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-snitch/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "en-src-rb-snitch",
+   "title": "Snitch data",
+   "url": "https://raiderbuddy.com/arc/snitch",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-spotter",
+   "title": "How to kill Spotter",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-spotter/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "en-src-rb-spotter",
+   "title": "Spotter data",
+   "url": "https://raiderbuddy.com/arc/spotter",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-turret",
+   "title": "How to kill Turret",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-turret/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "en-src-rb-turret",
+   "title": "Turret data",
+   "url": "https://raiderbuddy.com/arc/turret",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-sentinel",
+   "title": "How to kill Sentinel",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-sentinel/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "en-src-rb-sentinel",
+   "title": "Sentinel data",
+   "url": "https://raiderbuddy.com/arc/sentinel",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-hydra",
+   "title": "How to kill Hydra",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-hydra/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "en-src-rb-hydra",
+   "title": "Hydra data",
+   "url": "https://raiderbuddy.com/arc/hydra",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-rocketeer",
+   "title": "How to kill Rocketeer",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-rocketeer/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "en-src-rb-rocketeer",
+   "title": "Rocketeer data",
+   "url": "https://raiderbuddy.com/arc/rocketeer",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-vaporizer",
+   "title": "How to kill Vaporizer",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-vaporizer/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "en-src-rb-vaporizer",
+   "title": "Vaporizer data",
+   "url": "https://raiderbuddy.com/arc/vaporizer",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-turbine",
+   "title": "How to kill Turbine",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-turbine/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "en-src-rb-turbine",
+   "title": "Turbine data",
+   "url": "https://raiderbuddy.com/arc/turbine",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-bastion",
+   "title": "How to kill Bastion",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-bastion/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "en-src-rb-bastion",
+   "title": "Bastion data",
+   "url": "https://raiderbuddy.com/arc/bastion",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-bombardier",
+   "title": "How to kill Bombardier",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-bombardier/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "en-src-rb-bombardier",
+   "title": "Bombardier data",
+   "url": "https://raiderbuddy.com/arc/bombardier",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-leaper",
+   "title": "How to kill Leaper",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-leaper/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "en-src-rb-leaper",
+   "title": "Leaper data",
+   "url": "https://raiderbuddy.com/arc/leaper",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-queen",
+   "title": "How to kill Queen",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-queen/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "en-src-rb-queen",
+   "title": "Queen data",
+   "url": "https://raiderbuddy.com/arc/queen",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-gg-matriarch",
+   "title": "How to kill Matriarch",
+   "url": "https://gamer-guides.com/arc-raiders/how-to-kill-matriarch/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "en-src-rb-matriarch",
+   "title": "Matriarch data",
+   "url": "https://raiderbuddy.com/arc/matriarch",
+   "kind": "community",
+   "author": "raiderbuddy",
+   "date": null
+  },
+  {
+   "id": "en-src-yt-damood",
+   "title": "You're Killing Bullies WRONG",
+   "url": "https://www.youtube.com/watch?v=_LeudWAYtDw",
+   "kind": "video",
+   "author": "Damood",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "en-src-yt-karpo",
+   "title": "How To KILL The \"Bully\" The EASY Way! FAST & EASY Kills (Guide)",
+   "url": "https://www.youtube.com/watch?v=Hp685N8qu8E",
+   "kind": "video",
+   "author": "Karpo Gaming",
+   "date": "2026-10-16"
+  },
+  {
+   "id": "en-src-yt-nickko",
+   "title": "ARC Raiders How to Defeat HYDRA (Fastest & Easiest Way) SOLO Guide",
+   "url": "https://www.youtube.com/watch?v=3t6D3YNXGNE",
+   "kind": "video",
+   "author": "Nickko Kimiko",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "en-src-yt-firespark",
+   "title": "The Vaporizer Has a Fatal Flaw In ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=o65zAIUwF6M",
+   "kind": "video",
+   "author": "FireSpark81",
+   "date": "2026-04-02"
+  },
+  {
+   "id": "en-src-yt-shepard",
+   "title": "Easiest Way to Kill a Turbine in ARC Raiders (No Damage)",
+   "url": "https://www.youtube.com/watch?v=UUzwM-crEDk",
+   "kind": "video",
+   "author": "holyshepard",
+   "date": "2026-11-08"
+  },
+  {
+   "id": "en-src-yt-rl-turbine",
+   "title": "Killing ARC Turbines Is Easier Than Ever",
+   "url": "https://www.youtube.com/watch?v=5fMof96tWBA",
+   "kind": "video",
+   "author": "Raider Logic",
+   "date": "2026-10-23"
+  },
+  {
+   "id": "en-src-yt-rl-flyers",
+   "title": "Fastest Way to Kill a Rocketeer (+ Every Flying ARC, Timed)",
+   "url": "https://www.youtube.com/watch?v=XxpIccpMDqI",
+   "kind": "video",
+   "author": "Raider Logic",
+   "date": "2026-11-22"
+  },
+  {
+   "id": "en-src-yt-valliate",
+   "title": "Stop Hiding From Bombardiers In ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=1sEN4ENxcQM",
+   "kind": "video",
+   "author": "Valliate",
+   "date": "2026-08-08"
+  },
+  {
+   "id": "en-src-yt-quick",
+   "title": "How To Destroy A Skulker in Arc Raiders",
+   "url": "https://www.youtube.com/watch?v=mooCmdGWprQ",
+   "kind": "video",
+   "author": "Quick Tips",
+   "date": "2026-10-11"
+  },
+  {
+   "id": "en-src-yt-headshot",
+   "title": "ARC Raiders 2.9.0 Patch Notes Explained: Every Enemy Change + Ceasefire & Snowblind",
+   "url": "https://www.youtube.com/watch?v=wcXLERpgvBA",
+   "kind": "video",
+   "author": "Headshot Brief",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "en-src-yt-topside",
+   "title": "22k+ Loot ARC Enemies as a SOLO",
+   "url": "https://www.youtube.com/watch?v=n02Sl1_lwg8",
+   "kind": "video",
+   "author": "Topside Gamer",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "en-src-220",
+   "title": "Store Update 2.2.0",
+   "url": "https://arcraiders.com/news/store-update-2-2-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-10-20"
+  },
+  {
+   "id": "en-src-200",
+   "title": "Frozen Trail 2.0 Update",
+   "url": "https://arcraiders.com/news/frozen-trail-2-0-update",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "en-src-122",
+   "title": "Patch Notes 1.22.0",
+   "url": "https://arcraiders.com/news/patch-notes-1-22-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": null
+  },
+  {
+   "id": "en-src-coe",
+   "title": "Audio guide",
+   "url": "https://coe.gg/audio-guide/",
+   "kind": "community",
+   "author": "coe.gg",
+   "date": null
   }
  ],
  "entries": [
@@ -432,25 +936,40 @@
     },
     {
      "label": "Sounds like",
-     "value": "A shuffling, scuttling sound just before it jumps."
+     "value": "A shuffling, scuttling sound. You usually hear it before you see it."
     },
     {
      "label": "Health",
      "value": "10"
     },
     {
+     "label": "How far it sees",
+     "value": "Spots you from about 45 meters in every direction, loses you past about 50. Read before 2.9.0, so treat as approximate."
+    },
+    {
+     "label": "Where",
+     "value": "All seven maps, indoors"
+    },
+    {
      "label": "Latest change",
      "value": "2.9.0: sees slightly better, jumps more often and more accurately."
+    },
+    {
+     "label": "Patch history",
+     "value": "1.13.0: a dodge roll can shake it off. 2.9.0: sees better, jumps more often and more accurately."
     }
    ],
    "tips": [
-    "Dodge as it leaps, wait for it to slow down, then use one shot instead of spraying."
+    "Dodge as it leaps, wait for it to slow down, then use one shot instead of spraying.",
+    "Gamer Guides says the Looting Mk. 2 augment throws a Tick off you by itself (one source)."
    ],
    "sources": [
     "en-src-wiki-tick",
     "en-src-290",
     "en-src-yt-millzaa",
-    "en-src-gamesrecon"
+    "en-src-gamesrecon",
+    "en-src-gg-tick",
+    "en-src-rb-tick"
    ]
   },
   {
@@ -491,11 +1010,15 @@
     },
     {
      "label": "Sounds like",
-     "value": "Loud beeping that speeds up as it gets close."
+     "value": "Loud rhythmic beeping that speeds up as it gets close."
     },
     {
      "label": "Health",
      "value": "20"
+    },
+    {
+     "label": "Where",
+     "value": "All seven maps, indoors"
     },
     {
      "label": "Latest change",
@@ -503,14 +1026,17 @@
     }
    ],
    "tips": [
-    "Diggy and Millzaa both make it waste its blast by running straight past it."
+    "Diggy and Millzaa both make it waste its blast by running straight past it.",
+    "It stops for a moment just before it explodes. That is when to roll or get past it (Gamer Guides)."
    ],
    "sources": [
     "en-src-wiki-pop",
     "en-src-290",
     "en-src-yt-diggy-all",
     "en-src-yt-millzaa",
-    "en-src-gamesrecon"
+    "en-src-gamesrecon",
+    "en-src-gg-pop",
+    "en-src-rb-pop"
    ]
   },
   {
@@ -535,7 +1061,7 @@
     },
     {
      "label": "Best against it",
-     "value": "Anvil or Ferro goes straight through the shell. Light guns bounce off, so wait for it to open."
+     "value": "One Ferro or Anvil round to the center goes through the shell. Light and medium guns can break the shell with a short burst, or wait for it to open."
     },
     {
      "label": "When to run",
@@ -550,12 +1076,24 @@
      "value": "Dark armored ball. The front opens to show a glowing center when it attacks."
     },
     {
+     "label": "Sounds like",
+     "value": "You can hear it rolling around inside buildings (Gamer Guides, one source)."
+    },
+    {
      "label": "Health",
      "value": "20"
     },
     {
+     "label": "Part health",
+     "value": "Shell plates 10 each, body and core 20."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 40 meters, loses you past about 45. Read before 2.9.0, so treat as approximate."
+    },
+    {
      "label": "Where",
-     "value": "Metro entrances in Buried City; the big bunker in the upper right of Blue Gate"
+     "value": "All seven maps, indoors. Stella Montis has the most possible spots."
     },
     {
      "label": "Latest change",
@@ -563,14 +1101,17 @@
     }
    ],
    "tips": [
-    "Millzaa says the Anvil Splitter mod stops the long-range one-shot."
+    "Check corners before you walk in. Pops and Ticks are often in the same rooms.",
+    "Roll away once it dies, and step out of the fire before you heal."
    ],
    "sources": [
     "en-src-wiki-fireball",
     "en-src-290",
     "en-src-yt-crazy",
     "en-src-yt-millzaa",
-    "en-src-gamesrecon"
+    "en-src-gamesrecon",
+    "en-src-gg-fireball",
+    "en-src-rb-fireball"
    ]
   },
   {
@@ -595,7 +1136,7 @@
     },
     {
      "label": "Best against it",
-     "value": "Hullcracker (one shot), Renegade or an automatic gun. 2 to 3 Seeker Grenades also work."
+     "value": "Hullcracker (1 to 2 shots), Jupiter (1 to 3), Anvil (4 to 6), a fast automatic gun into the lit middle, or 2 to 3 Seeker Grenades. A Showstopper holds it still."
     },
     {
      "label": "When to run",
@@ -610,27 +1151,47 @@
      "value": "Big armored ball in tan plates, larger than a Pop. Easy to mix up with a Surveyor."
     },
     {
+     "label": "Sounds like",
+     "value": "It drops from the sky with a red smoke trail and a heavy thud (Gamer Guides, one source)."
+    },
+    {
      "label": "Health",
      "value": "150"
     },
     {
+     "label": "Part health",
+     "value": "Core 150. The shell is about 3,000 in data from before 2.9.0, which then made the plates weaker."
+    },
+    {
      "label": "Where",
-     "value": "Removed from normal Dam Battlegrounds rounds and thinned out in Buried City since 1.26.0"
+     "value": "All seven maps, outdoors. Spaceport and Blue Gate have the most possible spots. Removed from normal Dam Battlegrounds rounds and thinned out in Buried City in 1.26.0."
     },
     {
      "label": "Latest change",
      "value": "2.9.0: spots you from farther and reacts faster, but its plates are weaker and each side can break off."
+    },
+    {
+     "label": "Patch history",
+     "value": "1.17.0: added. 1.26.0: removed from normal Dam rounds. 2.9.0: spots you from farther and reacts faster, plates are weaker and each side can break off."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Hullcracker shots: CrazyShoot2.0 (December) killed one with a single shot; Gamer Guides says players report two."
     }
    ],
    "tips": [
-    "Anvil works but fires slowly; use it only with cover close by."
+    "Anvil works but fires slowly; use it only with cover close by.",
+    "In a squad, spread out. One blast hits everyone standing together.",
+    "It finds its way up ramps and stairs, so height only slows it down."
    ],
    "sources": [
     "en-src-wiki-comet",
     "en-src-290",
     "en-src-yt-crazy",
     "en-src-yt-millzaa",
-    "en-src-yt-diggy-all"
+    "en-src-yt-diggy-all",
+    "en-src-gg-comet",
+    "en-src-rb-comet"
    ]
   },
   {
@@ -670,8 +1231,24 @@
      "value": "Smooth dark ball. Opens up and fires a blue beam into the sky while it works."
     },
     {
+     "label": "Sounds like",
+     "value": "It may beep at you when you get close, without running yet (Gamer Guides, one source)."
+    },
+    {
      "label": "Health",
      "value": "257"
+    },
+    {
+     "label": "Part health",
+     "value": "Frame 257, core 1,300, antenna 100."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 45 meters in every direction, loses you past about 75. Read before 2.9.0, so treat as approximate."
+    },
+    {
+     "label": "Where",
+     "value": "Dam Battlegrounds, Buried City, Spaceport, Blue Gate and a few spots on Riven Tides. None on Stella Montis. None listed for Pendola Pass."
     },
     {
      "label": "Latest change",
@@ -680,14 +1257,18 @@
    ],
    "tips": [
     "Do not chase it with a slow gun; it outruns you.",
-    "A Hornet Driver or Showstopper can hold it still."
+    "A Hornet Driver or Showstopper can hold it still.",
+    "Creep up slowly from cover. Running at it makes it flee.",
+    "One Wolfpack thrown high above it can destroy it while the core is open (Gamer Guides)."
    ],
    "sources": [
     "en-src-wiki-surveyor",
     "en-src-290",
     "en-src-yt-crazy",
     "en-src-yt-millzaa",
-    "en-src-yt-diggy-all"
+    "en-src-yt-diggy-all",
+    "en-src-gg-surveyor",
+    "en-src-rb-surveyor"
    ]
   },
   {
@@ -704,7 +1285,7 @@
    "facts": [
     {
      "label": "Weak spot",
-     "value": "The three blue jets underneath."
+     "value": "The small blue jets around its lower half. Break two, then finish the body."
     },
     {
      "label": "Danger",
@@ -712,7 +1293,7 @@
     },
     {
      "label": "Best against it",
-     "value": "Hullcracker (about two hits low on the body), or grenades thrown under it. Even a Stitcher works on the jets."
+     "value": "Hullcracker (about two hits low on the body), three Snap Blast Grenades, or an Anvil or Ferro (10 to 18 shots). Fast guns can also break the jets."
     },
     {
      "label": "When to run",
@@ -728,24 +1309,47 @@
     },
     {
      "label": "Sounds like",
-     "value": "A loud noise right before it attacks."
+     "value": "A hovering hum, then a loud charge-up right before the blast."
     },
     {
      "label": "Health",
      "value": "385"
     },
     {
+     "label": "Part health",
+     "value": "Body 385, each small side jet 96. The big jet underneath cannot be destroyed in the game data."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 45 meters inside a 210 degree view, loses you past about 55. Read before 2.9.0, so treat as approximate."
+    },
+    {
      "label": "Where",
-     "value": "Mostly indoors since 2.9.0; removed from Riven Tides"
+     "value": "Mostly indoors since 2.9.0. Stella Montis has by far the most. Removed from Riven Tides in 2.9.0."
     },
     {
      "label": "Latest change",
      "value": "2.9.0: moved mostly indoors and removed from Riven Tides."
+    },
+    {
+     "label": "Patch history",
+     "value": "1.7.0: its head became tougher. 1.22.0: appears on all maps. 2.9.0: moved mostly indoors and removed from Riven Tides."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Light guns: videos show a Stitcher working on the jets. Gamer Guides reports about 100 Stitcher rounds for one Shredder."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Weak spot: the wiki and videos say the jets underneath. Game data on Gamer Guides says the small side jets break and the large one does not."
     }
    ],
    "tips": [
     "Crouching behind low cover is enough to block the blast.",
-    "Crude Explosives work as cheap grenades against it."
+    "Crude Explosives work as cheap grenades against it.",
+    "Pick your cover before you shoot. Running to new cover while it chases you is how most people die.",
+    "It cannot open doors.",
+    "Lead it away from a downed teammate before you revive."
    ],
    "sources": [
     "en-src-wiki-shredder",
@@ -754,7 +1358,10 @@
     "en-src-yt-crazy",
     "en-src-yt-millzaa",
     "en-src-yt-diggy-all",
-    "en-src-gamesrecon"
+    "en-src-gamesrecon",
+    "en-src-gg-shredder",
+    "en-src-rb-shredder",
+    "en-src-yt-topside"
    ]
   },
   {
@@ -763,7 +1370,7 @@
    "name": "Skulker",
    "plainType": "Hovering ambush robot with a tail gun",
    "plainUse": [
-    "Break line of sight and move away; it aims badly at range.",
+    "Get behind cover; it aims badly at range.",
     "To kill it, shoot two of its thrusters."
    ],
    "group": "Small ground machines",
@@ -775,7 +1382,7 @@
     },
     {
      "label": "Danger",
-     "value": "Medium. Fires 3 to 7 heavy rounds at a time."
+     "value": "Medium. Fires 3 to 7 rounds at a time, about 12 damage each."
     },
     {
      "label": "Best against it",
@@ -783,7 +1390,7 @@
     },
     {
      "label": "When to run",
-     "value": "Run if a group catches you in the open; it is not very fast."
+     "value": "If a group catches you in the open, get behind cover first."
     },
     {
      "label": "Drops",
@@ -798,19 +1405,42 @@
      "value": "230"
     },
     {
+     "label": "Part health",
+     "value": "Body 230, each thruster 40, each leg 125."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 45 meters inside a 210 degree view, loses you past about 55. Read before 2.9.0, so treat as approximate."
+    },
+    {
      "label": "Where",
-     "value": "Pendola Pass (from one video)"
+     "value": "Pendola Pass only. Often waits beside the four Transceiver extractions."
     },
     {
      "label": "Latest change",
      "value": "Added in 2.0 (October 8, 2026)."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Weak spot: the wiki and videos say the thrusters. Gamer Guides says shoot the body from behind."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Run or fight: the wiki says you can outrun it if you use cover. Gamer Guides says do not run, fight it up close."
     }
    ],
-   "tips": [],
+   "tips": [
+    "On Pendola it hides in the snow and can look like a pile of rocks. Check around the extraction before you call it.",
+    "Quick Tips says a shot to the tail while it is open stuns it (one source)."
+   ],
    "sources": [
     "en-src-wiki-skulker",
     "en-src-wiki-arc",
-    "en-src-yt-crazy"
+    "en-src-yt-crazy",
+    "en-src-gg-skulker",
+    "en-src-rb-skulker",
+    "en-src-yt-quick",
+    "en-src-200"
    ]
   },
   {
@@ -850,8 +1480,24 @@
      "value": "Small drone with four round engine pods."
     },
     {
+     "label": "Sounds like",
+     "value": "A buzzing, high-pitched engine whine. A whistle together with a red laser means it has spotted you."
+    },
+    {
      "label": "Health",
      "value": "110"
+    },
+    {
+     "label": "Part health",
+     "value": "Body 110, each engine 30."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 65 meters, loses you past about 75."
+    },
+    {
+     "label": "Where",
+     "value": "All seven maps, over the busy areas"
     },
     {
      "label": "Latest change",
@@ -862,14 +1508,22 @@
      "value": "Engines or body: most guides say engines. Millzaa prefers the body with automatic guns, because a drone with one broken engine flies wildly but still hits you."
     }
    ],
-   "tips": [],
+   "tips": [
+    "It holds still for about a second while the red laser is on you. That is your best shot.",
+    "Fight a swarm from a doorway so only a few can see you.",
+    "A Yank Grenade or one Hullcracker shot also kills it (Raider Logic)."
+   ],
    "sources": [
     "en-src-wiki-wasp",
     "en-src-290",
     "en-src-yt-crazy",
     "en-src-yt-millzaa",
     "en-src-yt-diggy-all",
-    "en-src-gamesrecon"
+    "en-src-gamesrecon",
+    "en-src-gg-wasp",
+    "en-src-rb-wasp",
+    "en-src-coe",
+    "en-src-yt-rl-flyers"
    ]
   },
   {
@@ -910,11 +1564,23 @@
     },
     {
      "label": "Sounds like",
-     "value": "You can hear its shot charging up."
+     "value": "A buzzing engine whine, a whistle when it spots you, then an audible charge before its shot."
     },
     {
      "label": "Health",
      "value": "200"
+    },
+    {
+     "label": "Part health",
+     "value": "Body 200, each engine 30. The front two are armored."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 65 meters, loses you past about 75."
+    },
+    {
+     "label": "Where",
+     "value": "All seven maps, most often Spaceport and Dam Battlegrounds"
     },
     {
      "label": "Latest change",
@@ -922,7 +1588,9 @@
     }
    ],
    "tips": [
-    "Keep Hornet Drivers. They stun bigger machines."
+    "Keep Hornet Drivers. They stun bigger machines.",
+    "It holds still while it charges. A hit just before it fires throws off its aim (Gamer Guides).",
+    "Two Seeker Grenades also bring it down (Raider Logic)."
    ],
    "sources": [
     "en-src-wiki-hornet",
@@ -930,7 +1598,11 @@
     "en-src-yt-millzaa",
     "en-src-yt-diggy-all",
     "en-src-yt-crazy",
-    "en-src-gamesrecon"
+    "en-src-gamesrecon",
+    "en-src-gg-hornet",
+    "en-src-rb-hornet",
+    "en-src-coe",
+    "en-src-yt-rl-flyers"
    ]
   },
   {
@@ -974,8 +1646,24 @@
      "value": "200"
     },
     {
+     "label": "Part health",
+     "value": "Body 200, fuel tank 167, each engine 30. Plate numbers changed in 2.9.0."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 65 meters, loses you past about 75."
+    },
+    {
+     "label": "Where",
+     "value": "All seven maps"
+    },
+    {
      "label": "Latest change",
      "value": "2.9.0: rarer, slower while attacking, weaker plates and an easier tank to hit. Its fire now does full damage to shields."
+    },
+    {
+     "label": "Patch history",
+     "value": "1.17.0: added. 1.26.0: fewer on Dam Battlegrounds. 2.9.0: rarer, slower while attacking, weaker plates, easier tank to hit, and its fire does full damage to shields."
     },
     {
      "label": "Sources disagree",
@@ -983,14 +1671,18 @@
     }
    ],
    "tips": [
-    "Step back when it dies; it lights the ground."
+    "Step back when it dies; it lights the ground.",
+    "Two Hullcracker shots kill it (Raider Logic)."
    ],
    "sources": [
     "en-src-wiki-firefly",
     "en-src-290",
     "en-src-yt-crazy",
     "en-src-yt-millzaa",
-    "en-src-yt-diggy-all"
+    "en-src-yt-diggy-all",
+    "en-src-gg-firefly",
+    "en-src-rb-firefly",
+    "en-src-yt-rl-flyers"
    ]
   },
   {
@@ -1031,15 +1723,23 @@
     },
     {
      "label": "Sounds like",
-     "value": "A siren-like call. Help is only certain once the third call starts."
+     "value": "A loud chirping, siren-like call. Help is only certain once the third call starts."
     },
     {
      "label": "Health",
      "value": "158"
     },
     {
+     "label": "Part health",
+     "value": "Body 158, radar 150, head 130, each flap 48."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Sees about 100 meters, but only in a narrow cone (about 56 degrees)."
+    },
+    {
      "label": "Where",
-     "value": "Videos rate Blue Gate and Buried City best for finding them"
+     "value": "Every map except Stella Montis. Buried City and Blue Gate are rated best for finding them."
     },
     {
      "label": "Latest change",
@@ -1051,11 +1751,14 @@
     },
     {
      "label": "Sources disagree",
-     "value": "The wiki Seeker Grenade page says it kills Snitches easily; GamesRecon says one is not enough."
+     "value": "Seeker Grenades: the wiki says they kill Snitches easily. Raider Logic and Gamer Guides say you need two, and GamesRecon says one is not enough."
     }
    ],
    "tips": [
-    "Hide in thick bushes to stay out of its scan."
+    "Hide in thick bushes to stay out of its scan.",
+    "Step sideways out of its light instead of running straight ahead.",
+    "Its light goes from pale to orange (searching) to red (found you). Shoot it before it turns red.",
+    "New ones appear about 4 minutes after you clear a group (Gamer Guides, one source)."
    ],
    "sources": [
     "en-src-wiki-snitch",
@@ -1064,7 +1767,10 @@
     "en-src-yt-crazy",
     "en-src-gamesrecon",
     "en-src-epiccarry",
-    "en-src-ratwatch"
+    "en-src-ratwatch",
+    "en-src-gg-snitch",
+    "en-src-rb-snitch",
+    "en-src-yt-rl-flyers"
    ]
   },
   {
@@ -1104,12 +1810,32 @@
      "value": "Small drone shining a marking beam, always near a Bombardier, usually in pairs."
     },
     {
+     "label": "Sounds like",
+     "value": "Its laser makes a loud sound when it locks on (Gamer Guides, one source)."
+    },
+    {
      "label": "Health",
      "value": "80"
     },
     {
+     "label": "How far it sees",
+     "value": "Spots you from about 80 meters, loses you past about 95."
+    },
+    {
+     "label": "Where",
+     "value": "Wherever a Bombardier is: every map except Stella Montis"
+    },
+    {
+     "label": "Patch history",
+     "value": "1.13.0: no longer follows you indoors."
+    },
+    {
      "label": "Sources disagree",
-     "value": "Kill them first or ignore them: some guides say kill first, Millzaa says they only matter when you are behind cover. EpicCarry gives a 20 to 30 second respawn (one source)."
+     "value": "Kill them first or ignore them: most guides say kill first. Millzaa says they only matter when you are behind cover."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "How fast new ones arrive: 20 to 30 seconds (EpicCarry), 30 to 45 seconds (Gamer Guides), 50 seconds (Valliate)."
     }
    ],
    "tips": [
@@ -1119,7 +1845,10 @@
     "en-src-wiki-spotter",
     "en-src-yt-millzaa",
     "en-src-epiccarry",
-    "en-src-gamesrecon"
+    "en-src-gamesrecon",
+    "en-src-gg-spotter",
+    "en-src-rb-spotter",
+    "en-src-yt-valliate"
    ]
   },
   {
@@ -1140,7 +1869,7 @@
     },
     {
      "label": "Danger",
-     "value": "Low. Moderate damage if you stand in view."
+     "value": "Low. About 2.5 damage a bullet, but it fires fast if you stand in view."
     },
     {
      "label": "Best against it",
@@ -1161,15 +1890,26 @@
     {
      "label": "Health",
      "value": "80"
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 45 meters in a narrow cone, loses you past about 55."
+    },
+    {
+     "label": "Where",
+     "value": "All seven maps, always inside buildings"
     }
    ],
    "tips": [
-    "It keeps firing at the last place it saw you, so come out from another side."
+    "It keeps firing at the last place it saw you, so come out from another side.",
+    "It barely reacts to sound, so you can sneak up from the side (Gamer Guides)."
    ],
    "sources": [
     "en-src-wiki-turret",
     "en-src-yt-crazy",
-    "en-src-gamesrecon"
+    "en-src-gamesrecon",
+    "en-src-gg-turret",
+    "en-src-rb-turret"
    ]
   },
   {
@@ -1191,7 +1931,7 @@
     },
     {
      "label": "Danger",
-     "value": "High. Major damage from very far away."
+     "value": "High. About 80 damage a shot (raiderbuddy) from very far away."
     },
     {
      "label": "Best against it",
@@ -1218,12 +1958,24 @@
      "value": "300"
     },
     {
+     "label": "Part health",
+     "value": "Body 300, yellow canister 225."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Sees about 150 meters in a very narrow cone (about 21 degrees)."
+    },
+    {
      "label": "Where",
-     "value": "Dam, Buried City, Spaceport, Blue Gate, Stella Montis; removed from Riven Tides in 2.9.0"
+     "value": "Dam Battlegrounds, Buried City, Spaceport, Blue Gate and Pendola Pass. One rare spot on Stella Montis. Removed from Riven Tides in 2.9.0."
     },
     {
      "label": "Latest change",
      "value": "2.9.0: removed from Riven Tides."
+    },
+    {
+     "label": "Patch history",
+     "value": "1.22.0: more of them. 2.9.0: removed from Riven Tides."
     },
     {
      "label": "Sources disagree",
@@ -1231,7 +1983,9 @@
     }
    ],
    "tips": [
-    "It fires slowly, so shoot right after it misses."
+    "It fires slowly, so shoot right after it misses.",
+    "It needs about 5 seconds between shots (Gamer Guides).",
+    "One Snap Blast Grenade stuck to its back usually destroys it (Gamer Guides)."
    ],
    "sources": [
     "en-src-wiki-sentinel",
@@ -1240,7 +1994,9 @@
     "en-src-yt-millzaa",
     "en-src-yt-crazy",
     "en-src-yt-diggy-all",
-    "en-src-gamesrecon"
+    "en-src-gamesrecon",
+    "en-src-gg-sentinel",
+    "en-src-rb-sentinel"
    ]
   },
   {
@@ -1284,6 +2040,14 @@
      "value": "900"
     },
     {
+     "label": "Part health",
+     "value": "After 2.9.0 only the total of 900 is known. Before it: core 800, joints 550, each gun 280."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 65 meters in every direction, loses you past about 80. Read before 2.9.0, so treat as approximate."
+    },
+    {
      "label": "Where",
      "value": "ARC Frigate event; Fallen Emperor on Pendola Pass"
     },
@@ -1292,19 +2056,30 @@
      "value": "2.9.0: less health and armor, slightly more damage, and it no longer sees through smoke."
     },
     {
+     "label": "Patch history",
+     "value": "2.0: added. 2.2.0: more damage. 2.6.0: a lure only distracts some guns. 2.9.0: less health and armor, slightly more damage, no longer sees through smoke."
+    },
+    {
      "label": "Sources disagree",
      "value": "Health: the wiki lists 900 after 2.9.0. Older pages still say 1,050."
     }
    ],
    "tips": [
     "On the Frigate it comes back after you kill it. In the Emperor it does not.",
-    "A Lure Grenade only distracts some of its guns since 2.6.0."
+    "A Lure Grenade only distracts some of its guns since 2.6.0.",
+    "A Smoke Grenade blocks its view.",
+    "Pressed right up against it, its guns cannot hit you and you can melee it (wiki, Gamer Guides and an October video). This may get patched."
    ],
    "sources": [
     "en-src-wiki-hydra",
     "en-src-290",
     "en-src-yt-crazy",
-    "en-src-bloxodes"
+    "en-src-bloxodes",
+    "en-src-gg-hydra",
+    "en-src-rb-hydra",
+    "en-src-yt-nickko",
+    "en-src-200",
+    "en-src-220"
    ]
   },
   {
@@ -1315,14 +2090,14 @@
    "plainUse": [
     "Get behind something solid right away.",
     "When its yellow lasers turn red, roll or hide.",
-    "To kill it, break two of its engines."
+    "To kill it, break two engines on the same side."
    ],
    "group": "Big flying machines",
    "summary": "Patrols valuable areas and fires rocket volleys from far away.",
    "facts": [
     {
      "label": "Weak spot",
-     "value": "The four engines, best from above, and the plate over its eye."
+     "value": "The four engines. Break two on the same side (both front, both rear, both left or both right)."
     },
     {
      "label": "Danger",
@@ -1346,23 +2121,42 @@
     },
     {
      "label": "Sounds like",
-     "value": "A lock-on warning sound before the rockets."
+     "value": "A lock-on warning sound together with a red laser, just before the rockets."
     },
     {
      "label": "Health",
      "value": "1,100"
     },
     {
+     "label": "Part health",
+     "value": "Body 1,100, each engine 345, each missile 90."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 150 meters, loses you past about 200."
+    },
+    {
+     "label": "Where",
+     "value": "Every map except Stella Montis. Dam Battlegrounds has the most possible spots."
+    },
+    {
      "label": "Latest change",
      "value": "1.33.0: drops Launcher Ammo instead of Heavy Ammo."
     },
     {
+     "label": "Patch history",
+     "value": "1.22.0: crashes hurt it less and stuns no longer finish it outright. 1.29.0: its rockets spread out more. 1.33.0: drops Launcher Ammo instead of Heavy Ammo."
+    },
+    {
      "label": "Sources disagree",
-     "value": "Wolfpack: CrazyShoot2.0 found one is not always enough; GamesRecon says one works if nothing else is near."
+     "value": "Wolfpacks needed: GamesRecon says one works if nothing else is near. Gamer Guides says one nearly kills it. Raider Logic uses two."
     }
    ],
    "tips": [
-    "Throw a Hornet Driver just above it to knock it down. It can die from the fall, but this is not reliable."
+    "Throw a Hornet Driver just above it to knock it down. It can die from the fall, but this is not reliable.",
+    "Two broken engines on opposite sides will not bring it down.",
+    "Shoot from a few steps inside a building so rockets hit the frame, not you.",
+    "Raider Logic: land on top with a Grappling Hook and leave a Deadline. It does not notice you until you are on it."
    ],
    "sources": [
     "en-src-wiki-rocketeer",
@@ -1370,7 +2164,11 @@
     "en-src-yt-millzaa",
     "en-src-yt-diggy-all",
     "en-src-gamesrecon",
-    "en-src-epiccarry"
+    "en-src-epiccarry",
+    "en-src-gg-rocketeer",
+    "en-src-rb-rocketeer",
+    "en-src-yt-rl-flyers",
+    "en-src-122"
    ]
   },
   {
@@ -1411,11 +2209,19 @@
     },
     {
      "label": "Health",
-     "value": "1,500 (disputed)"
+     "value": "1,500"
+    },
+    {
+     "label": "Part health",
+     "value": "Body 1,500, hatch 200, small engines 104 each (two on each corner)."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 150 meters, loses you past about 200."
     },
     {
      "label": "Where",
-     "value": "Common during the ARC Frigate event"
+     "value": "Dam Battlegrounds, Buried City, Spaceport, Blue Gate and Riven Tides, plus one spot on Stella Montis. Common during the ARC Frigate event."
     },
     {
      "label": "Latest change",
@@ -1423,12 +2229,19 @@
     },
     {
      "label": "Sources disagree",
-     "value": "Health: the wiki and Bloxodes say 1,500. ratwatch.gg says about 8,000. The wiki figure fits the videos better."
+     "value": "Shield timing: Gamer Guides says it stays up about 7 seconds; FireSpark81 says about 10 seconds pass before it can shield again. Both are older than 2.9.0, which made the shield weaker and slower to return."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Health: four sources say 1,500. ratwatch.gg alone says about 8,000."
     }
    ],
    "tips": [
     "Never open with a Wolfpack; the shield eats it.",
-    "Advanced: once its light is blue, use a Grappling Hook from 18 to 20 meters, land on top and place a Deadline."
+    "Advanced: once its light is blue, use a Grappling Hook from 18 to 20 meters, land on top and place a Deadline.",
+    "Run sideways or toward it, not away from the laser (FireSpark81).",
+    "It cannot fire its laser while the shield is up, so a cheap throw can interrupt it.",
+    "Two Jupiter shots to the same front engine can crash it (Raider Logic)."
    ],
    "sources": [
     "en-src-wiki-vaporizer",
@@ -1437,7 +2250,11 @@
     "en-src-yt-diggy-vap",
     "en-src-yt-millzaa",
     "en-src-bloxodes",
-    "en-src-ratwatch"
+    "en-src-ratwatch",
+    "en-src-gg-vaporizer",
+    "en-src-rb-vaporizer",
+    "en-src-yt-firespark",
+    "en-src-yt-rl-flyers"
    ]
   },
   {
@@ -1450,7 +2267,7 @@
     "If lightning markers land near you, roll away or get in a room without windows."
    ],
    "group": "Big flying machines",
-   "summary": "Arrives in threes with about 16 to 12 minutes left. Barely takes damage in the air, then lands and opens up.",
+   "summary": "Arrives late in the round, alone or in a group, with roughly 16 to 12 minutes left. Barely takes damage in the air, then lands and opens up.",
    "facts": [
     {
      "label": "Weak spot",
@@ -1462,7 +2279,7 @@
     },
     {
      "label": "Best against it",
-     "value": "Two Deadlines while it is landed, or a Jupiter from 160 to 220 meters."
+     "value": "Two Deadlines on opposite power cells while it is landed (bring three), or a Jupiter from 150 to 180 meters (about 36 shots)."
     },
     {
      "label": "When to run",
@@ -1477,16 +2294,28 @@
      "value": "Massive armored drum that drifts in the sky and lands on legs."
     },
     {
+     "label": "Sounds like",
+     "value": "You can hear it from farther away since 1.27.0. I found no good description of the sound itself."
+    },
+    {
      "label": "Health",
-     "value": "4,000 (disputed)"
+     "value": "4,000"
+    },
+    {
+     "label": "Part health",
+     "value": "Frame 4,000, each yellow power cell 600, ring on top 5,000, armor plates 350 to 600."
     },
     {
      "label": "Where",
-     "value": "Not present during the ARC Frigate event"
+     "value": "Nearly every normal round on Buried City, Riven Tides, Blue Gate and Spaceport since 2.2.0. Not in normal Dam rounds. Dam and Pendola Pass only in some events. Never on Stella Montis or during the ARC Frigate event."
     },
     {
      "label": "Latest change",
      "value": "2.9.0: stays closer to its target and leaves fights less often."
+    },
+    {
+     "label": "Patch history",
+     "value": "1.26.0: added. 1.36.0: better loot. 1.42.0: a Photoelectric Cloak works against its lightning. 2.2.0: appears in most rounds. 2.9.0: stays closer to its target and leaves fights less often."
     },
     {
      "label": "Sources disagree",
@@ -1495,12 +2324,26 @@
     {
      "label": "Sources disagree",
      "value": "Wolfpacks: Millzaa (August) recommends them; CrazyShoot2.0 (December) says they do almost nothing."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "How many arrive: the wiki says groups of three, Diggy found five in a Ceasefire round (December 18), and Gamer Guides says one per normal round."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Best Jupiter range: 150 to 180 meters (holyshepard, Raider Logic), 150 to 200 (Gamer Guides), 160 to 220 (CrazyShoot2.0)."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "How far it notices you: lightning reaches about 150 meters in four sources, while raiderbuddy lists 75 meters."
     }
    ],
    "tips": [
-    "Crouch or stand still near its mines; they react to movement.",
     "Mines stay after it dies, so clear them before looting.",
-    "Do not ride it; its armor heats up and burns you."
+    "Do not ride it; its armor heats up and burns you.",
+    "Crouch when you pass its mines; they react to movement.",
+    "Put down a Barricade Kit. Lightning tends to hit the barricade instead of you.",
+    "Shoot down its flying escorts before it lands."
    ],
    "sources": [
     "en-src-wiki-turbine",
@@ -1510,7 +2353,12 @@
     "en-src-yt-diggy-turbine",
     "en-src-yt-crazy",
     "en-src-yt-millzaa",
-    "en-src-bloxodes"
+    "en-src-bloxodes",
+    "en-src-gg-turbine",
+    "en-src-rb-turbine",
+    "en-src-yt-shepard",
+    "en-src-yt-rl-turbine",
+    "en-src-220"
    ]
   },
   {
@@ -1531,7 +2379,7 @@
     },
     {
      "label": "Danger",
-     "value": "Very high. Its gun tracks you, so you cannot dodge in the open."
+     "value": "Very high. Heavy fire from the front breaks even a heavy shield in under five seconds (Gamer Guides)."
     },
     {
      "label": "Best against it",
@@ -1551,23 +2399,41 @@
     },
     {
      "label": "Sounds like",
-     "value": "A loud screech right before it fires."
+     "value": "A loud screech, then about three seconds of fire, then a pause."
     },
     {
      "label": "Health",
      "value": "2,050"
     },
     {
+     "label": "Part health",
+     "value": "Body 2,050, rear canister 450, each knee 180, front plates 500. The head, gun and front arms cannot be destroyed."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 60 meters inside a 240 degree view, loses you past about 65."
+    },
+    {
      "label": "Where",
-     "value": "All maps, mostly in open areas"
+     "value": "All seven maps, usually one at a time. Stella Montis has one in the Loading Bay every round (Gamer Guides)."
     },
     {
      "label": "Latest change",
      "value": "2.9.0: stuns on legs work better, especially once it is damaged."
+    },
+    {
+     "label": "Patch history",
+     "value": "1.29.0: makes a clear sound when it switches target. 2.9.0: stuns on legs work better, especially once it is damaged."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Whether its gun follows you: Gamer Guides says it fires at the last place it saw you. Some video guides say it is hard to dodge in the open. Either way, use cover."
     }
    ],
    "tips": [
-    "Safer method: stand above it behind a ledge and shoot the lighter armor on top."
+    "Safer method: stand above it behind a ledge and shoot the lighter armor on top.",
+    "Only throw or shoot in the pause after it fires.",
+    "Six or seven Trigger 'Nades also kill it (Gamer Guides)."
    ],
    "sources": [
     "en-src-wiki-bastion",
@@ -1575,7 +2441,9 @@
     "en-src-yt-crazy",
     "en-src-yt-millzaa",
     "en-src-yt-diggy-all",
-    "en-src-gamesrecon"
+    "en-src-gamesrecon",
+    "en-src-gg-bastion",
+    "en-src-rb-bastion"
    ]
   },
   {
@@ -1615,28 +2483,55 @@
      "value": "Same body shape as a Bastion but paler, with one or two small drones nearby."
     },
     {
+     "label": "Sounds like",
+     "value": "You can hear each shell being fired. Two launches in a row mean two shells. Valliate says the sound is sometimes late."
+    },
+    {
      "label": "Health",
      "value": "2,670"
     },
     {
+     "label": "Part health",
+     "value": "Body 2,670, rear canister 450, each knee 180, each shell 90."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 60 meters by itself. Its Spotters let it hit you from much farther."
+    },
+    {
      "label": "Where",
-     "value": "Buried City, Spaceport, Blue Gate, Riven Tides; Dam during Night Raid"
+     "value": "Buried City, Spaceport, Blue Gate, Riven Tides and Pendola Pass. On Dam Battlegrounds only during Hurricane, Electromagnetic Storm, Harvester or Night Raid."
     },
     {
      "label": "Latest change",
      "value": "2.9.0: stuns on legs work better, especially once it is damaged."
+    },
+    {
+     "label": "Patch history",
+     "value": "1.29.0: makes a clear sound when it switches target. 2.9.0: stuns on legs work better, especially once it is damaged."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Which maps: Gamer Guides lists four on its Bombardier page and six on its Spotter page. The six-map list matches raiderbuddy."
     }
    ],
    "tips": [
     "Run one way, let it shoot, then switch direction.",
-    "Going back and forth on a zipline makes it miss."
+    "Going back and forth on a zipline makes it miss.",
+    "Clear small machines first, then fight it on flat ground at medium distance (Valliate).",
+    "You can shoot its shells out of the air (Gamer Guides).",
+    "A roof is not always enough: Gamer Guides says shells can now come in on a flatter path, so stay away from openings."
    ],
    "sources": [
     "en-src-wiki-bombardier",
     "en-src-290",
     "en-src-yt-crazy",
     "en-src-yt-millzaa",
-    "en-src-yt-diggy-all"
+    "en-src-yt-diggy-all",
+    "en-src-gg-bombardier",
+    "en-src-rb-bombardier",
+    "en-src-yt-valliate",
+    "en-src-gg-spotter"
    ]
   },
   {
@@ -1684,12 +2579,24 @@
      "value": "1,100"
     },
     {
+     "label": "Part health",
+     "value": "Body 1,100, upper legs 240, lower legs 160, core 2,000."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 100 meters inside a 240 degree view, loses you past about 120."
+    },
+    {
      "label": "Where",
-     "value": "All maps except Stella Montis; the wiki list was last updated in October"
+     "value": "Every map except Stella Montis. Dam Battlegrounds and Blue Gate have the most possible spots."
     },
     {
      "label": "Latest change",
      "value": "2.9.0: stuns on legs work better, especially once it is damaged."
+    },
+    {
+     "label": "Patch history",
+     "value": "1.13.0: walks better with broken legs. 2.9.0: stuns on legs work better, especially once it is damaged."
     },
     {
      "label": "Sources disagree",
@@ -1701,7 +2608,9 @@
     }
    ],
    "tips": [
-    "Breaking legs slows it but does not stop it from jumping."
+    "Breaking legs slows it but does not stop it from jumping.",
+    "It crouches before it jumps. Move sideways then, not straight back.",
+    "Yellow electric lines on its body mean the shockwave is about a second away. Close the door or back off."
    ],
    "sources": [
     "en-src-wiki-leaper",
@@ -1709,7 +2618,9 @@
     "en-src-yt-crazy",
     "en-src-yt-millzaa",
     "en-src-yt-diggy-all",
-    "en-src-gamesrecon"
+    "en-src-gamesrecon",
+    "en-src-gg-leaper",
+    "en-src-rb-leaper"
    ]
   },
   {
@@ -1730,7 +2641,7 @@
     },
     {
      "label": "Danger",
-     "value": "Extreme. Faster than your sprint. The shotgun comes out almost instantly."
+     "value": "Extreme. Faster than your sprint. The shotgun comes out almost instantly, with many pellets of about 15 damage each."
     },
     {
      "label": "Best against it",
@@ -1750,15 +2661,23 @@
     },
     {
      "label": "Sounds like",
-     "value": "GamesRadar says the shotgun gives a warning before it fires."
+     "value": "A heavy gallop, usually before you see it. You can also hear its bombs hit the ground. GamesRadar says the shotgun gives a warning before it fires."
     },
     {
      "label": "Health",
      "value": "3,000"
     },
     {
+     "label": "Part health",
+     "value": "Body 3,000, head 1,600, each knee 400."
+    },
+    {
+     "label": "How far it sees",
+     "value": "Spots you from about 150 meters inside a 220 degree view, loses you past about 200."
+    },
+    {
      "label": "Where",
-     "value": "Pendola Pass only: Old Town, Railyard, Piazza della Rupe, Frozen River"
+     "value": "Pendola Pass only. Seen at Old Town, Railyard, Piazza della Rupe, Frozen River and the supermarket."
     },
     {
      "label": "Latest change",
@@ -1771,18 +2690,34 @@
     {
      "label": "Sources disagree",
      "value": "Main gun: the wiki and GamesRadar call it a shotgun; Bombsy calls it a burst machine gun."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Wolfpacks needed: about four (Gamer Guides) or five (Karpo Gaming)."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Deadlines needed: one if centered underneath (Damood), otherwise two (Karpo Gaming)."
     }
    ],
    "tips": [
     "The supermarket catwalk on Pendola Pass is a good spot; it cannot climb up.",
-    "Run sideways or toward it to get past the bombs."
+    "Run sideways or toward it to get past the bombs.",
+    "Breaking the head (1,600 health) stops all of its attacks.",
+    "Damood killed one with a single Deadline placed under its middle, after a Showstopper from behind. It can still shoot while stunned if you stand in front.",
+    "Fences, narrow gaps and broken ground slow its charge."
    ],
    "sources": [
     "en-src-wiki-bully",
     "en-src-wiki-arc",
     "en-src-yt-crazy",
     "en-src-yt-bombsy",
-    "en-src-gamesradar-bully"
+    "en-src-gamesradar-bully",
+    "en-src-gg-bully",
+    "en-src-rb-bully",
+    "en-src-yt-damood",
+    "en-src-yt-karpo",
+    "en-src-200"
    ]
   },
   {
@@ -1826,16 +2761,32 @@
      "value": "About 23,000 (wiki estimate)"
     },
     {
+     "label": "Part health",
+     "value": "Before 2.9.0: frame 23,100, head and core 30,000 each, armor plates 300 each, yellow leg weak points about 4,050 each. 2.9.0 changed these and gave no numbers."
+    },
+    {
+     "label": "How far it sees",
+     "value": "About 60 to 70 meters before 2.9.0, which raised it without giving a number."
+    },
+    {
      "label": "Where",
-     "value": "Harvester event; Snowblind on Pendola Pass"
+     "value": "Harvester event on Dam Battlegrounds, Spaceport and Blue Gate. Snowblind on Pendola Pass."
     },
     {
      "label": "Latest change",
      "value": "2.9.0: legs break more easily and count for much more, body shots do less, and it spots you from farther."
     },
     {
+     "label": "Patch history",
+     "value": "2.0: better loot moved into the legs. 2.9.0: legs break more easily and count for much more, body shots do less, and it spots you from farther."
+    },
+    {
      "label": "Sources disagree",
-     "value": "Millzaa reports that its laser can hit through walls, so do not rely on thin cover."
+     "value": "Laser through walls: Millzaa says it \"can clip through walls\" (August 2026 video, 44:09 and 45:28). I found no second source, so do not rely on thin cover."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Legs or head: Gamer Guides aims for the head plates and the core. The official 2.9.0 notes and Diggy's December 10 test favor the legs. The guide above follows the newer one."
     }
    ],
    "tips": [
@@ -1847,7 +2798,9 @@
     "en-src-yt-diggy-queen",
     "en-src-click-queen",
     "en-src-yt-millzaa",
-    "en-src-yt-crazy"
+    "en-src-yt-crazy",
+    "en-src-gg-queen",
+    "en-src-rb-queen"
    ]
   },
   {
@@ -1891,29 +2844,49 @@
      "value": "About 23,000 (wiki estimate)"
     },
     {
+     "label": "Part health",
+     "value": "Before 2.9.0: frame 23,100, head and core 30,000 each, armor plates 300 each, yellow leg weak points about 4,050 each. 2.9.0 changed these and gave no numbers."
+    },
+    {
+     "label": "How far it sees",
+     "value": "About 60 to 70 meters before 2.9.0, which raised it without giving a number."
+    },
+    {
      "label": "Where",
-     "value": "Only during the Matriarch map condition"
+     "value": "Dam Battlegrounds, Spaceport and Blue Gate, only during the Matriarch map condition"
     },
     {
      "label": "Latest change",
      "value": "2.9.0: legs break more easily and count for much more, body shots do less, and it spots you from farther."
     },
     {
+     "label": "Patch history",
+     "value": "1.42.0: a Photoelectric Cloak works against its missiles. 2.0: better loot moved into the legs. 2.9.0: legs break more easily and count for much more, body shots do less, and it spots you from farther."
+    },
+    {
      "label": "Sources disagree",
      "value": "Legs: a tip on the wiki still says not to shoot them. That is older advice and goes against the official 2.9.0 notes."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Legs or head: Gamer Guides aims for the head plates and the core. The official 2.9.0 notes and Diggy's December 10 test favor the legs."
     }
    ],
    "tips": [
     "The shield lasts about a minute and only blocks shots from outside it.",
     "Do not throw a Wolfpack while the shield is up.",
-    "Gas drains your stamina. Look away from flashbangs."
+    "Gas drains your stamina. Look away from flashbangs.",
+    "Shoot the Rocketeer it calls in first. It can reach you where the Matriarch cannot (Gamer Guides)."
    ],
    "sources": [
     "en-src-wiki-matriarch",
     "en-src-290",
     "en-src-yt-crazy",
     "en-src-yt-millzaa",
-    "en-src-yt-diggy-queen"
+    "en-src-yt-diggy-queen",
+    "en-src-gg-matriarch",
+    "en-src-rb-matriarch",
+    "en-src-yt-headshot"
    ]
   },
   {
@@ -1942,7 +2915,7 @@
     },
     {
      "label": "When to run",
-     "value": "Stay indoors, or go beyond about 250 meters from the cannons."
+     "value": "Stay indoors when its cannons are active."
     },
     {
      "label": "Drops",
@@ -2099,7 +3072,9 @@
      "value": "Close Scrutiny event"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Failing the same section again does not call a second squad."
+   ],
    "sources": [
     "en-src-wiki-assessor",
     "en-src-ratwatch"
@@ -2196,12 +3171,14 @@
    "topic": "arc-enemies",
    "level": "beginner",
    "title": "Flying machine? Break two engines",
-   "text": "Wasps, Hornets, Fireflies, Snitches, Rocketeers and Vaporizers all lose control when engines break, usually after two. The crash often finishes them.",
+   "text": "Wasps, Hornets, Fireflies, Rocketeers and Vaporizers lose control when engines break, usually after two. Snitches drop when two flaps break. On a Rocketeer the two engines must be on the same side, and since 1.22.0 the crash often does not finish it, so keep shooting.",
    "sources": [
     "en-src-wiki-arc",
     "en-src-yt-crazy",
     "en-src-yt-diggy-all",
-    "en-src-yt-millzaa"
+    "en-src-yt-millzaa",
+    "en-src-gg-rocketeer",
+    "en-src-122"
    ],
    "checked": "confirmed"
   },
@@ -2248,13 +3225,15 @@
    "topic": "arc-enemies",
    "level": "beginner",
    "title": "Listen for each machine",
-   "text": "Every machine has its own sound, and it changes between roaming, searching and fighting. Pops beep, Ticks shuffle, Bastions screech and Hornets charge up.",
+   "text": "Every machine has its own sound, and it changes between roaming, searching and fighting. Pops beep faster and faster, Ticks scuttle, Wasps whine, Bastions screech, Hornets charge up and Bullies gallop.",
    "sources": [
     "en-src-sound",
     "en-src-wiki-tick",
     "en-src-wiki-pop",
     "en-src-wiki-bastion",
-    "en-src-yt-millzaa"
+    "en-src-yt-millzaa",
+    "en-src-coe",
+    "en-src-gg-bully"
    ],
    "checked": "confirmed"
   },
@@ -2301,10 +3280,11 @@
    "topic": "arc-enemies",
    "level": "advanced",
    "title": "Use a Lure Grenade to turn machines on each other",
-   "text": "It lasts 15 seconds and reaches 50 meters. Stick it to another machine and a Rocketeer will fire at that one. It also buys time to escape drones.",
+   "text": "It lasts 15 seconds and reaches 50 meters. Stick it to another machine and a Rocketeer will fire at that one. It also buys time to escape drones. A Hydra is only partly distracted since 2.6.0.",
    "sources": [
     "en-src-wiki-rocketeer",
-    "en-src-wiki-wasp"
+    "en-src-wiki-wasp",
+    "en-src-wiki-hydra"
    ],
    "checked": "single-source"
   },
@@ -2318,6 +3298,45 @@
     "en-src-yt-diggy-turbine",
     "en-src-wiki-hydra",
     "en-src-wiki-frigate"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "en-tip-whistle",
+   "topic": "arc-enemies",
+   "level": "beginner",
+   "title": "A whistle and a red laser means you were spotted",
+   "text": "Small flying machines whistle when they notice you, and a red laser follows about a second before they shoot. Use that second to get behind something.",
+   "sources": [
+    "en-src-coe",
+    "en-src-gg-wasp"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "en-tip-sight",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "How far machines can see",
+   "text": "Most ground machines notice you at about 45 to 65 meters. Wasps, Hornets and Fireflies see about 65. Leapers and Snitches see about 100. Rocketeers, Vaporizers, Sentinels and Bullies see about 150. These come from game data read before 2.9.0, so rolling machines and bosses now see farther.",
+   "sources": [
+    "en-src-rb-leaper",
+    "en-src-rb-rocketeer",
+    "en-src-rb-wasp",
+    "en-src-rb-bully",
+    "en-src-gg-snitch",
+    "en-src-290"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "en-tip-explosives",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Explosives are for armor, not weak spots",
+   "text": "Since 2.0 explosives do about 50 percent more to armor plates and about 30 percent less to weak parts. Break plates with explosives, then use bullets on the yellow parts.",
+   "sources": [
+    "en-src-200"
    ],
    "checked": "confirmed"
   }

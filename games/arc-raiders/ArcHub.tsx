@@ -107,7 +107,7 @@ export function ArcHub() {
       <div className="muted" style={{ fontSize: 12 }}>
         {arcContent.gameVersion ? `Written for ${arcContent.gameVersion}` : 'Written from the sources on each card'}
         {arcContent.checkedOn ? ` on ${arcContent.checkedOn}` : ''}
-        {factCheckedOn ? `, fact-checked ${factCheckedOn}` : ''}. The game changes often, so trust the game over this page.
+        {factCheckedOn ? `, fact-check last updated ${factCheckedOn}` : ''}. The game changes often, so trust the game over this page.
       </div>
     </div>
   );

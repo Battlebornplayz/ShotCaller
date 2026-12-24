@@ -569,6 +569,30 @@
    "date": "2026-12-15"
   },
   {
+   "id": "beg-src-wiki-maps",
+   "title": "Maps",
+   "url": "https://arcraiders.wiki/wiki/Maps",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "beg-src-wiki-cat",
+   "title": "Cat Bed",
+   "url": "https://arcraiders.wiki/wiki/Cat_Bed",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-01-17"
+  },
+  {
+   "id": "beg-src-recon",
+   "title": "How to Kill Every ARC Enemy",
+   "url": "https://www.gamesrecon.com/how-to-beat-every-arc-in-arc-raiders-weaknesses-and-target-spots",
+   "kind": "article",
+   "author": "Robert Gaskins, GamesRecon",
+   "date": "2026-10-23"
+  },
+  {
    "id": "beg-src-pcg-heal",
    "title": "How healing actually works",
    "url": "https://www.pcgamer.com/games/action/im-dying-way-less-in-arc-raiders-now-that-i-know-how-healing-actually-works/",
@@ -721,6 +745,14 @@
    "date": "2026-12-01"
   },
   {
+   "id": "beg-src-v-jags",
+   "title": "Best NEW PC Settings for MAX FPS and Visibility",
+   "url": "https://www.youtube.com/watch?v=bUHTWiMde_A",
+   "kind": "video",
+   "author": "JagsFPS",
+   "date": "2026-10-11"
+  },
+  {
    "id": "beg-src-v-noob",
    "title": "Teaching a Noob to play Arc Raiders (it went great)",
    "url": "https://www.youtube.com/watch?v=o3Z_LDDPABE",
@@ -778,7 +810,7 @@
    "steps": [
     {
      "title": "Set up",
-     "text": "Turn on Night Mode audio, turn off motion blur, set foliage low and raise your field of view. Check your dodge roll, crouch and holster keys."
+     "text": "Turn on Night Mode audio, turn off motion blur and raise your field of view. Check your dodge roll, crouch and holster keys."
     },
     {
      "title": "Do the tutorial slowly",
@@ -793,8 +825,8 @@
      "text": "You may have joined late. Open the map, pick an exit with plenty of time left, and learn the way there."
     },
     {
-     "title": "Do the first quests",
-     "text": "Search three containers, pick up 6 Wires and a Battery, and destroy three small ARC."
+     "title": "Start the first quests",
+     "text": "Search three containers first. The next two quests ask for 6 Wires and a Battery, and for three destroyed ARC and 3 ARC Alloy. Expect about three raids for the set."
     },
     {
      "title": "Leave early",
@@ -856,7 +888,7 @@
     },
     {
      "title": "Add a second map",
-     "text": "Stay on Dam until you know its exits. Buried City unlocks at 6 or 8 raids, depending on the source."
+     "text": "Stay on Dam until you know its exits. Buried City unlocks at 8 raids according to most sources."
     }
    ],
    "sources": [
@@ -1116,8 +1148,9 @@
    "topic": "extraction",
    "level": "beginner",
    "title": "Pick your exit before you loot",
-   "text": "Exits close one by one during the raid and the map shows each timer. A full raid is about 30 minutes, and staying past the end means you die.",
+   "text": "Exits close one by one during the raid and the map shows each timer. A full raid is 30 minutes in most conditions, 35 in ARC Frigate, and 40 in Hidden Bunker and Locked Gate. Staying past the end means you die.",
    "sources": [
+    "beg-src-wiki-maps",
     "beg-src-off-risk",
     "beg-src-wiki-start",
     "beg-src-gb-extract",
@@ -1486,8 +1519,8 @@
    "id": "beg-first-quests",
    "topic": "quests",
    "level": "beginner",
-   "title": "Do Shani's first quests in one or two raids",
-   "text": "They ask you to search three containers, bring back 6 Wires and 1 Battery, destroy three ARC and collect 3 ARC Alloy, then repair an antenna on a Field Depot roof. Off The Radar opens much of the later questline.",
+   "title": "Shani's first quests take about three raids",
+   "text": "First search three containers in Picking Up The Pieces. That opens two quests: bring back 6 Wires and 1 Battery, and destroy three ARC and collect 3 ARC Alloy. Then Off The Radar has you repair a Field Depot antenna, all in one raid.",
    "sources": [
     "beg-src-pcg-quests",
     "beg-src-gb-quests"
@@ -1676,8 +1709,9 @@
    "topic": "maps",
    "level": "beginner",
    "title": "Maps unlock by raids played",
-   "text": "Embark does not publish the numbers. Players report: Buried City at 6 or 8 (sources differ), Spaceport 12, Blue Gate 18, Riven Tides 20, Stella Montis 24, Pendola Pass 25.",
+   "text": "Embark does not publish the numbers. Most sources say: Buried City 8 raids, Spaceport 12, Blue Gate 18, Riven Tides 20, Stella Montis 24, Pendola Pass 25. One video and one wiki page say 6 for Buried City.",
    "sources": [
+    "beg-src-wiki-maps",
     "beg-src-gb-maps",
     "beg-src-rankd",
     "beg-src-thearc-20",
@@ -1749,13 +1783,14 @@
    "topic": "settings",
    "level": "beginner",
    "title": "Settings that help you see enemies",
-   "text": "Turn motion blur off. Set foliage low, because bushes hide players. Keep view distance high. This is PC advice from early 2026.",
+   "text": "Turn motion blur off and keep view distance high. Guides disagree about foliage: older ones set it low to spot players, but a newer test says that no longer helps, so pick what runs well.",
    "sources": [
     "beg-src-corsair",
     "beg-src-v-skrong",
-    "beg-src-v-mark"
+    "beg-src-v-mark",
+    "beg-src-v-jags"
    ],
-   "checked": "confirmed"
+   "checked": "disputed"
   },
   {
    "id": "beg-tutorial-loot",
@@ -1773,7 +1808,7 @@
    "topic": "getting-started",
    "level": "beginner",
    "title": "You may join a raid already running",
-   "text": "A full raid is about 30 minutes, but you can start with only 15 or so left. Check the timer first, because some exits will close soon. Bringing your own kit makes a fresh raid more likely, but not certain.",
+   "text": "Most raids last 30 minutes (up to 40 in a few conditions), but you can start with only 15 or so left. Check the timer first, because some exits will close soon. Bringing your own kit makes a fresh raid more likely, but not certain.",
    "sources": [
     "beg-src-wiki-start",
     "beg-src-off-122",
@@ -1963,12 +1998,11 @@
    "id": "beg-leaper-fire",
    "topic": "arc-enemies",
    "level": "beginner",
-   "title": "Leapers hate fire",
-   "text": "If you cannot avoid a Leaper, throw one or two Blaze Grenades, then finish it with heavy ammo. (Sources are from before the October 2026 update.)",
+   "title": "Leaper: get through a doorway",
+   "text": "Leapers do not fit through doors, so step inside a building and stay back from the opening. Fire is weaker than old videos show: an October 2026 guide says one can now take up to four Blaze Grenades.",
    "sources": [
-    "beg-src-v-rex",
-    "beg-src-v-skrong",
-    "beg-src-gamepost"
+    "beg-src-recon",
+    "beg-src-v-imode"
    ],
    "checked": "confirmed"
   },
@@ -2038,9 +2072,10 @@
    "id": "beg-no-aug-repair",
    "topic": "economy",
    "level": "beginner",
-   "title": "Do not repair augments",
-   "text": "One February 2026 video says wear has no effect on an augment, so repairing it wastes materials.",
+   "title": "Watch your augment's durability",
+   "text": "An augment loses 30 durability each time you are knocked out. Repair it before it gets low. A February 2026 video says wear does not make it work worse, so there is no need to repair one that is nearly full.",
    "sources": [
+    "beg-src-wiki-aug",
     "beg-src-v-mark"
    ],
    "checked": "single-source"
@@ -2328,8 +2363,9 @@
    "topic": "economy",
    "level": "beginner",
    "title": "Sell trinkets for stash money",
-   "text": "Trinkets have a diamond icon on the item and exist mainly to be sold. Keep any that you have tracked for Scrappy or the Outpost.",
+   "text": "Trinkets have a diamond icon on the item and exist mainly to be sold. Keep a Cat Bed, which Scrappy needs for level 4, and anything else you have tracked.",
    "sources": [
+    "beg-src-wiki-cat",
     "beg-src-v-wats",
     "beg-src-v-ziemo"
    ],
@@ -2423,8 +2459,8 @@
    "id": "beg-spread-out",
    "topic": "squad",
    "level": "beginner",
-   "title": "Spread out in a squad",
-   "text": "Explosive machines aim for the middle of a group, so leave space between you and your teammates.",
+   "title": "Spread out when a Comet comes",
+   "text": "Embark says the Comet tries to roll into the middle of a squad before it explodes, so leave space between you and your teammates.",
    "sources": [
     "beg-src-off-firefly"
    ],
@@ -2496,14 +2532,14 @@
    "id": "beg-fumes",
    "topic": "skills",
    "level": "beginner",
-   "title": "Skip Sprinting on Fumes at first",
-   "text": "It lets you keep sprinting on empty, but after a hit or a jump you cannot recover for up to 30 seconds, and stamina items do not help. One creator died more often with it.",
+   "title": "Think twice about Sprinting on Fumes",
+   "text": "It lets you keep sprinting on empty, but after a hit or a jump you cannot recover for up to 30 seconds, and stamina items do not help. Creators disagree: Huuge likes it, while Diggy died more often with it.",
    "sources": [
     "beg-src-v-huuge",
     "beg-src-v-diggy",
     "beg-src-off-210x"
    ],
-   "checked": "confirmed"
+   "checked": "disputed"
   },
   {
    "id": "beg-weight",

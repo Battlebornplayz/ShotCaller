@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { compareSentence, compareWeapon, OUR_ADVICE, shopFor, type ArcChecked, type ArcEntry, type ArcStatus } from '../../shared/arcRaiders';
+import { checkable, compareSentence, compareWeapon, shopFor, type ArcChecked, type ArcEntry, type ArcStatus } from '../../shared/arcRaiders';
 import { arcContent, arcShop, arcSources, entryStatus, factStatus, statusOf, verdictNote } from './content';
 
 /** Pieces shared by the ARC Raiders hub and overlay. */
@@ -29,7 +29,7 @@ export const EntryTag = ({ entry }: { entry: ArcEntry }) => <StatusPill status={
 
 /** One fact on an entry: a quiet tick when it's confirmed, words when it isn't. Nothing while the entry is unchecked. */
 export function FactTag({ entry, field }: { entry: ArcEntry; field: string }) {
-  if (entryStatus(entry) === 'unchecked' || OUR_ADVICE.includes(field)) return null;
+  if (entryStatus(entry) === 'unchecked' || !checkable(field)) return null;
   const status = factStatus(entry, field);
   if (status !== 'confirmed') return <StatusPill status={status} note={verdictNote(entry.id, field)} />;
   return (

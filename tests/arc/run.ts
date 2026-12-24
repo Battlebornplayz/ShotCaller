@@ -146,6 +146,12 @@ test('every shop item has a guide page', () => {
     [],
   );
 });
+test('no link goes to a site that sells cheats', () => {
+  assert.deepEqual(
+    arcContent.sources.filter((s) => /arcraidersultimate/.test(s.url)),
+    [],
+  );
+});
 test('a level shows what is open and only the next step', () => {
   const at = (level: number) => ({ level, what: `level ${level}`, sources: [] });
   const list = [at(7), at(12), at(12), at(20)];
