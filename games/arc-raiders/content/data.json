@@ -90,7 +90,7 @@
         },
         {
           "label": "Range",
-          "value": "37.9"
+          "value": "42.9"
         },
         {
           "label": "Fire mode",
@@ -171,7 +171,7 @@
       "stats": {
         "Damage": 8.5,
         "Fire rate": 30,
-        "Range": 37.9,
+        "Range": 42.9,
         "Stability": 73.3,
         "Agility": 58.5,
         "Stealth": 26,
@@ -270,8 +270,9 @@
         }
       ],
       "tips": [
-        "Upgrade II: Reduced Durability Burn Rate 23%.",
-        "Upgrade IV: Reduced Durability Burn Rate 70%."
+        "Upgrade II: Reduced Durability Burn Rate 23%, Magazine +4.",
+        "Upgrade III: Magazine +8.",
+        "Upgrade IV: Reduced Durability Burn Rate 70%, Magazine +12."
       ],
       "sources": [
         "wiki",
@@ -596,7 +597,7 @@
         },
         {
           "label": "Level V options",
-          "value": "Bigger Mag: +15 bullets; Semi-Auto: +3 damage, -20% fire rate; X-Rounds: +3 damage, +25% against robot armor, 4 fewer bullets; Incendiary Rounds: +5 burn damage per second for 2 s more"
+          "value": "Bigger Mag: +15 bullets; Semi-Auto: +3 damage, -20% fire rate; X-Rounds: +3 damage, +25% against robot armor, 4 fewer bullets"
         }
       ],
       "tips": [
@@ -703,7 +704,7 @@
         },
         {
           "label": "Buy price",
-          "value": "1400 coins (tier I)"
+          "value": "1425 coins (tier I)"
         },
         {
           "label": "Sell value",
@@ -820,9 +821,9 @@
         }
       ],
       "tips": [
-        "Upgrade II: Increased Fire Rate 8.6%, Reduced Reload Time 10.5%.",
-        "Upgrade III: Increased Fire Rate 17.5%, Reduced Reload Time 21%.",
-        "Upgrade IV: Increased Fire Rate 25.7%, Reduced Reload Time 31.6%."
+        "Upgrade II: Increased Fire Rate 8.6%, Reduced Reload Time 10.5%, Magazine +2.",
+        "Upgrade III: Increased Fire Rate 17.5%, Reduced Reload Time 21%, Magazine +4.",
+        "Upgrade IV: Increased Fire Rate 25.7%, Reduced Reload Time 31.6%, Magazine +6."
       ],
       "sources": [
         "wiki",
@@ -1274,9 +1275,9 @@
         }
       ],
       "tips": [
-        "Upgrade II: Reduced Max Shot Dispersion 15%, Reduced Reload Time 14%.",
-        "Upgrade III: Reduced Max Shot Dispersion 30%, Reduced Reload Time 29%.",
-        "Upgrade IV: Reduced Max Shot Dispersion 45%, Reduced Reload Time 43%."
+        "Upgrade II: Reduced Max Shot Dispersion 15%, Reduced Reload Time 14%, Magazine +2.",
+        "Upgrade III: Reduced Max Shot Dispersion 30%, Reduced Reload Time 29%, Magazine +4.",
+        "Upgrade IV: Reduced Max Shot Dispersion 45%, Reduced Reload Time 43%, Magazine +6."
       ],
       "sources": [
         "wiki",
@@ -1498,9 +1499,9 @@
         }
       ],
       "tips": [
-        "Upgrade II: Increased Fire Rate 17.5%.",
-        "Upgrade III: Increased Fire Rate 35%.",
-        "Upgrade IV: Increased Fire Rate 50%."
+        "Upgrade II: Increased Fire Rate 17.5%, Magazine +1.",
+        "Upgrade III: Increased Fire Rate 35%, Magazine +2.",
+        "Upgrade IV: Increased Fire Rate 50%, Magazine +3."
       ],
       "sources": [
         "wiki",
@@ -2262,7 +2263,7 @@
         },
         {
           "label": "Craft",
-          "value": "2 Advanced Mechanical Components, 3 Heavy Gun Parts, 3 Hand Drill at Gunsmith 2"
+          "value": "2 Advanced Mechanical Components, 3 Heavy Gun Parts, 3 Hand Drill at Gunsmith 1"
         },
         {
           "label": "Blueprint needed to craft",
@@ -2390,9 +2391,9 @@
         }
       ],
       "tips": [
-        "Upgrade II: Reduced Reload Time 15%.",
-        "Upgrade III: Reduced Durability Burn Rate 46%, Reduced Reload Time 30%.",
-        "Upgrade IV: Reduced Durability Burn Rate 70%, Reduced Reload Time 45%."
+        "Upgrade II: Reduced Reload Time 15%, Magazine +10.",
+        "Upgrade III: Reduced Durability Burn Rate 46%, Reduced Reload Time 30%, Magazine +20.",
+        "Upgrade IV: Reduced Durability Burn Rate 70%, Reduced Reload Time 45%, Magazine +30."
       ],
       "sources": [
         "wiki",
@@ -2873,14 +2874,6 @@
           "value": "8"
         },
         {
-          "label": "Rounds per minute",
-          "value": "600"
-        },
-        {
-          "label": "Damage per second (calculated, no reloads)",
-          "value": "80.0"
-        },
-        {
           "label": "Magazine",
           "value": "50"
         },
@@ -2935,7 +2928,6 @@
         "Agility": 45.5,
         "Stealth": 1,
         "Magazine": 50,
-        "Rounds per minute": 600,
         "ARC armor multiplier": 2.5
       },
       "statsTierIV": {
@@ -2980,7 +2972,11 @@
         },
         {
           "label": "Fits",
-          "value": "Ferro, Kettle, Rattler, Stitcher, Arpeggio, Il Toro, Venator, Bettina, Bobcat, Tempest, Vulcano, Aphelion"
+          "value": "Kettle, Rattler, Arpeggio, Tempest, Bettina, Ferro, Stiletto, Aphelion, Stitcher, Canto, Bobcat, Il Toro, Vulcano, Venator"
+        },
+        {
+          "label": "May also fit (sources disagree)",
+          "value": "Hullcracker, Osprey"
         },
         {
           "label": "Craft",
@@ -3031,7 +3027,7 @@
         },
         {
           "label": "Fits",
-          "value": "Ferro, Kettle, Rattler, Stitcher, Anvil, Arpeggio, Burletta, Osprey, Renegade, Torrente, Venator, Bettina, Bobcat, Tempest"
+          "value": "Kettle, Rattler, Arpeggio, Tempest, Bettina, Ferro, Stiletto, Renegade, Stitcher, Canto, Bobcat, Burletta, Anvil, Torrente, Osprey"
         },
         {
           "label": "Craft",
@@ -3082,7 +3078,7 @@
         },
         {
           "label": "Fits",
-          "value": "Tempest, Arpeggio, Bettina, Anvil, Torrente"
+          "value": "Kettle, Rattler, Arpeggio, Tempest, Bettina, Ferro, Stiletto, Renegade, Stitcher, Canto, Bobcat, Burletta, Anvil, Torrente, Osprey"
         },
         {
           "label": "Craft",
@@ -3133,7 +3129,7 @@
         },
         {
           "label": "Fits",
-          "value": "Hairpin, Kettle, Stitcher, Burletta, Bobcat"
+          "value": "Kettle, Stitcher, Bobcat, Hairpin, Burletta"
         },
         {
           "label": "Craft",
@@ -3184,7 +3180,7 @@
         },
         {
           "label": "Fits",
-          "value": "Arpeggio, Osprey, Renegade, Torrente, Venator, Tempest"
+          "value": "Arpeggio, Tempest, Renegade, Canto, Venator, Torrente, Osprey"
         },
         {
           "label": "Craft",
@@ -3278,7 +3274,11 @@
         },
         {
           "label": "Fits",
-          "value": "Ferro, Kettle, Rattler, Stitcher, Arpeggio, Il Toro, Venator, Bettina, Bobcat, Tempest, Vulcano, Aphelion"
+          "value": "Kettle, Rattler, Arpeggio, Tempest, Bettina, Ferro, Stiletto, Aphelion, Stitcher, Canto, Bobcat, Il Toro, Vulcano, Venator"
+        },
+        {
+          "label": "May also fit (sources disagree)",
+          "value": "Hullcracker, Osprey"
         },
         {
           "label": "Sell value",
@@ -3313,7 +3313,7 @@
         },
         {
           "label": "Fits",
-          "value": "Ferro, Kettle, Rattler, Stitcher, Arpeggio, Il Toro, Osprey, Renegade, Torrente, Hullcracker, Bettina, Bobcat, Vulcano, Aphelion"
+          "value": "Kettle, Rattler, Arpeggio, Bettina, Ferro, Stiletto, Renegade, Aphelion, Stitcher, Canto, Bobcat, Il Toro, Vulcano, Torrente, Osprey, Hullcracker"
         },
         {
           "label": "Sell value",
@@ -3348,7 +3348,7 @@
         },
         {
           "label": "Fits",
-          "value": "Ferro, Kettle, Rattler, Stitcher, Arpeggio, Il Toro, Osprey, Renegade, Torrente, Bettina, Bobcat, Hullcracker, Tempest, Vulcano, Aphelion"
+          "value": "Kettle, Rattler, Arpeggio, Bettina, Ferro, Stiletto, Renegade, Aphelion, Stitcher, Canto, Bobcat, Il Toro, Vulcano, Torrente, Osprey, Hullcracker"
         },
         {
           "label": "Craft",
@@ -3399,7 +3399,7 @@
         },
         {
           "label": "Fits",
-          "value": "Ferro, Kettle, Rattler, Stitcher, Anvil, Arpeggio, Burletta, Osprey, Renegade, Torrente, Venator, Bettina, Bobcat, Tempest"
+          "value": "Kettle, Rattler, Arpeggio, Tempest, Bettina, Ferro, Stiletto, Renegade, Stitcher, Canto, Bobcat, Burletta, Anvil, Torrente, Osprey"
         },
         {
           "label": "Craft",
@@ -3442,7 +3442,11 @@
         },
         {
           "label": "Fits",
-          "value": "Ferro, Kettle, Rattler, Stitcher, Arpeggio, Il Toro, Osprey, Renegade, Torrente, Bettina, Bobcat, Tempest, Vulcano, Aphelion"
+          "value": "Kettle, Rattler, Arpeggio, Bettina, Ferro, Stiletto, Renegade, Aphelion, Stitcher, Canto, Bobcat, Il Toro, Vulcano, Torrente, Osprey"
+        },
+        {
+          "label": "May also fit (sources disagree)",
+          "value": "Hullcracker"
         },
         {
           "label": "Craft",
@@ -3587,7 +3591,7 @@
         },
         {
           "label": "Fits",
-          "value": "Ferro, Kettle, Rattler, Stitcher, Anvil, Arpeggio, Burletta, Osprey, Renegade, Torrente, Venator, Bettina, Bobcat, Tempest"
+          "value": "Kettle, Rattler, Arpeggio, Tempest, Bettina, Ferro, Stiletto, Renegade, Stitcher, Canto, Bobcat, Burletta, Anvil, Torrente, Osprey"
         },
         {
           "label": "Craft",
@@ -3638,7 +3642,7 @@
         },
         {
           "label": "Fits",
-          "value": "Ferro, Kettle, Rattler, Stitcher, Arpeggio, Il Toro, Osprey, Renegade, Torrente, Bettina, Bobcat, Tempest, Vulcano, Aphelion, Hullcracker"
+          "value": "Kettle, Rattler, Arpeggio, Bettina, Ferro, Stiletto, Renegade, Aphelion, Stitcher, Canto, Bobcat, Il Toro, Vulcano, Torrente, Osprey, Hullcracker"
         },
         {
           "label": "Craft",
@@ -3689,7 +3693,11 @@
         },
         {
           "label": "Fits",
-          "value": "Ferro, Kettle, Rattler, Stitcher, Arpeggio, Il Toro, Venator, Bettina, Bobcat, Tempest, Vulcano, Aphelion, Hullcracker"
+          "value": "Kettle, Rattler, Arpeggio, Tempest, Bettina, Ferro, Stiletto, Aphelion, Stitcher, Canto, Bobcat, Il Toro, Vulcano, Venator, Hullcracker"
+        },
+        {
+          "label": "May also fit (sources disagree)",
+          "value": "Osprey"
         },
         {
           "label": "Craft",
@@ -3805,7 +3813,7 @@
         },
         {
           "label": "Station",
-          "value": "Gear Bench 2"
+          "value": "Gear Bench 1"
         },
         {
           "label": "Trader price",
@@ -4622,7 +4630,7 @@
         },
         {
           "label": "Ability",
-          "value": "Healing cloud (20 health) when you revive, 30 s cooldown; 3 healing slots"
+          "value": "Healing cloud when you revive, 45 health to everyone in the area, 45 s cooldown; 3 healing slots"
         },
         {
           "label": "Craft",
@@ -7812,7 +7820,7 @@
         },
         {
           "label": "Station",
-          "value": "Utility Station 2"
+          "value": "Utility Station 1"
         },
         {
           "label": "Blueprint needed to craft",
@@ -8270,6 +8278,10 @@
         {
           "label": "Sell value",
           "value": "5000"
+        },
+        {
+          "label": "Recycles into",
+          "value": "1 ARC Alloy, 1 Explosive Compound"
         },
         {
           "label": "Found in",
@@ -14992,7 +15004,7 @@
         },
         {
           "label": "Station",
-          "value": "Utility Station 2"
+          "value": "Utility Station 1"
         },
         {
           "label": "Blueprint needed to craft",
@@ -15756,7 +15768,7 @@
         },
         {
           "label": "Craft",
-          "value": "2000 Research Points, 5 Shredder Gyro"
+          "value": "1500 Research Points, 5 Shredder Gyro"
         },
         {
           "label": "Station",
@@ -21092,7 +21104,7 @@
         },
         {
           "label": "Station",
-          "value": "Utility Station 2"
+          "value": "Utility Station 1"
         },
         {
           "label": "Blueprint needed to craft",
@@ -24427,7 +24439,7 @@
         },
         {
           "label": "Recycles into",
-          "value": "1 Power Rod, 3 Steel Cable"
+          "value": "1 Power Rod, 2 Steel Cable"
         },
         {
           "label": "Weight",
@@ -26409,7 +26421,7 @@
         },
         {
           "label": "Recycles into",
-          "value": "1 Rope, 1 Cable Stripper"
+          "value": "1 Mechanical Components, 1 Rope"
         },
         {
           "label": "Weight",
@@ -28583,7 +28595,7 @@
         },
         {
           "label": "Station",
-          "value": "Utility Station 2"
+          "value": "Utility Station 1"
         },
         {
           "label": "Blueprint needed to craft",
@@ -29167,6 +29179,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Exhaustion ends at 18/16/14/12/10 stamina"
+        },
+        {
           "label": "Needs one of",
           "value": "Used To The Weight"
         }
@@ -29221,6 +29237,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Overload buffer 10/15/20/25/30 weight"
+        },
+        {
           "label": "Needs one of",
           "value": "Used To The Weight"
         }
@@ -29273,6 +29293,10 @@
         {
           "label": "Max points",
           "value": "1"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Overloaded sprint speed 52.5%"
         },
         {
           "label": "Needs one of",
@@ -29353,6 +29377,10 @@
           "value": "About 6 more seconds per point on top of 100 s"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Bleed-out rate -5/10/15/20/25%"
+        },
+        {
           "label": "Needs one of",
           "value": "Mule's Gallop or Back On Your Feet"
         }
@@ -29378,6 +29406,10 @@
         {
           "label": "Max points",
           "value": "5"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Crawl speed +10/20/30/40/50%"
         },
         {
           "label": "Needs one of",
@@ -29411,6 +29443,10 @@
           "value": "+2 carry weight per point, up to +10"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Carry limit +2/4/6/8/10"
+        },
+        {
           "label": "Needs one of",
           "value": "Mule's Gallop or Back On Your Feet"
         }
@@ -29438,6 +29474,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Overloaded move speed +10/17.5/25/32.5/40%"
+        },
+        {
           "label": "Needs one of",
           "value": "Broad Shoulders"
         }
@@ -29463,6 +29503,10 @@
         {
           "label": "Max points",
           "value": "1"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Equipped weapon weight -50%"
         },
         {
           "label": "Needs one of",
@@ -29494,6 +29538,10 @@
         {
           "label": "Known numbers",
           "value": "About 5% faster breaching per point, 10% on the last"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Breach time -5/10/15/20/30%"
         },
         {
           "label": "Needs one of",
@@ -29593,6 +29641,10 @@
           "value": "1"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Needs 3.25 m/s sprint with the weapon stowed"
+        },
+        {
           "label": "Needs one of",
           "value": "Crawl Before You Walk or Speedy Mule or Proficient Pryer"
         },
@@ -29651,6 +29703,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Scramble time +0.5/0.8/1.2/1.6/2 s"
+        },
+        {
           "label": "Needs one of",
           "value": "Youthful Lungs"
         }
@@ -29676,6 +29732,10 @@
         {
           "label": "Max points",
           "value": "5"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Recovery roll window +10/20/30/40/50%"
         },
         {
           "label": "Needs one of",
@@ -29705,6 +29765,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Ladder and vault speed +3/6/9/12/15%"
+        },
+        {
           "label": "Needs one of",
           "value": "Youthful Lungs"
         }
@@ -29730,6 +29794,10 @@
         {
           "label": "Max points",
           "value": "5"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Stamina when hit +5/10/15/20/25"
         },
         {
           "label": "Needs one of",
@@ -29794,6 +29862,10 @@
           "value": "1"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Vault stamina cost 0 (normally up to 15)"
+        },
+        {
           "label": "Needs one of",
           "value": "Ready To Roll or Fight Or Flight"
         },
@@ -29829,6 +29901,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Roll stamina cost -7/14/21/27/34%"
+        },
+        {
           "label": "Needs one of",
           "value": "Vault Spring or Vaults On Vaults On Vaults"
         }
@@ -29854,6 +29930,10 @@
         {
           "label": "Max points",
           "value": "5"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Slide friction -5/10/15/20/25%"
         },
         {
           "label": "Needs one of",
@@ -29883,6 +29963,10 @@
           "value": "1"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Landing recovery 1.25x faster"
+        },
+        {
           "label": "Needs one of",
           "value": "Vault Spring or Vaults On Vaults On Vaults"
         }
@@ -29908,6 +29992,10 @@
         {
           "label": "Max points",
           "value": "5"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Wall leap speed +10/20/30/40/50%"
         },
         {
           "label": "Needs one of",
@@ -29937,6 +30025,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Movement stamina cost -3/6/9/12/15%"
+        },
+        {
           "label": "Needs one of",
           "value": "Vault Spring or Vaults On Vaults On Vaults"
         }
@@ -29964,6 +30056,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Sprint boost +2.5/4/6/7.5/10 s"
+        },
+        {
           "label": "Needs one of",
           "value": "Marathon Runner"
         }
@@ -29989,6 +30085,10 @@
         {
           "label": "Max points",
           "value": "1"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Kicks in at 2.2 stamina or less"
         },
         {
           "label": "Needs one of",
@@ -30026,6 +30126,10 @@
           "value": "1"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Needs 4 m/s"
+        },
+        {
           "label": "Needs one of",
           "value": "Slip And Slide or Off The Wall or Swift Start"
         },
@@ -30059,6 +30163,10 @@
         {
           "label": "Max points",
           "value": "1"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "At full flow -65% stamina costs, +25% vault speed"
         },
         {
           "label": "Needs one of",
@@ -30119,6 +30227,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Search time -5/10/15/20/25%"
+        },
+        {
           "label": "Needs one of",
           "value": "In-round Crafting"
         }
@@ -30144,6 +30256,10 @@
         {
           "label": "Max points",
           "value": "5"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Looting sound -10/20/30/40/50%"
         },
         {
           "label": "Needs one of",
@@ -30173,6 +30289,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Fall damage -3/6/9/12/15%"
+        },
+        {
           "label": "Needs one of",
           "value": "In-round Crafting"
         }
@@ -30198,6 +30318,10 @@
         {
           "label": "Max points",
           "value": "5"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Crouch speed +3/6/9/12/15%"
         },
         {
           "label": "Needs one of",
@@ -30297,6 +30421,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Breach sound -10/20/30/40/50%"
+        },
+        {
           "label": "Needs one of",
           "value": "Quick Roll or Minesweeper"
         }
@@ -30378,6 +30506,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Double loot chance 6.6/13.2/19.8/26.4/33%"
+        },
+        {
           "label": "Needs one of",
           "value": "Traveling Tinkerer"
         }
@@ -30405,6 +30537,10 @@
           "value": "5"
         },
         {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Recovery roll height +50/75/100/125/150 cm"
+        },
+        {
           "label": "Needs one of",
           "value": "Quick Roll or Minesweeper"
         }
@@ -30430,6 +30566,10 @@
         {
           "label": "Max points",
           "value": "5"
+        },
+        {
+          "label": "Numbers by points spent (one source, MetaForge)",
+          "value": "Damage while downed -6.6/13.2/19.8/26.4/33%"
         },
         {
           "label": "Needs one of",
@@ -30569,7 +30709,7 @@
         },
         {
           "label": "Stock",
-          "value": "Angled Grip I 1920 (limit 5); Angled Grip II 6000; Angled Grip III 15000 (limit 1); Arpeggio I 16500; Bantam I 11400; Burletta I 8700 (limit 3); Energy Clip 3000; Extended Light Mag I 1920 (limit 5); Extended Light Mag II 6000 (limit 3); Extended Medium Mag II 6000; Ferro I 1425; Ferro IV 8700 (limit 1); Heavy Ammo 900; Il Toro I 15000 (limit 3); Kettle I 2520; Launcher Ammo 4500; Light Ammo 900; Medium Ammo 900; Muzzle Brake I 1920 (limit 5); Osprey I 21000; Padded Stock 15000 (limit 1); Rascal 21000; Renegade I 21000 (limit 1); Shotgun Ammo 900; Shotgun Choke II 6000 (limit 3); Silencer I 6000 (limit 1); Stable Stock III 15000; Stitcher I 2400; Torrente I 21000; Vertical Grip II 6000"
+          "value": "Angled Grip I 1920 (limit 5); Angled Grip II 6000 (limit 5); Angled Grip III 15000 (limit 1); Arpeggio I 16500 (limit 3); Bantam I 11400 (limit 3); Burletta I 8700 (limit 3); Energy Clip 3000 (limit 20); Extended Light Mag I 1920 (limit 5); Extended Light Mag II 6000 (limit 3); Extended Medium Mag II 6000 (limit 5); Ferro I 1425; Ferro IV 8700 (limit 3); Heavy Ammo 900; Il Toro I 15000 (limit 3); Kettle I 2520; Launcher Ammo 4500 (limit 15); Light Ammo 900; Medium Ammo 900; Muzzle Brake I 1920 (limit 5); Osprey I 21000 (limit 1); Padded Stock 15000 (limit 1); Rascal 21000 (limit 2); Renegade I 21000 (limit 1); Shotgun Ammo 900; Shotgun Choke II 6000 (limit 3); Silencer I 6000 (limit 1); Stable Stock III 15000 (limit 2); Stitcher I 2400; Torrente I 21000 (limit 1); Vertical Grip II 6000 (limit 5)"
         }
       ],
       "tips": [
@@ -30598,7 +30738,7 @@
         },
         {
           "label": "Stock",
-          "value": "Adrenaline Shot 900; Bandage 750; Combat Mk. 1 1920; Combat Mk. 2 6000 (limit 1); Combat Mk. 3 (Flanking) 15000; Defibrillator 3000; Heavy Shield 16500 (limit 1); Herbal Bandage 2700 (limit 10); Light Shield 1920; Looting Mk. 1 1920; Looting Mk. 2 6000 (limit 1); Looting Mk. 3 (Cautious) 15000; Medium Shield 6000 (limit 3); Shield Recharger 1560; Sterilized Bandage 6000 (limit 3); Surge Shield Recharger 3600 (limit 5); Tactical Mk. 1 1920; Tactical Mk. 2 6000 (limit 1); Tactical Mk. 3 (Healing) 15000"
+          "value": "Adrenaline Shot 900; Bandage 750; Combat Mk. 1 1920; Combat Mk. 2 6000 (limit 1); Combat Mk. 3 (Flanking) 15000 (limit 1); Defibrillator 3000; Heavy Shield 16500 (limit 1); Herbal Bandage 2700 (limit 10); Light Shield 1920; Looting Mk. 1 1920; Looting Mk. 2 6000 (limit 1); Looting Mk. 3 (Cautious) 15000 (limit 1); Medium Shield 6000 (limit 3); Shield Recharger 1560; Sterilized Bandage 6000 (limit 3); Surge Shield Recharger 3600 (limit 5); Tactical Mk. 1 1920; Tactical Mk. 2 6000 (limit 1); Tactical Mk. 3 (Healing) 15000 (limit 1)"
         }
       ],
       "tips": [
@@ -30627,7 +30767,7 @@
         },
         {
           "label": "Stock",
-          "value": "Barricade Kit 1920 (limit 6); Blaze Grenade 4800; Dockmaster's Detector 1920; Door Blocker 810 (limit 6); Gas Grenade 810 (limit 6); Heavy Fuze Grenade 4800; Light Impact Grenade 810; Noisemaker 1920 (limit 6); Pulse Mine 1410 (limit 6); Recorder 3000 (limit 6); Seeker Grenade 1920 (limit 6); Shrapnel Grenade 2400; Smoke Grenade 3000 (limit 6); Snap Blast Grenade 2400 (limit 3); Surge Coil 6300; Tagging Grenade 3000; Trigger 'Nade 3000; Zipline 3000 (limit 3)"
+          "value": "Barricade Kit 1920 (limit 6); Blaze Grenade 4800 (limit 3); Dockmaster's Detector 1920 (limit 2); Door Blocker 810 (limit 6); Gas Grenade 810 (limit 6); Heavy Fuze Grenade 4800 (limit 3); Light Impact Grenade 810 (limit 6); Noisemaker 1920 (limit 6); Pulse Mine 1410 (limit 3); Recorder 3000 (limit 6); Seeker Grenade 1920 (limit 6); Shrapnel Grenade 2400 (limit 3); Smoke Grenade 3000 (limit 6); Snap Blast Grenade 2400 (limit 3); Surge Coil 6300 (limit 3); Tagging Grenade 3000 (limit 3); Trigger 'Nade 3000 (limit 3); Zipline 3000 (limit 2)"
         }
       ],
       "tips": [
@@ -30656,7 +30796,7 @@
         },
         {
           "label": "Stock",
-          "value": "Battery 5 (limit 10); Canister 6 (limit 10); Chemicals 1; Complex Gun Parts 60 (limit 1); Duct Tape 6 (limit 10); Exodus Modules 55 (limit 1); Fabric 1; Great Mullein 5 (limit 10); Heavy Gun Parts 15 (limit 3); Light Gun Parts 15 (limit 3); Magnet 6 (limit 10); Medium Gun Parts 15 (limit 3); Metal Parts 1; Moss 10 (limit 5); Oil 6 (limit 10); Planks 3; Plastic Parts 1; Processor 10 (limit 5); Rope 10 (limit 5); Rubber Parts 1; Sensors 10 (limit 5); Sheet Metal 3; Simple Gun Parts 7 (limit 5); Speaker Component 10 (limit 5); Steel Cable 20; Steel Spring 6 (limit 10); Synthesized Fuel 14 (limit 5); Syringe 10 (limit 5); Voltage Converter 10 (limit 5); Wires 4 (limit 10)"
+          "value": "Battery 5 (limit 10); Canister 6 (limit 10); Chemicals 1; Complex Gun Parts 60 (limit 1); Duct Tape 6 (limit 10); Exodus Modules 55 (limit 1); Fabric 1; Great Mullein 5 (limit 10); Heavy Gun Parts 15 (limit 3); Light Gun Parts 15 (limit 3); Magnet 6 (limit 10); Medium Gun Parts 15 (limit 3); Metal Parts 1; Moss 10 (limit 5); Oil 6 (limit 10); Planks 3; Plastic Parts 1; Processor 10 (limit 5); Rope 10 (limit 5); Rubber Parts 1; Sensors 10 (limit 5); Sheet Metal 3; Simple Gun Parts 7 (limit 5); Speaker Component 10 (limit 5); Steel Cable 20 (limit 5); Steel Spring 6 (limit 10); Synthesized Fuel 14 (limit 5); Syringe 10 (limit 5); Voltage Converter 10 (limit 5); Wires 4 (limit 10)"
         }
       ],
       "tips": [
@@ -30685,7 +30825,7 @@
         },
         {
           "label": "Stock",
-          "value": "Remote Raider Flare 810; Firecracker 810; Binoculars 1900; Blue Light Stick 3000; Red Light Stick 3000; Yellow Light Stick 3000; Green Light Stick 3000; Basic Camera 1900; Advanced Camera 3000 (limit 3); Fireworks Box 6000 (limit 3); Raider Hatch Key 9000 (limit 2)"
+          "value": "Remote Raider Flare 810; Firecracker 810; Binoculars 1920; Blue Light Stick 3000; Red Light Stick 3000; Yellow Light Stick 3000; Green Light Stick 3000; Basic Camera 1920; Advanced Camera 3000 (limit 3); Fireworks Box 6000 (limit 3); Raider Hatch Key 9000 (limit 2)"
         }
       ],
       "tips": [
@@ -30837,7 +30977,7 @@
         "Stiletto weight cut from 7 to 6.",
         "Vaulting no longer drains jump stamina.",
         "A Defibrillator revive can no longer be instantly followed by a knockout.",
-        "Beachcombing works on all maps.",
+        "Dockmaster's Detector finds buried items on every map except Pendola Pass, which needs a Mountaineer's Detector.",
         "Cold Snap is back in the rotation.",
         "Snap Hook text corrected to 18 m."
       ],
