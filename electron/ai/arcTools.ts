@@ -58,10 +58,9 @@ function card(e: ArcEntry) {
       compareSentence(c.stats, c.than),
     ),
     comparedNumbers: compared,
-    hitsToKnockAPlayer: shotsFor(e) && {
-      ...shotsFor(e),
-      note: 'Worked out from wiki numbers for a tier I gun, not amplified. Not tested in game.',
-    },
+    hitsToKnockAPlayer: shotsFor(e).length
+      ? { rows: shotsFor(e), note: 'Worked out from wiki numbers for a tier I gun. Not tested in game.' }
+      : null,
     soldBy: shopFor(arcShop, e),
   };
 }

@@ -57,8 +57,9 @@ export const verdictNote = (id: string, field: string | null = null) =>
 
 /** Hits to knock a full-health player, by shield. Worked out from wiki numbers for tier I guns. */
 export const arcShots = shots.rows;
+/** One row, or more when an amplification changes it ("Il Toro with Slug Rounds"). */
 export const shotsFor = (e: ArcEntry) =>
-  e.kind === 'weapon' ? (arcShots.find((r) => r.gun === e.name) ?? null) : null;
+  e.kind === 'weapon' ? arcShots.filter((r) => r.gun === e.name || r.gun.startsWith(`${e.name} with `)) : [];
 
 /** Embark's own answer on overlays and game assistants. */
 export const ARC_RULES_URL =

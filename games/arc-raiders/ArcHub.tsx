@@ -412,36 +412,42 @@ function BrowseTab({ level, onOpen }: { level: number | null; onOpen: (id: strin
 }
 
 function ShotsTable({ entry }: { entry: ArcEntry }) {
-  const shots = shotsFor(entry);
-  if (!shots) return null;
-  const rows = [
-    ['No shield', shots.noShield],
-    ['Light shield', shots.light],
-    ['Medium shield', shots.medium],
-    ['Heavy shield', shots.heavy],
-  ] as const;
+  const all = shotsFor(entry);
+  if (!all.length) return null;
   return (
     <div style={{ display: 'grid', gap: 6 }}>
-      <table className="arc-shots">
-        <thead>
-          <tr>
-            <th scope="col">Hits to knock a player</th>
-            <th scope="col">Body</th>
-            <th scope="col">Head</th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map(([label, hits]) => (
-            <tr key={label}>
-              <th scope="row">{label}</th>
-              <td>{hits.body}</td>
-              <td>{hits.head}</td>
+      {all.map((shots) => (
+        <table key={shots.gun} className="arc-shots">
+          <thead>
+            <tr>
+              <th scope="col">
+                Hits to knock a player{shots.gun === entry.name ? '' : shots.gun.slice(entry.name.length)}
+              </th>
+              <th scope="col">Body</th>
+              <th scope="col">Head</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {(
+              [
+                ['No shield', shots.noShield],
+                ['Light shield', shots.light],
+                ['Medium shield', shots.medium],
+                ['Heavy shield', shots.heavy],
+              ] as const
+            ).map(([label, hits]) => (
+              <tr key={label}>
+                <th scope="row">{label}</th>
+                <td>{hits.body}</td>
+                <td>{hits.head}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      ))}
       <p className="muted" style={{ fontSize: 12 }}>
-        Worked out from wiki numbers, not tested in game: tier I gun, not amplified, full health and shield.
+        Worked out from wiki numbers, not tested in game: tier I gun, not amplified unless it says so, full
+        health and shield.
         {entry.group === 'Shotgun' ? ' Assumes every pellet hits.' : ''}
       </p>
     </div>

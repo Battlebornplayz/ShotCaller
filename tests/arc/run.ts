@@ -261,9 +261,9 @@ test('no free kit is suggested where the game refuses one', () => {
 });
 
 test('every row of hits-to-knock belongs to a gun in the guide', () => {
-  const named = new Set(arcContent.entries.filter(shotsFor).map((e) => e.name));
+  const found = new Set(arcContent.entries.flatMap(shotsFor));
   assert.deepEqual(
-    arcShots.filter((r) => !named.has(r.gun)).map((r) => r.gun),
+    arcShots.filter((r) => !found.has(r)),
     [],
   );
   for (const r of arcShots)
