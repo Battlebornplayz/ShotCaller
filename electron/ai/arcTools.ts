@@ -22,7 +22,7 @@ function card(e: ArcEntry) {
     ...e,
     status: statusOf(e.id),
     sources: cite(e.sources),
-    rank: e.rank ? { tier: e.rank.tier, sources: cite(e.rank.sources) } : null,
+    rank: e.rank ? { tier: e.rank.tier, note: 'One site’s opinion; tier lists disagree.', sources: cite(e.rank.sources) } : null,
     againstAverageWeapon: compareSentence(compared),
     comparedNumbers: compared,
   };
