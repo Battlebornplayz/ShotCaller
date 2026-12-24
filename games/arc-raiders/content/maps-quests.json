@@ -2849,7 +2849,7 @@
     },
     {
      "label": "Other places",
-     "value": "Parking Garage (mechanical); Galleria (mechanical, commercial); Marano Park (nature); Santa Maria Houses (residential, old world); Piazza Arbusto (medical, commercial); Red Tower (residential); Piazza Roma"
+     "value": "Parking Garage (mechanical); Galleria (commercial, mechanical on the wiki map only); Marano Park (nature); Santa Maria Houses (residential, old world); Piazza Arbusto (one guide rates it medium) (medical, commercial); Red Tower (residential); Piazza Roma"
     },
     {
      "label": "Exits",
@@ -7243,6 +7243,7 @@
    "tips": [
     "On Dam, boxes beside either goal at the Water Towers hold a football, and a bike near the western goal can hold the pump.",
     "On Buried City, the magazines are on waist-high stands at the kiosks in Marano Park and by Marano Station.",
+    "Bring your own camera. The wiki says you are given a Basic Camera, but another guide tells you to bring one.",
     "Community map markers: Buried City at Marano Park, at Marano Station; Dam at Water Towers, east of Water Towers, at Electrical Substation."
    ],
    "sources": [
@@ -7488,7 +7489,8 @@
     }
    ],
    "tips": [
-    "Highway Collapse is in the southwest of the map."
+    "Highway Collapse is in the southwest of the map.",
+    "Bring your own camera. The wiki says you are given a Basic Camera, but another guide tells you to bring one."
    ],
    "sources": [
     "mq-src-quest-reduced-to-rubble",
@@ -8487,7 +8489,7 @@
     },
     {
      "label": "Given at start",
-     "value": "Dockmaster's Detector"
+     "value": "Dockmaster's Detector (wiki) or a Zipline (Gamer Guides)"
     },
     {
      "label": "Rewards",
@@ -9802,7 +9804,7 @@
     },
     {
      "label": "Rewards",
-     "value": "Anvil II, Extended Barrel III, Silencer II, 40x Heavy Ammo"
+     "value": "Anvil II, Extended Barrel III, Silencer II (wiki and MetaForge) or Anvil Splitter (Gamer Guides), 40x Heavy Ammo"
     },
     {
      "label": "XP",
@@ -10907,11 +10909,13 @@
    "topic": "quests",
    "level": "beginner",
    "title": "Field Depots turn crates into gear",
-   "text": "Field Crates are near Field Depots. Carry one to the depot for useful equipment. Look for a tall roof antenna and a blue tarp. Stella Montis has none.",
+   "text": "Field Crates are near Field Depots. Carry one to the depot for useful equipment. Look for a tall roof antenna and a blue tarp. Depots are mapped on Dam, Spaceport, Buried City and Riven Tides. None is marked on Blue Gate, Pendola Pass or Stella Montis.",
    "sources": [
-    "mq-src-wiki-depot"
+    "mq-src-wiki-depot",
+    "mq-src-mf-maps",
+    "mq-src-gg-off-the-radar"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-supply-call",
@@ -10952,7 +10956,7 @@
    "topic": "maps",
    "level": "advanced",
    "title": "When the ARC Turbine shows up",
-   "text": "An ARC Turbine usually drops in when 16 to 12 minutes are left. Since 2.2.0 it does not appear in normal raids or in most minor conditions, but it is almost certain in the others.",
+   "text": "An ARC Turbine usually drops in when 16 to 12 minutes are left. Since 2.2.0, Buried City, Riven Tides, Blue Gate and Spaceport have one in nearly every raid. On Dam it no longer appears in normal raids or most minor conditions, but it is almost certain in the others. The ARC Frigate condition has none.",
    "sources": [
     "mq-src-wiki-turbine",
     "mq-src-pcg-turbine",
