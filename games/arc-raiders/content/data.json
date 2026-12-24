@@ -368,7 +368,7 @@
         },
         {
           "label": "How to get",
-          "value": "Found topside, crafted, sold by Tian Wen"
+          "value": "Found topside, crafted, sold by Tian Wen, quest reward"
         },
         {
           "label": "Craft",
@@ -404,7 +404,6 @@
       ],
       "stats": {
         "Damage": 9.5,
-        "Fire rate": 7.3,
         "Range": 55.9,
         "Stability": 79.5,
         "Agility": 57.3,
@@ -702,7 +701,7 @@
         },
         {
           "label": "How to get",
-          "value": "Found topside, crafted, sold by Tian Wen, quest reward"
+          "value": "Found topside, crafted, sold by Tian Wen, level IV handed out by the quest The Right Tool"
         },
         {
           "label": "Craft",
@@ -816,7 +815,7 @@
         },
         {
           "label": "How to get",
-          "value": "Found topside, crafted with a blueprint"
+          "value": "Found topside, crafted with a blueprint, quest reward"
         },
         {
           "label": "Craft",
@@ -1195,7 +1194,8 @@
         "Stealth": 19,
         "Magazine": 20,
         "Rounds per minute": 680,
-        "Reload seconds": 3
+        "Reload seconds": 3,
+        "ARC armor multiplier": 0.2
       },
       "statsTierIV": {
         "Damage": 6.5,
@@ -1607,7 +1607,7 @@
         },
         {
           "label": "How to get",
-          "value": "Found topside, crafted with a blueprint, quest and project rewards"
+          "value": "Found topside, crafted with a blueprint, quest reward"
         },
         {
           "label": "Craft",
@@ -2179,9 +2179,9 @@
         }
       ],
       "tips": [
-        "Upgrade II: Increased Dispersion Recovery Time 6.25%, Reduced Per Shot Dispersion 8.1%, Reduced Reload Time 14.7%.",
-        "Upgrade III: Increased Dispersion Recovery Time 12.5%, Reduced Per Shot Dispersion 16.2%, Reduced Reload Time 29.4%.",
-        "Upgrade IV: Increased Dispersion Recovery Time 18.75%, Reduced Per Shot Dispersion 24%, Reduced Reload Time 44.1%."
+        "Upgrade II: Reduced Dispersion Recovery Time 6.25%, Reduced Per Shot Dispersion 8.1%, Reduced Reload Time 14.7%.",
+        "Upgrade III: Reduced Dispersion Recovery Time 12.5%, Reduced Per Shot Dispersion 16.2%, Reduced Reload Time 29.4%.",
+        "Upgrade IV: Reduced Dispersion Recovery Time 18.75%, Reduced Per Shot Dispersion 24%, Reduced Reload Time 44.1%."
       ],
       "sources": [
         "wiki",
@@ -4166,10 +4166,6 @@
         {
           "label": "Ability",
           "value": "None"
-        },
-        {
-          "label": "Blueprint needed to craft",
-          "value": "No"
         }
       ],
       "tips": [],
@@ -8653,10 +8649,6 @@
           "value": "640"
         },
         {
-          "label": "Found in",
-          "value": "old world, residential"
-        },
-        {
           "label": "Weight",
           "value": "0.2 kg"
         },
@@ -12068,10 +12060,6 @@
         {
           "label": "Recycles into",
           "value": "8 Chemicals"
-        },
-        {
-          "label": "Found in",
-          "value": "industrial, exodus"
         },
         {
           "label": "Weight",
@@ -19556,10 +19544,6 @@
         {
           "label": "Sell value",
           "value": "5000"
-        },
-        {
-          "label": "Found in",
-          "value": "arc"
         },
         {
           "label": "Weight",
