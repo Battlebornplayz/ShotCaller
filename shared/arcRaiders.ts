@@ -88,6 +88,8 @@ export interface ArcTip {
   title: string;
   text: string;
   sources: string[];
+  /** Where in a video source it's said, in seconds, by source id. */
+  times?: Record<string, number>;
   checked?: ArcChecked;
 }
 

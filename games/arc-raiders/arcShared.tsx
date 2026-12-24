@@ -19,7 +19,17 @@ export function CheckedTag({ checked }: { checked?: ArcChecked }) {
   );
 }
 
-export function Sources({ ids }: { ids: string[] }) {
+/** A YouTube link that starts at the right moment. */
+function atTime(url: string, seconds: number | undefined): string {
+  if (seconds === undefined) return url;
+  const u = new URL(url);
+  if (u.hostname !== 'www.youtube.com') return url;
+  u.searchParams.set('t', `${Math.floor(seconds)}s`);
+  return u.toString();
+}
+const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+
+export function Sources({ ids, times }: { ids: string[]; times?: Record<string, number> }) {
   const list = arcSources(ids);
   if (!list.length) return null;
   return (
@@ -30,9 +40,9 @@ export function Sources({ ids }: { ids: string[] }) {
       <ul>
         {list.map((s) => (
           <li key={s.id}>
-            <button onClick={() => void window.shotcaller.openExternal(s.url)}>{s.title}</button>
+            <button onClick={() => void window.shotcaller.openExternal(atTime(s.url, times?.[s.id]))}>{s.title}</button>
             <span className="muted">
-              {[s.author, s.date].filter(Boolean).map((x) => ` · ${x}`)}
+              {[times?.[s.id] !== undefined && `at ${clock(times[s.id])}`, s.author, s.date].filter(Boolean).map((x) => ` · ${x}`)}
               {s.kind === 'official' ? ' · official' : ''}
             </span>
           </li>

@@ -354,7 +354,7 @@ function TipTile({ tip }: { tip: ArcTip }) {
         </span>
         <CheckedTag checked={tip.checked} />
       </span>
-      <Sources ids={tip.sources} />
+      <Sources ids={tip.sources} times={tip.times} />
     </div>
   );
 }
