@@ -47,6 +47,8 @@ import { getMapImage } from './fortnite/seasonMap';
 import { listDisplays, showFortniteMonitor } from './fortnite/monitorWindow';
 import { getShop, getStats, refreshStats, searchCosmetics, setApiKey } from './fortnite/online';
 import { searchSteamApps } from './steamPublic';
+import { arcContent, ARC_RULES_URL } from '../games/arc-raiders/content';
+import { getArcLive, openArcShots } from './arc/screenReader';
 import { deleteDbdBuild, getDbdData, getDbdNews, getDbdPopular, getDbdState, refreshDbdData, saveDbdBuild, updateDbdSettings } from './dbd';
 import {
   cancelAuthFlow,
@@ -319,6 +321,8 @@ export function registerIpc(h: IpcHandlers): void {
   ipcMain.handle(IPC.fortniteSquadJoin, (_e, code: string) => joinSquad(String(code ?? '')));
   ipcMain.handle(IPC.fortniteSquadLeave, () => leaveSquad());
   ipcMain.handle(IPC.fortniteDisplays, () => listDisplays());
+  ipcMain.handle(IPC.arcLiveGet, () => getArcLive());
+  ipcMain.handle(IPC.arcOpenShots, () => openArcShots());
   ipcMain.handle(IPC.dbdGet, () => getDbdState());
   ipcMain.handle(IPC.dbdData, () => getDbdData());
   ipcMain.handle(IPC.dbdUpdate, (_e, patch: unknown) => updateDbdSettings(patch && typeof patch === 'object' ? patch : {}));
@@ -336,10 +340,12 @@ export function registerIpc(h: IpcHandlers): void {
 
   // Links out: Steam pages and web searches only.
   const ALLOWED_HOSTS = new Set(['steamcommunity.com', 'store.steampowered.com', 'www.google.com', 'www.youtube.com', 'store.epicgames.com']);
+  // The guide's own sources, exact addresses only.
+  const GUIDE_LINKS = new Set([ARC_RULES_URL, ...arcContent.sources.map((s) => s.url)].map((u) => new URL(u).toString()));
   ipcMain.handle(IPC.openExternal, (_e, url: unknown) => {
     try {
       const u = new URL(str(url, 2000));
-      if (u.protocol === 'https:' && ALLOWED_HOSTS.has(u.hostname)) void shell.openExternal(u.toString());
+      if (u.protocol === 'https:' && (ALLOWED_HOSTS.has(u.hostname) || GUIDE_LINKS.has(u.toString()))) void shell.openExternal(u.toString());
       // Epic store pages in the Epic launcher (free games of the week).
       else if (u.protocol === 'com.epicgames.launcher:' && u.hostname === 'store') void shell.openExternal(u.toString());
     } catch {

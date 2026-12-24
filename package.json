@@ -14,6 +14,7 @@
     "typecheck": "tsc --noEmit",
     "test:fortnite": "rolldown -c tests/fortnite/rolldown.config.mjs && electron out/fn-test/run.cjs",
     "test:modules": "rolldown -c tests/modules/rolldown.config.mjs && node out/mod-test/run.cjs",
+    "test:arc": "rolldown -c tests/arc/rolldown.config.mjs && node out/arc-test/run.cjs",
     "lint": "eslint .",
     "format": "prettier --write .",
     "dist": "npm run build && electron-builder",

@@ -13,6 +13,7 @@ const SUGGESTIONS: Record<string, string[]> = {
     'Make me a survivor build against Nurse',
     'Which killer perks got buffed recently?',
   ],
+  'ARC Raiders': ['What should I do in my first raids?', 'Is the gun I’m looking at any good?', 'What should I always pick up?'],
   Fortnite: ['How did my last 10 matches go?', 'What’s in the item shop today?'],
   'Skillshot City': ['How are my recent matches going?', 'Which skills should I aim for?'],
   any: [

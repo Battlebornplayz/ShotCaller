@@ -1,0 +1,133 @@
+/* ARC Raiders hub: ShotCaller's own look; orange only marks the module's own headings. */
+
+.arc {
+  --arc: #f08a4b;
+  display: grid;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.arc p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.arc-top {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.arc-top input[type='search'] {
+  flex: 1 1 220px;
+}
+.arc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 10px;
+  align-items: start;
+}
+.arc-tile {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  text-align: left;
+  align-content: start;
+}
+button.arc-tile:hover {
+  background: var(--card-hover);
+}
+button.arc-tile:focus-visible {
+  outline: 2px solid var(--accent);
+}
+.arc-step {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  font-size: 13.5px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+.arc-step input {
+  margin-top: 3px;
+}
+.arc-step.done b {
+  color: var(--muted);
+}
+.arc-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px 14px;
+  margin: 0;
+  font-size: 13px;
+}
+.arc-facts dt {
+  color: var(--muted);
+  font-size: 11.5px;
+}
+.arc-facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+.arc-list {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 5px;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.arc-sources {
+  font-size: 12px;
+}
+.arc-sources summary {
+  color: var(--muted);
+  cursor: pointer;
+}
+.arc-sources ul {
+  margin: 6px 0 0;
+  padding-left: 16px;
+}
+.arc-sources button {
+  color: var(--accent);
+  text-align: left;
+}
+.arc-bars {
+  display: grid;
+  gap: 6px;
+  font-size: 12.5px;
+}
+.arc-bar {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr) 42px;
+  gap: 8px;
+  align-items: center;
+}
+.arc-bar b {
+  text-align: right;
+}
+.arc-bar-track {
+  position: relative;
+  height: 8px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+}
+.arc-bar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 4px;
+  background: var(--accent);
+}
+.arc-bar-fill.better {
+  background: var(--green);
+}
+.arc-bar-fill.worse {
+  background: var(--gold);
+}
+.arc-bar-average {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  background: var(--text);
+}

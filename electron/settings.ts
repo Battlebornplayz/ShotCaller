@@ -12,6 +12,7 @@ import {
   type SettingsPatch,
 } from '../shared/types';
 import { DEFAULT_FORTNITE_SETTINGS } from '../shared/fortnite';
+import { DEFAULT_ARC_SETTINGS } from '../shared/arcRaiders';
 import type { AiProvider } from '../shared/ai';
 
 const DEFAULTS: Settings = {
@@ -25,6 +26,7 @@ const DEFAULTS: Settings = {
   startup: { launchAtLogin: true, onGameLaunch: 'overlay', closeToTray: true },
   skillshot: { offerSound: true, memoryReader: false, screenReader: true, cardScale: 1 },
   fortnite: { ...DEFAULT_FORTNITE_SETTINGS, card: { ...DEFAULT_FORTNITE_SETTINGS.card }, mapLayer: { ...DEFAULT_FORTNITE_SETTINGS.mapLayer } },
+  arc: { ...DEFAULT_ARC_SETTINGS },
   mcp: { enabled: false, allowActions: false, chat: false, provider: 'claude', chatMonitor: false, modules: false, modulesSafeMode: false },
 };
 
@@ -93,6 +95,7 @@ function sanitize(input: unknown): Settings {
   const fortnite = obj(raw.fortnite);
   const fnCard = obj(fortnite.card);
   const FN = DEFAULTS.fortnite;
+  const arc = obj(raw.arc);
   const mcp = obj(raw.mcp);
   const hotkeysRaw = obj(raw.hotkeys);
   const popups = obj(raw.popups);
@@ -143,6 +146,11 @@ function sanitize(input: unknown): Settings {
       chatMonitor: bool(mcp.chatMonitor, DEFAULTS.mcp.chatMonitor),
       modules: bool(mcp.modules, DEFAULTS.mcp.modules),
       modulesSafeMode: bool(mcp.modulesSafeMode, DEFAULTS.mcp.modulesSafeMode),
+    },
+    arc: {
+      screenReader: bool(arc.screenReader, DEFAULTS.arc.screenReader),
+      recorder: bool(arc.recorder, DEFAULTS.arc.recorder),
+      level: finite(arc.level) && arc.level >= 1 ? Math.min(999, Math.round(arc.level)) : null,
     },
     startup: {
       launchAtLogin: bool(startup.launchAtLogin, DEFAULTS.startup.launchAtLogin),
@@ -229,6 +237,7 @@ export function updateSettings(patch: SettingsPatch): Settings {
       monitor: { ...prev.fortnite.monitor, ...obj(obj(p.fortnite).monitor) },
       mapLayer: { ...prev.fortnite.mapLayer, ...obj(obj(p.fortnite).mapLayer) },
     },
+    arc: { ...prev.arc, ...obj(p.arc) },
     mcp: { ...prev.mcp, ...obj(p.mcp) },
   };
   // Rebinding a combination another action already uses moves it: the old action is unbound.

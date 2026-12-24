@@ -1,0 +1,1781 @@
+{
+ "sources": [
+  {
+   "id": "beg-src-off-290",
+   "title": "Live Update 2.9.0",
+   "url": "https://arcraiders.com/news/live-update-2-9-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "beg-src-off-210",
+   "title": "Store Update 2.10.0",
+   "url": "https://arcraiders.com/news/store-update-2-10-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "beg-src-off-211",
+   "title": "Store Update 2.11.0",
+   "url": "https://arcraiders.com/news/store-update-2-11-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "beg-src-mp1st",
+   "title": "Frozen Trail 2.0 patch notes",
+   "url": "https://mp1st.com/news/arc-raiders-frozen-trail-2-0-update-unleashed-via-patch-1-000-061",
+   "kind": "article",
+   "author": "MP1st",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "beg-src-thearc-20",
+   "title": "Frozen Trail 2.0 full changelog",
+   "url": "https://thearcraiders.com/news/frozen-trail-patch-notes/",
+   "kind": "community",
+   "author": "thearcraiders.com",
+   "date": null
+  },
+  {
+   "id": "beg-src-click-290",
+   "title": "Update 2.9.0 patch notes and biggest changes",
+   "url": "https://www.theclick.gg/arc-raiders-update-2-9-0/",
+   "kind": "article",
+   "author": "The Click",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "beg-src-ratwatch",
+   "title": "Patch notes tracker",
+   "url": "https://ratwatch.gg/patch-notes",
+   "kind": "community",
+   "author": "ratwatch.gg",
+   "date": null
+  },
+  {
+   "id": "beg-src-hub-290",
+   "title": "Live Update 2.9.0 breakdown",
+   "url": "https://arcraidershub.com/blog/live-update-2-9-0",
+   "kind": "community",
+   "author": "arcraidershub.com",
+   "date": null
+  },
+  {
+   "id": "beg-src-coe-cease",
+   "title": "Ceasefire explained",
+   "url": "https://coe.gg/ceasefire/",
+   "kind": "community",
+   "author": "coe.gg",
+   "date": null
+  },
+  {
+   "id": "beg-src-arcstatus",
+   "title": "Ceasefire is live",
+   "url": "https://arcstatus.com/arc-raiders-ceasefire",
+   "kind": "community",
+   "author": "arcstatus.com",
+   "date": null
+  },
+  {
+   "id": "beg-src-coe-svs",
+   "title": "Solo vs Squads matchmaking removed in 2.0",
+   "url": "https://coe.gg/solo-vs-squads-matchmaking/",
+   "kind": "community",
+   "author": "coe.gg",
+   "date": null
+  },
+  {
+   "id": "beg-src-senseos",
+   "title": "Can you play ARC Raiders solo?",
+   "url": "https://senseos.gg/guides/arc-raiders/playing-solo/",
+   "kind": "community",
+   "author": "senseos.gg",
+   "date": "2026-10-27"
+  },
+  {
+   "id": "beg-src-mgn-mm",
+   "title": "Matchmaking: how playstyle lobbies work",
+   "url": "https://arcraiders.mgn.gg/matchmaking",
+   "kind": "wiki",
+   "author": "mgn.gg fan wiki",
+   "date": null
+  },
+  {
+   "id": "beg-src-stitch",
+   "title": "Tips and tricks for beginners (Frozen Trail)",
+   "url": "https://stitchandsnare.com/blog/arc-raiders-tips-and-tricks-guide-for-beginners-2026/",
+   "kind": "article",
+   "author": "Stitch and Snare",
+   "date": "2026-10-17"
+  },
+  {
+   "id": "beg-src-lepre",
+   "title": "Beginner guide: maps, skills and survival",
+   "url": "https://leprestore.com/guides/arc-raiders/beginners-guide/",
+   "kind": "article",
+   "author": "LepreStore",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "beg-src-arcmap",
+   "title": "Beginner guide: first 10 hours",
+   "url": "https://arcraidermap.com/guides/beginners-guide",
+   "kind": "community",
+   "author": "arcraidermap.com",
+   "date": null
+  },
+  {
+   "id": "beg-src-pgg",
+   "title": "Solo beginner guide",
+   "url": "https://progameguides.com/arc-raiders/arc-raiders-beginners-guide-tips-tricks/",
+   "kind": "article",
+   "author": "Pro Game Guides",
+   "date": "2026-03-31"
+  },
+  {
+   "id": "beg-src-tools",
+   "title": "Beginner guide 2026",
+   "url": "https://www.arcraidertools.com/guides/arc-raiders-beginner-guide",
+   "kind": "community",
+   "author": "arcraidertools.com",
+   "date": "2026-04-24"
+  },
+  {
+   "id": "beg-src-epic",
+   "title": "12 tips to survive the Rust Belt",
+   "url": "https://store.epicgames.com/news/arc-raiders-guide-12-tips-help-survive-rust-belt",
+   "kind": "article",
+   "author": "Jason Rodriguez, Epic Games Store",
+   "date": "2025-10-29"
+  },
+  {
+   "id": "beg-src-gamesradar",
+   "title": "10 tips we wish we had known",
+   "url": "https://www.gamesradar.com/games/third-person-shooter/arc-raiders-tips",
+   "kind": "article",
+   "author": "GamesRadar",
+   "date": "2026-05-08"
+  },
+  {
+   "id": "beg-src-wccf",
+   "title": "Tips and tricks before you start raiding",
+   "url": "https://wccftech.com/how-to/arc-raiders-tips-and-tricks-guide/",
+   "kind": "article",
+   "author": "David Carcasole, Wccftech",
+   "date": "2026-01-24"
+  },
+  {
+   "id": "beg-src-prima",
+   "title": "68 tips and tricks",
+   "url": "https://primagames.com/tips/tips-and-tricks-for-arc-raiders-beginner-and-advanced-guide",
+   "kind": "article",
+   "author": "Enzo Zalamea, Prima Games",
+   "date": "2025-11-01"
+  },
+  {
+   "id": "beg-src-switch",
+   "title": "Beginner guide: loadouts, noise and extraction",
+   "url": "https://www.switchbladegaming.com/arc-raiders/beginners-guide-2026-13/",
+   "kind": "article",
+   "author": "Switchblade Gaming",
+   "date": "2026-10-29"
+  },
+  {
+   "id": "beg-src-gb-extract",
+   "title": "All 5 exit types explained",
+   "url": "https://www.gamebrief.net/arc-raiders/arc-raiders-extractions-guide",
+   "kind": "article",
+   "author": "GameBrief",
+   "date": "2026-10-28"
+  },
+  {
+   "id": "beg-src-coe-extract",
+   "title": "How to extract",
+   "url": "https://coe.gg/extraction-guide/",
+   "kind": "community",
+   "author": "coe.gg",
+   "date": "2026-11-13"
+  },
+  {
+   "id": "beg-src-thearc-extract",
+   "title": "Extraction tips and survival guide",
+   "url": "https://thearcraiders.com/guides/extraction-tips/",
+   "kind": "community",
+   "author": "thearcraiders.com",
+   "date": null
+  },
+  {
+   "id": "beg-src-gameriv",
+   "title": "Extraction guide for beginners",
+   "url": "https://gameriv.com/arc-raiders-extraction-guide-for-beginners/",
+   "kind": "article",
+   "author": "GameRiv",
+   "date": "2025-11-20"
+  },
+  {
+   "id": "beg-src-hatch",
+   "title": "Raider Hatch Key: how to get one",
+   "url": "https://www.arcraidersai.com/guides/raider-hatch-key-location",
+   "kind": "community",
+   "author": "arcraidersai.com",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "beg-src-traders",
+   "title": "Traders, currencies and stock",
+   "url": "https://www.arcraidersai.com/guides/arc-raiders-traders-guide",
+   "kind": "community",
+   "author": "arcraidersai.com",
+   "date": "2026-10-20"
+  },
+  {
+   "id": "beg-src-wiki-free",
+   "title": "Free Loadout Augment",
+   "url": "https://arcraiders.wiki/wiki/Free_Loadout_Augment",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-05-19"
+  },
+  {
+   "id": "beg-src-allthings-free",
+   "title": "Free loadouts and trading augments",
+   "url": "https://allthings.how/arc-raiders-free-loadouts-start-runs-extract-and-trade-augments/",
+   "kind": "article",
+   "author": "AllThings.How",
+   "date": "2025-11-03"
+  },
+  {
+   "id": "beg-src-coe-budget",
+   "title": "Best budget loadout",
+   "url": "https://coe.gg/budget-loadout/",
+   "kind": "community",
+   "author": "coe.gg",
+   "date": "2026-10-26"
+  },
+  {
+   "id": "beg-src-gb-maps",
+   "title": "All 7 maps, unlocks and difficulty",
+   "url": "https://www.gamebrief.net/arc-raiders/arc-raiders-maps-guide",
+   "kind": "article",
+   "author": "GameBrief",
+   "date": "2026-10-28"
+  },
+  {
+   "id": "beg-src-rankd",
+   "title": "Map unlock requirements",
+   "url": "https://www.getrankd.gg/games/arc-raiders/news/arc-raiders-map-unlocks",
+   "kind": "community",
+   "author": "getrankd.gg",
+   "date": "2026-10-09"
+  },
+  {
+   "id": "beg-src-thearc-skill",
+   "title": "Skill tree guide, Frozen Trail rework",
+   "url": "https://thearcraiders.com/guides/skill-tree/",
+   "kind": "community",
+   "author": "thearcraiders.com",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "beg-src-uk-skill",
+   "title": "Best skill tree: Frozen Trail builds",
+   "url": "https://arcraiders.uk/skills/best-skill-tree/",
+   "kind": "community",
+   "author": "arcraiders.uk",
+   "date": "2026-11-02"
+  },
+  {
+   "id": "beg-src-pcg-quests",
+   "title": "All quests and how to beat them",
+   "url": "https://www.pcgamer.com/games/third-person-shooter/arc-raiders-quests-missions",
+   "kind": "article",
+   "author": "PC Gamer",
+   "date": "2026-05-01"
+  },
+  {
+   "id": "beg-src-gb-quests",
+   "title": "All quests in order",
+   "url": "https://gamebrief.net/arc-raiders/arc-raiders-quests-in-order-all-quests-2026",
+   "kind": "article",
+   "author": "GameBrief",
+   "date": "2026-11-03"
+  },
+  {
+   "id": "beg-src-gamepost",
+   "title": "Enemy weakness guide",
+   "url": "https://thegamepost.com/arc-raiders-enemy-weaknesses-hidden-weak-points/",
+   "kind": "article",
+   "author": "Abdullah Jawad, The Game Post",
+   "date": "2025-11-20"
+  },
+  {
+   "id": "beg-src-gfin",
+   "title": "Workshop and Scrappy upgrades",
+   "url": "https://www.gfinityesports.com/article/arc-raiders-all-workshop-scrappy-and-expedition-upgrades-guide",
+   "kind": "article",
+   "author": "Gfinity",
+   "date": "2025-11-05"
+  },
+  {
+   "id": "beg-src-season",
+   "title": "Next Expedition date and season end",
+   "url": "https://boostroyal.com/arc-raiders-season",
+   "kind": "article",
+   "author": "BoostRoyal (sells boosting)",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "beg-src-corsair",
+   "title": "Best settings",
+   "url": "https://www.corsair.com/us/en/explorer/gamer/gaming-pcs/best-settings-for-arc-raiders/",
+   "kind": "article",
+   "author": "Corsair",
+   "date": "2026-02-04"
+  },
+  {
+   "id": "beg-src-v-matt",
+   "title": "Arc Raiders Made Simple - New And Returning Players Guide",
+   "url": "https://www.youtube.com/watch?v=PdveXB7r5vM",
+   "kind": "video",
+   "author": "The Matt Effect",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "beg-src-v-fist",
+   "title": "How to Play Arc Raiders for Dummies - Complete Beginner Guide",
+   "url": "https://www.youtube.com/watch?v=QwykDceBnyE",
+   "kind": "video",
+   "author": "Fistinair Gaming",
+   "date": "2026-01-28"
+  },
+  {
+   "id": "beg-src-v-skrong",
+   "title": "New To Arc Raider's? START HERE",
+   "url": "https://www.youtube.com/watch?v=9nETY5iY-tY",
+   "kind": "video",
+   "author": "Skrong",
+   "date": "2026-01-20"
+  },
+  {
+   "id": "beg-src-v-arekkz",
+   "title": "Arc Raiders ULTIMATE Beginners Guide, Tips & Tricks!",
+   "url": "https://www.youtube.com/watch?v=_gySQ9pRRD4",
+   "kind": "video",
+   "author": "Arekkz Gaming",
+   "date": "2025-05-02"
+  },
+  {
+   "id": "beg-src-v-above",
+   "title": "BEGINNERS GUIDE - Loot Guide, Enemy Breakdown, Combat Tips, Crafting, & More",
+   "url": "https://www.youtube.com/watch?v=O0MdbTl0vDM",
+   "kind": "video",
+   "author": "Above",
+   "date": "2025-10-30"
+  },
+  {
+   "id": "beg-src-v-mark",
+   "title": "20 Arc Raiders Tips I Wish I Knew Sooner",
+   "url": "https://www.youtube.com/watch?v=38OfbpD7a6Q",
+   "kind": "video",
+   "author": "MarkClarkk",
+   "date": "2026-02-10"
+  },
+  {
+   "id": "beg-src-v-duck",
+   "title": "40 Tips & Tricks For ARC Raiders You NEED To Know!",
+   "url": "https://www.youtube.com/watch?v=UpQVtnXNTgw",
+   "kind": "video",
+   "author": "MrAtomicDuck",
+   "date": "2025-11-03"
+  },
+  {
+   "id": "beg-src-v-rex",
+   "title": "20 ARC Raiders Tips I WISH I Knew Sooner",
+   "url": "https://www.youtube.com/watch?v=Pw34vose8Cg",
+   "kind": "video",
+   "author": "REXNOR",
+   "date": "2025-12-28"
+  }
+ ],
+ "guides": [
+  {
+   "id": "beg-first-session",
+   "title": "Your first session",
+   "level": "beginner",
+   "summary": "Get through the first raids without losing anything that matters.",
+   "steps": [
+    {
+     "title": "Set up",
+     "text": "Turn on Night Mode audio, turn off motion blur, set foliage low and raise your field of view. Check your dodge roll and crouch keys."
+    },
+    {
+     "title": "Do the tutorial slowly",
+     "text": "Pick up what you can; one video says loot from after the cutscene is yours to keep."
+    },
+    {
+     "title": "Take a Free Loadout to Dam Battlegrounds",
+     "text": "Dam is open from the start and rated easiest. If Ceasefire is on Dam when you play, take it: other players cannot hurt you, though ARC hit harder."
+    },
+    {
+     "title": "Find an exit first",
+     "text": "Open the map, pick an exit with plenty of time left, and learn the way there."
+    },
+    {
+     "title": "Do the first quests",
+     "text": "Search three containers, pick up 6 Wires and a Battery, and destroy three small ARC."
+    },
+    {
+     "title": "Leave early",
+     "text": "Call the elevator, wait in cover, then go in and press the button. Getting out with a little beats dying with a full bag."
+    },
+    {
+     "title": "Trade your free augment",
+     "text": "Swap it with Lance for a Looting Mk. 1 so later raids have a Safe Pocket."
+    }
+   ],
+   "sources": [
+    "beg-src-corsair",
+    "beg-src-pgg",
+    "beg-src-gb-maps",
+    "beg-src-off-290",
+    "beg-src-gb-extract",
+    "beg-src-pcg-quests",
+    "beg-src-wiki-free",
+    "beg-src-v-skrong",
+    "beg-src-v-duck",
+    "beg-src-v-matt"
+   ]
+  },
+  {
+   "id": "beg-first-ten-hours",
+   "title": "Your first ten hours",
+   "level": "beginner",
+   "summary": "What to build up, in order.",
+   "steps": [
+    {
+     "title": "Follow the questline",
+     "text": "Finish Off The Radar early, because many later quests depend on it."
+    },
+    {
+     "title": "Move to a cheap kit",
+     "text": "Ferro, Stitcher, light shield, bandages and shield rechargers. Use one you can afford to lose."
+    },
+    {
+     "title": "Spend skill points on stamina",
+     "text": "Youthful Lungs first, then Nimble Climber and Fight or Flight."
+    },
+    {
+     "title": "Buy stash space and level 1 benches",
+     "text": "Track each upgrade so the items you need are marked in raids."
+    },
+    {
+     "title": "Upgrade Scrappy",
+     "text": "Look for a Dog Collar in residential areas."
+    },
+    {
+     "title": "Add a second map",
+     "text": "Try Buried City once it unlocks, at 6 or 8 raids depending on the source."
+    }
+   ],
+   "sources": [
+    "beg-src-gb-quests",
+    "beg-src-coe-budget",
+    "beg-src-uk-skill",
+    "beg-src-pgg",
+    "beg-src-wccf",
+    "beg-src-rankd",
+    "beg-src-gb-maps",
+    "beg-src-v-skrong",
+    "beg-src-v-mark"
+   ]
+  },
+  {
+   "id": "beg-every-raid",
+   "title": "A checklist for every raid",
+   "level": "beginner",
+   "summary": "Six habits that several guides agree on.",
+   "steps": [
+    {
+     "title": "Before",
+     "text": "Choose one goal, such as a quest or an upgrade item."
+    },
+    {
+     "title": "Landing",
+     "text": "Check exit timers and pick a main exit and a backup."
+    },
+    {
+     "title": "Moving",
+     "text": "Holster your weapon to run. Crouch near buildings."
+    },
+    {
+     "title": "Looting",
+     "text": "Put the best item in your Safe Pocket right away, if you have one."
+    },
+    {
+     "title": "Fighting",
+     "text": "Kill Snitches first. Avoid large ARC. Heal your health before your shield."
+    },
+    {
+     "title": "Leaving",
+     "text": "Heal and reload before calling the elevator. If you are downed, crawl to the terminal."
+    }
+   ],
+   "sources": [
+    "beg-src-tools",
+    "beg-src-gb-extract",
+    "beg-src-epic",
+    "beg-src-gameriv",
+    "beg-src-switch",
+    "beg-src-thearc-extract",
+    "beg-src-v-above"
+   ]
+  },
+  {
+   "id": "beg-mistakes",
+   "title": "Common beginner mistakes",
+   "level": "beginner",
+   "summary": "What to stop doing first.",
+   "steps": [
+    {
+     "title": "Bringing your best gear",
+     "text": "Use free or cheap kits until extracting feels routine."
+    },
+    {
+     "title": "Staying too long",
+     "text": "Set a loot limit and leave when you reach it."
+    },
+    {
+     "title": "Fighting everything",
+     "text": "Each fight makes noise and brings more trouble."
+    },
+    {
+     "title": "Selling quest or upgrade items",
+     "text": "Check your tracked items first."
+    },
+    {
+     "title": "Following old guides",
+     "text": "Before October 2026, guides describe Cred, permanent skill points and a Solo vs Squads queue. All three are gone."
+    }
+   ],
+   "sources": [
+    "beg-src-arcmap",
+    "beg-src-tools",
+    "beg-src-switch",
+    "beg-src-gamesradar",
+    "beg-src-mp1st",
+    "beg-src-thearc-skill"
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "id": "beg-ceasefire",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Learn on the Ceasefire map",
+   "text": "Since 2.9.0 (Dec 8 2026) one map always runs the Ceasefire condition, where players cannot damage each other. ARC are tougher there, and the best loot drops one tier. Pick the map showing Ceasefire on the map screen; the screen also lists conditions for the next hour.",
+   "sources": [
+    "beg-src-off-290",
+    "beg-src-coe-cease",
+    "beg-src-hub-290"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-ceasefire-progress",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "Ceasefire quest progress is probably shared",
+   "text": "Two fan sites differ. coe.gg says quest progress in Ceasefire counts the same as in normal raids; arcstatus.com calls it unconfirmed. The official 2.9.0 notes I read do not say. Check your quest tracker after your first Ceasefire raid.",
+   "sources": [
+    "beg-src-coe-cease",
+    "beg-src-arcstatus"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "beg-free-loadout",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Use Free Loadouts at first",
+   "text": "A Free Loadout gives you a random basic gun, ammo, a light shield and a few supplies for nothing, with no cooldown. It has less bag space and no Safe Pocket, so nothing you loot is protected if you die.",
+   "sources": [
+    "beg-src-lepre",
+    "beg-src-epic",
+    "beg-src-allthings-free",
+    "beg-src-v-fist",
+    "beg-src-v-above"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-free-augment",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Trade the free augment, do not sell it",
+   "text": "If you extract with a Free Loadout Augment, take it to Lance at the Clinic. He swaps it for a Looting, Combat or Tactical Mk. 1 augment.",
+   "sources": [
+    "beg-src-wiki-free",
+    "beg-src-allthings-free",
+    "beg-src-stitch",
+    "beg-src-v-matt",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-gear-fear",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Keep good gear for later",
+   "text": "Several guides suggest free or cheap kits until you have about 20 to 30 successful extractions or raids. You lose your equipped gear when you die.",
+   "sources": [
+    "beg-src-stitch",
+    "beg-src-tools",
+    "beg-src-arcmap"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-safe-pocket",
+   "topic": "looting",
+   "level": "beginner",
+   "title": "Use the Safe Pocket straight away",
+   "text": "An item in a Safe Pocket comes home even if you die. You need an augment that has one; Free Loadouts do not. Looting Mk. 1 has 18 backpack slots and one Safe Pocket (figures from a March 2026 guide).",
+   "sources": [
+    "beg-src-pgg",
+    "beg-src-lepre",
+    "beg-src-gameriv"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-budget-kit",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "A cheap kit that handles both threats",
+   "text": "Bring a Ferro (heavy ammo, for ARC) and a Stitcher (light ammo, for close range), a light shield, shield rechargers and bandages. Guides updated after Frozen Trail still recommend this pair.",
+   "sources": [
+    "beg-src-coe-budget",
+    "beg-src-switch",
+    "beg-src-stitch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-light-ammo",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Light-ammo guns struggle against armor",
+   "text": "At launch, Epic listed the Kettle and Stitcher as weak against machines and the Ferro as strong. Bring at least one heavy or medium weapon.",
+   "sources": [
+    "beg-src-epic",
+    "beg-src-arcmap"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-holster",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Put your gun away to run",
+   "text": "You move faster with your weapon holstered. Draw it only when you expect a fight.",
+   "sources": [
+    "beg-src-epic",
+    "beg-src-tools",
+    "beg-src-v-above",
+    "beg-src-v-arekkz"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-slide",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Slide to save stamina",
+   "text": "Crouching while sprinting makes you slide, which costs no stamina. Sliding downhill is faster still, and one video says you even regain stamina on the way. These sources date from 2025 to March 2026; I found no later change.",
+   "sources": [
+    "beg-src-epic",
+    "beg-src-pgg",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-power-cell",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "ARC Powercells recharge shields",
+   "text": "You can use an ARC Powercell directly in a raid to restore part of your shield, with no crafting.",
+   "sources": [
+    "beg-src-stitch",
+    "beg-src-tools",
+    "beg-src-v-rex",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-plan-exit",
+   "topic": "extraction",
+   "level": "beginner",
+   "title": "Pick your exit before you loot",
+   "text": "Exits close during the round and the map shows each timer. Rounds usually last about 30 minutes. One reviewer heads out with 10 minutes left.",
+   "sources": [
+    "beg-src-gb-extract",
+    "beg-src-wccf",
+    "beg-src-lepre",
+    "beg-src-v-above"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-elevator",
+   "topic": "extraction",
+   "level": "beginner",
+   "title": "Calling an elevator tells everyone",
+   "text": "An elevator takes about 45 seconds to arrive and the alarm draws ARC and players. Call it, move to cover and watch, then go in. You also have to press the button inside.",
+   "sources": [
+    "beg-src-gb-extract",
+    "beg-src-coe-extract",
+    "beg-src-epic"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-last-second",
+   "topic": "extraction",
+   "level": "beginner",
+   "title": "A terminal used just before shutdown still works",
+   "text": "If you activate the exit terminal right before its timer runs out, it does not shut down on you.",
+   "sources": [
+    "beg-src-gb-extract",
+    "beg-src-coe-extract",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-downed",
+   "topic": "extraction",
+   "level": "beginner",
+   "title": "You can extract while downed",
+   "text": "If you are knocked down, crawl to the exit and use the terminal. You keep your loot if you get out before you are finished off.",
+   "sources": [
+    "beg-src-gb-extract",
+    "beg-src-epic",
+    "beg-src-prima",
+    "beg-src-v-duck",
+    "beg-src-v-rex"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-hatch",
+   "topic": "extraction",
+   "level": "beginner",
+   "title": "Raider Hatches are quiet but need a key",
+   "text": "A hatch opens with a single-use Raider Hatch Key, has no alarm, and stays open only 10 to 15 seconds. Hatches are off in some conditions, including Night Raid and Electromagnetic Storm.",
+   "sources": [
+    "beg-src-gb-extract",
+    "beg-src-coe-extract",
+    "beg-src-thearc-extract"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-hatch-key",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "What a hatch key costs",
+   "text": "Shani sells the key for 9,000 Coins, two per day, as of Dec 2026. You can also craft it from 1 Advanced Electrical Components and 3 Sensors. Older guides that mention Cred are out of date.",
+   "sources": [
+    "beg-src-hatch",
+    "beg-src-traders",
+    "beg-src-coe-extract"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-bank-early",
+   "topic": "extraction",
+   "level": "beginner",
+   "title": "Set a loot limit and leave",
+   "text": "Decide what you came for and go once you have it. Two guides list chasing a full bag as a common way beginners die.",
+   "sources": [
+    "beg-src-tools",
+    "beg-src-switch",
+    "beg-src-gameriv"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-spawn-wait",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Let the spawn rush pass",
+   "text": "One guide suggests waiting about 3 minutes near your spawn so you miss the first wave of players running into each other.",
+   "sources": [
+    "beg-src-stitch"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-noise",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Noise gives you away",
+   "text": "Gunfire, sprinting, doors, broken glass, searching containers and calling elevators all make noise that brings ARC and players. Crouch when you are not in a hurry.",
+   "sources": [
+    "beg-src-switch",
+    "beg-src-gamesradar",
+    "beg-src-thearc-extract",
+    "beg-src-v-above",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-hurt-noise",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Heal before you hide",
+   "text": "Injured characters make sounds that can reveal you.",
+   "sources": [
+    "beg-src-gamesradar",
+    "beg-src-wccf"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-break-sight",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Know the ARC light colors",
+   "text": "Yellow means the machine heard or saw something and is checking. Red means it is attacking. On yellow, get out of view and lie low until it goes back to its patrol.",
+   "sources": [
+    "beg-src-switch",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-snitch",
+   "topic": "arc-enemies",
+   "level": "beginner",
+   "title": "Kill Snitches first",
+   "text": "A Snitch does not attack you. It calls in other ARC. Kill it before anything else or hide.",
+   "sources": [
+    "beg-src-gamepost",
+    "beg-src-pgg",
+    "beg-src-switch",
+    "beg-src-v-above",
+    "beg-src-v-skrong"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-ticks-pops",
+   "topic": "arc-enemies",
+   "level": "beginner",
+   "title": "Check dark rooms for Ticks and Pops",
+   "text": "Ticks hide indoors and jump on you; Pops roll in and explode. Shoot or melee Ticks, and keep your distance from Pops. Ticks jump more accurately since 2.9.0 (Dec 2026).",
+   "sources": [
+    "beg-src-pgg",
+    "beg-src-gamepost",
+    "beg-src-hub-290",
+    "beg-src-v-above",
+    "beg-src-v-skrong"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-fireball",
+   "topic": "arc-enemies",
+   "level": "beginner",
+   "title": "Shoot a Fireball when it opens",
+   "text": "It is armored until it opens up to use its flamethrower. Shoot the core in that moment.",
+   "sources": [
+    "beg-src-gamepost",
+    "beg-src-v-above",
+    "beg-src-v-skrong",
+    "beg-src-v-mark"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-wasp-hornet",
+   "topic": "arc-enemies",
+   "level": "beginner",
+   "title": "Shoot the rotors on Wasps and Hornets",
+   "text": "Taking out two rotors brings either one down. A Hornet has armor over its front rotors, so aim for the back two. One 2025 article disagrees about Wasps and says to shoot the body.",
+   "sources": [
+    "beg-src-gamesradar",
+    "beg-src-prima",
+    "beg-src-gamepost",
+    "beg-src-v-above",
+    "beg-src-v-skrong",
+    "beg-src-v-mark",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-big-arc",
+   "topic": "arc-enemies",
+   "level": "beginner",
+   "title": "Walk away from the big machines",
+   "text": "Avoid Rocketeers, Bastions, Bombardiers and Leapers on a cheap kit. Three videos name the Rocketeer as the one to run from.",
+   "sources": [
+    "beg-src-switch",
+    "beg-src-gamepost",
+    "beg-src-v-above",
+    "beg-src-v-skrong",
+    "beg-src-v-mark"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-playstyle",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "How you play shapes who you meet",
+   "text": "Matchmaking weighs how often you start fights, tracked separately for solo, duo and trio since July 2026. Starting fights tends to give you more aggressive lobbies. Nothing guarantees friendly players.",
+   "sources": [
+    "beg-src-mgn-mm",
+    "beg-src-ratwatch",
+    "beg-src-wccf",
+    "beg-src-v-skrong",
+    "beg-src-v-mark"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-friendly",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Say hello, but stay in cover",
+   "text": "Use proximity chat or the Don't Shoot emote when you meet someone. Many players will leave you alone; some will betray you.",
+   "sources": [
+    "beg-src-epic",
+    "beg-src-gamesradar",
+    "beg-src-stitch",
+    "beg-src-v-skrong",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-third-party",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Joining a fight counts as starting one",
+   "text": "In Embark's July 2026 test, defending yourself did not count against you, but joining a fight already underway did. Embark has not confirmed whether the test became permanent.",
+   "sources": [
+    "beg-src-mgn-mm",
+    "beg-src-ratwatch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-solo-queue",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Solo queue is mostly solo players",
+   "text": "Matchmaking tries to keep solos away from squads, but does not promise it. The opt-in Solo vs Squads queue was removed on Oct 8 2026, so skip old tips about it.",
+   "sources": [
+    "beg-src-senseos",
+    "beg-src-coe-svs",
+    "beg-src-mp1st",
+    "beg-src-v-fist"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-solo-style",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Solo: quiet areas, short trips",
+   "text": "Stay out of the loudest events and high-loot rooms, avoid fights you do not need, and use cover. Solo raids are generally calmer than squad raids.",
+   "sources": [
+    "beg-src-arcmap",
+    "beg-src-gamesradar",
+    "beg-src-pgg"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-squad-size",
+   "topic": "squad",
+   "level": "beginner",
+   "title": "Squads are up to three players",
+   "text": "You can invite friends across platforms or fill with strangers. Squad raids tend to be more aggressive than solo ones.",
+   "sources": [
+    "beg-src-epic",
+    "beg-src-senseos",
+    "beg-src-gamesradar"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-squad-extract",
+   "topic": "squad",
+   "level": "beginner",
+   "title": "Do not all enter the elevator together",
+   "text": "Let one player go in while the others cover, and wait for everyone before sending it.",
+   "sources": [
+    "beg-src-switch",
+    "beg-src-gb-extract"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-squad-ping",
+   "topic": "squad",
+   "level": "beginner",
+   "title": "Quest progress is shared in a squad",
+   "text": "If a teammate completes an objective you also have, it counts for you. These sources date from November 2025 to January 2026.",
+   "sources": [
+    "beg-src-epic",
+    "beg-src-prima",
+    "beg-src-v-fist",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-skills-first",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "Put early points into stamina",
+   "text": "Start in Mobility with Youthful Lungs. A post-rework guide then takes Nimble Climber and Fight or Flight, with Marathon Runner after the first choice node.",
+   "sources": [
+    "beg-src-uk-skill",
+    "beg-src-thearc-skill",
+    "beg-src-pgg",
+    "beg-src-v-skrong",
+    "beg-src-v-mark"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-skill-reset",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "You can now reset skills",
+   "text": "A reset costs 2,000 Coins per point. Older guides that call skill points permanent are out of date. You get 1 point per level up to level 75.",
+   "sources": [
+    "beg-src-thearc-skill",
+    "beg-src-uk-skill",
+    "beg-src-lepre",
+    "beg-src-v-matt"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-skill-nodes",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "How the new skill tree works",
+   "text": "Since 2.0 (Oct 8 2026), 10 points in a branch opens a pick-one-of-two node. The end skills open at 30 and 40 points, and you can take two of three.",
+   "sources": [
+    "beg-src-thearc-skill",
+    "beg-src-uk-skill",
+    "beg-src-mp1st"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-first-quests",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "Do Shani's first quests in one or two raids",
+   "text": "They ask you to search three containers, bring back 6 Wires and 1 Battery, destroy three ARC and collect 3 ARC Alloy, then repair an antenna on a Field Depot roof. Off The Radar opens much of the later questline.",
+   "sources": [
+    "beg-src-pcg-quests",
+    "beg-src-gb-quests"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-quest-xp",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "Quests now give XP",
+   "text": "Since 2.0 (Oct 8 2026), both quests and single objectives grant XP, so keep some active in every raid.",
+   "sources": [
+    "beg-src-mp1st",
+    "beg-src-ratwatch",
+    "beg-src-v-matt"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-map-quests",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "Check quests for the map you are on",
+   "text": "During a raid, the quest list shows quests for your current map first. This was added in 2.10.0 (Dec 15 2026).",
+   "sources": [
+    "beg-src-off-210"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-track",
+   "topic": "looting",
+   "level": "beginner",
+   "title": "Track upgrades so useful loot is marked",
+   "text": "Track what you want to build. Items you need then show an icon, so you can tell what to pick up.",
+   "sources": [
+    "beg-src-wccf",
+    "beg-src-prima",
+    "beg-src-v-matt",
+    "beg-src-v-skrong",
+    "beg-src-v-mark"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-containers",
+   "topic": "looting",
+   "level": "beginner",
+   "title": "Open containers, even empty ones",
+   "text": "Searching gives XP even when someone else has already emptied the container. It takes a few seconds and makes noise, so look around first.",
+   "sources": [
+    "beg-src-epic",
+    "beg-src-v-skrong",
+    "beg-src-v-duck",
+    "beg-src-v-mark"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-loot-zones",
+   "topic": "looting",
+   "level": "beginner",
+   "title": "Loot matches the place",
+   "text": "Homes have household items; industrial and tech areas have wires and batteries. Hover over an item to see which type of area it comes from, then look for that symbol on the map.",
+   "sources": [
+    "beg-src-pgg",
+    "beg-src-epic",
+    "beg-src-v-matt",
+    "beg-src-v-above"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-hot-loot",
+   "topic": "looting",
+   "level": "beginner",
+   "title": "High-loot areas are where people fight",
+   "text": "Red High Loot Zones, locked rooms and central landmarks are often hostile. Skip them until you know the map.",
+   "sources": [
+    "beg-src-gamesradar"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-recycle",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Recycle at home, not in the raid",
+   "text": "Breaking items down at base gives more parts than dismantling them in a raid. Only dismantle outside when you need the space.",
+   "sources": [
+    "beg-src-epic",
+    "beg-src-pgg",
+    "beg-src-v-mark",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-do-not-sell",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Check before you sell",
+   "text": "Cheap-looking items may be needed for quests, benches or Scrappy. Look for the item in your tracked upgrades first.",
+   "sources": [
+    "beg-src-gamesradar",
+    "beg-src-pgg",
+    "beg-src-arcmap"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-stash",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Buy stash space early",
+   "text": "The first expansion costs 5,000 Coins for 24 more slots (figures from March 2026). The maximum is 328 slots since 2.0.",
+   "sources": [
+    "beg-src-pgg",
+    "beg-src-mp1st",
+    "beg-src-tools",
+    "beg-src-v-mark",
+    "beg-src-v-matt"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-seeds",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Keep Assorted Seeds",
+   "text": "Celeste takes them as payment for basic materials.",
+   "sources": [
+    "beg-src-traders",
+    "beg-src-pgg",
+    "beg-src-prima",
+    "beg-src-v-duck",
+    "beg-src-v-skrong"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-scrappy",
+   "topic": "crafting",
+   "level": "beginner",
+   "title": "Upgrade Scrappy the rooster early",
+   "text": "He brings you free materials after matches. Level 2 needs a Dog Collar; level 3 needs 3 Lemons and 3 Apricots. Two older guides agree on these.",
+   "sources": [
+    "beg-src-pgg",
+    "beg-src-gfin",
+    "beg-src-epic",
+    "beg-src-v-skrong",
+    "beg-src-v-mark"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-bench-one",
+   "topic": "crafting",
+   "level": "beginner",
+   "title": "Level 1 bench materials",
+   "text": "As of Nov 2025: Gunsmith 20 Metal Parts and 30 Rubber Parts. Gear Bench 25 Plastic Parts and 30 Fabric. Medical Lab 50 Fabric and 6 ARC Alloy. Check the in-game list, since this source predates Frozen Trail.",
+   "sources": [
+    "beg-src-gfin"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-first-map",
+   "topic": "maps",
+   "level": "beginner",
+   "title": "Start on Dam Battlegrounds",
+   "text": "It is open from your first raid and has the lowest difficulty rating of the seven maps.",
+   "sources": [
+    "beg-src-gb-maps",
+    "beg-src-lepre",
+    "beg-src-rankd",
+    "beg-src-v-matt"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-map-unlocks",
+   "topic": "maps",
+   "level": "beginner",
+   "title": "Maps unlock by raids played",
+   "text": "Tracked by players: Buried City at 6 or 8 (sources differ), Spaceport 12, Blue Gate 18, Riven Tides 20, Stella Montis 24, Pendola Pass 25.",
+   "sources": [
+    "beg-src-gb-maps",
+    "beg-src-rankd",
+    "beg-src-thearc-20",
+    "beg-src-v-matt"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "beg-pendola",
+   "topic": "maps",
+   "level": "beginner",
+   "title": "Pendola Pass is not a beginner map",
+   "text": "It has flash freezes, newer ARC and a noisy gondola exit. Learn the older maps first.",
+   "sources": [
+    "beg-src-stitch",
+    "beg-src-gb-extract"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-expedition",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Ignore Expeditions for now",
+   "text": "An Expedition is an optional reset, not a forced wipe. None is open: the last ended Sept 29 2026 and the next is expected in early 2027, with no date.",
+   "sources": [
+    "beg-src-season"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-envoy-bug",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Missing Envoy offers are a bug",
+   "text": "Embark says players below level 25 cannot see Envoy Calendar offers, as of 2.11.0 (Dec 22 2026). They are looking into it.",
+   "sources": [
+    "beg-src-off-211"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-free-pass",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Claim the free Reward Pass track by Dec 28",
+   "text": "The free track added with 2.9.0, starting with the Rango outfit, is reported to run until Dec 28 2026.",
+   "sources": [
+    "beg-src-click-290",
+    "beg-src-ratwatch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-audio",
+   "topic": "settings",
+   "level": "beginner",
+   "title": "Turn on Night Mode audio",
+   "text": "It quiets explosions and raises footsteps. It is off by default, according to a January 2026 video.",
+   "sources": [
+    "beg-src-corsair",
+    "beg-src-v-skrong"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-visual",
+   "topic": "settings",
+   "level": "beginner",
+   "title": "Settings that help you see enemies",
+   "text": "Turn motion blur off. Set foliage low, because bushes hide players. Keep view distance high. This is PC advice from early 2026.",
+   "sources": [
+    "beg-src-corsair",
+    "beg-src-v-skrong",
+    "beg-src-v-mark"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-tutorial-loot",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Pick up loot in the tutorial",
+   "text": "A November 2025 video says anything you pick up after the tutorial cutscene goes into your real inventory. You can drop your items before the last door and collect them again afterwards.",
+   "sources": [
+    "beg-src-v-duck"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-late-join",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "You may join a raid already running",
+   "text": "A full raid is usually 30 minutes. If your timer starts lower, you joined late, so some exits may close soon.",
+   "sources": [
+    "beg-src-v-fist",
+    "beg-src-gb-extract"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-practice",
+   "topic": "getting-started",
+   "level": "beginner",
+   "title": "Try settings and guns in the Practice Range",
+   "text": "It is free and has target dummies with light, medium and heavy shields. One tracker says it opens after 4 raids.",
+   "sources": [
+    "beg-src-v-mark",
+    "beg-src-v-skrong",
+    "beg-src-rankd"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-heal-order",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Heal your health before your shield",
+   "text": "Shields only reduce the damage you take, so you can die with shield left. Use bandages first, then a shield recharger.",
+   "sources": [
+    "beg-src-v-above",
+    "beg-src-v-mark",
+    "beg-src-v-matt"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-shoulder",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Swap shoulders at corners",
+   "text": "Changing which shoulder you aim over keeps more of your body behind cover. The key was X on PC in 2025, so check your settings.",
+   "sources": [
+    "beg-src-v-above",
+    "beg-src-v-arekkz"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-fall-roll",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Roll or grab a ledge when you fall",
+   "text": "A dodge roll as you land cuts damage from smaller drops. Grabbing a ledge on the way down stops the fall damage.",
+   "sources": [
+    "beg-src-v-rex",
+    "beg-src-v-duck",
+    "beg-src-v-above"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-zipline",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Turn around on a zipline",
+   "text": "Jump off, look the other way and grab it again. You travel in the direction you are facing.",
+   "sources": [
+    "beg-src-v-rex",
+    "beg-src-v-duck",
+    "beg-src-v-mark"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-fabric",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Fabric is an emergency heal",
+   "text": "A December 2025 video says you can use Fabric directly to heal when you run out of bandages.",
+   "sources": [
+    "beg-src-v-rex"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-ammo-pocket",
+   "topic": "looting",
+   "level": "beginner",
+   "title": "Ammo works from the Safe Pocket",
+   "text": "If you bring nothing worth protecting, keep ammo there. Your guns can still use it, and you do not lose it if you die.",
+   "sources": [
+    "beg-src-v-duck",
+    "beg-src-v-rex"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-fast-loot",
+   "topic": "looting",
+   "level": "beginner",
+   "title": "Move items with one press",
+   "text": "Use Ctrl+click on PC, or X or Square on a controller, to send items straight to your bag. Dragging leaves you exposed for longer.",
+   "sources": [
+    "beg-src-v-above",
+    "beg-src-v-arekkz"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-keys-pocket",
+   "topic": "looting",
+   "level": "beginner",
+   "title": "Protect room keys",
+   "text": "Keys open locked loot rooms and are used up. Hover over one to see which door it fits, and carry it in your Safe Pocket until you use it.",
+   "sources": [
+    "beg-src-v-matt",
+    "beg-src-v-arekkz",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-empty-kit",
+   "topic": "looting",
+   "level": "beginner",
+   "title": "An empty custom loadout may have a Safe Pocket",
+   "text": "A February 2026 video shows that going in with nothing equipped still gives you one Safe Pocket, unlike a Free Loadout. I found no newer source.",
+   "sources": [
+    "beg-src-v-mark"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-smoke",
+   "topic": "extraction",
+   "level": "beginner",
+   "title": "Use smoke at the exit",
+   "text": "Smoke hides you from players and stops ARC locking on while you use the terminal.",
+   "sources": [
+    "beg-src-v-rex",
+    "beg-src-v-duck",
+    "beg-src-switch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-exit-check",
+   "topic": "extraction",
+   "level": "beginner",
+   "title": "Look over the exit before you use it",
+   "text": "Some players leave traps near the terminal. Bodies inside an elevator can also have loot, if it is safe to look.",
+   "sources": [
+    "beg-src-v-duck"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-bushes",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Hide from ARC in bushes",
+   "text": "ARC have trouble spotting you in thick plants, and crouching helps. Players can still see you.",
+   "sources": [
+    "beg-src-v-rex",
+    "beg-src-v-duck",
+    "beg-src-wccf"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-breach",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Open locked doors from the side",
+   "text": "Stand at the edge of the door while you breach it. You can then turn the camera and watch behind you.",
+   "sources": [
+    "beg-src-v-duck",
+    "beg-src-v-rex"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-leaper-fire",
+   "topic": "arc-enemies",
+   "level": "beginner",
+   "title": "Leapers hate fire",
+   "text": "If you cannot avoid a Leaper, throw one or two Blaze Grenades, then finish it with heavy ammo.",
+   "sources": [
+    "beg-src-v-rex",
+    "beg-src-v-skrong",
+    "beg-src-gamepost"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-flares",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Count the flares",
+   "text": "Flares in the sky mark downed players. Two or three close together can mean a squad was wiped out or a fight is still going.",
+   "sources": [
+    "beg-src-v-above"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-one-round",
+   "topic": "quests",
+   "level": "beginner",
+   "title": "Watch for quests marked \"in one round\"",
+   "text": "You must finish every step of these in a single raid. If you fail, you start the quest steps again.",
+   "sources": [
+    "beg-src-v-matt",
+    "beg-src-off-290"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-benches",
+   "topic": "crafting",
+   "level": "beginner",
+   "title": "Make workbenches your main upgrade goal",
+   "text": "Better benches let you craft better gear. Press Track Resources on each one so that the parts are marked in raids.",
+   "sources": [
+    "beg-src-v-skrong",
+    "beg-src-v-mark",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-scrappy-full",
+   "topic": "crafting",
+   "level": "beginner",
+   "title": "Empty Scrappy every five raids",
+   "text": "An October 2026 video says he stops collecting after five raids until you take what he has. He collects even when you die.",
+   "sources": [
+    "beg-src-v-matt"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-durability",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Check durability before a raid",
+   "text": "Worn gear works worse and can break in a raid. Repairing costs less than making a new one.",
+   "sources": [
+    "beg-src-v-matt",
+    "beg-src-v-duck"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-no-aug-repair",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Do not repair augments",
+   "text": "One February 2026 video says wear has no effect on an augment, so repairing it wastes materials.",
+   "sources": [
+    "beg-src-v-mark"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-mods",
+   "topic": "economy",
+   "level": "beginner",
+   "title": "Put spare mods on your guns",
+   "text": "Mods in your stash take up slots. Attach them to stored guns, or sell them.",
+   "sources": [
+    "beg-src-v-mark"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "beg-fov",
+   "topic": "settings",
+   "level": "beginner",
+   "title": "Raise your field of view",
+   "text": "Three videos set it to the maximum so you can see more around you. It was 80 in the 2025 and early 2026 videos.",
+   "sources": [
+    "beg-src-v-skrong",
+    "beg-src-v-mark",
+    "beg-src-v-fist"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-crosshair",
+   "topic": "settings",
+   "level": "beginner",
+   "title": "Pick a bright crosshair",
+   "text": "You can change its shape and color in the Accessibility tab. Cyan stands out well against the game's browns and greys.",
+   "sources": [
+    "beg-src-v-skrong",
+    "beg-src-v-duck",
+    "beg-src-corsair"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "beg-keys",
+   "topic": "settings",
+   "level": "beginner",
+   "title": "Check dodge roll and crouch keys first",
+   "text": "You will use both constantly. Change them in your first few raids if they feel wrong.",
+   "sources": [
+    "beg-src-pgg"
+   ],
+   "checked": "single-source"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ARC",
+   "meaning": "The hostile machines that patrol the surface.",
+   "sources": [
+    "beg-src-epic"
+   ]
+  },
+  {
+   "term": "Raider",
+   "meaning": "A player. Other Raiders can be friendly or hostile.",
+   "sources": [
+    "beg-src-epic"
+   ]
+  },
+  {
+   "term": "Speranza",
+   "meaning": "The underground home base with traders, workshop and stash.",
+   "sources": [
+    "beg-src-epic"
+   ]
+  },
+  {
+   "term": "Augment",
+   "meaning": "Equipment that sets your bag size, shield type and Safe Pockets.",
+   "sources": [
+    "beg-src-epic",
+    "beg-src-lepre"
+   ]
+  },
+  {
+   "term": "Safe Pocket",
+   "meaning": "A slot whose contents you keep even if you die.",
+   "sources": [
+    "beg-src-epic",
+    "beg-src-pgg"
+   ]
+  },
+  {
+   "term": "Free Loadout",
+   "meaning": "A free random starter kit with no Safe Pocket.",
+   "sources": [
+    "beg-src-lepre"
+   ]
+  },
+  {
+   "term": "Raider Hatch",
+   "meaning": "A quiet exit that needs a single-use key.",
+   "sources": [
+    "beg-src-gb-extract"
+   ]
+  },
+  {
+   "term": "Field Depot",
+   "meaning": "A building used in early quests, with a Supply Station inside.",
+   "sources": [
+    "beg-src-pcg-quests"
+   ]
+  },
+  {
+   "term": "Map condition",
+   "meaning": "A temporary rule on a map, such as Ceasefire or Night Raid.",
+   "sources": [
+    "beg-src-off-290",
+    "beg-src-gb-extract"
+   ]
+  },
+  {
+   "term": "Ceasefire",
+   "meaning": "A map condition where players cannot damage each other.",
+   "sources": [
+    "beg-src-off-290"
+   ]
+  },
+  {
+   "term": "Expedition",
+   "meaning": "An optional reset of your progress for permanent rewards.",
+   "sources": [
+    "beg-src-season"
+   ]
+  },
+  {
+   "term": "Amplified weapon",
+   "meaning": "A fifth weapon upgrade tier added in 2.0. Not something a beginner needs.",
+   "sources": [
+    "beg-src-thearc-20",
+    "beg-src-stitch"
+   ]
+  }
+ ]
+}

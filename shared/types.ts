@@ -3,6 +3,7 @@
 import type { ModulesApi } from './modules';
 import type { MatchRecord, ScreenPreview, ScreenReadStatus, SkillshotData, SkillshotLiveState } from './skillshot';
 import type { SkillCollection } from './skillshotCollection';
+import type { ArcLiveState, ArcSettings } from './arcRaiders';
 import type { DbdData, DbdPatchNote, DbdPopularList, DbdSettingsPatch, DbdState } from './dbd';
 import type { AiChatState, AiCliInfo, AiClient, AiProvider, McpInfo } from './ai';
 
@@ -135,6 +136,7 @@ export interface Settings {
   startup: StartupSettings;
   skillshot: SkillshotSettings;
   fortnite: FortniteSettings;
+  arc: ArcSettings;
   mcp: McpSettings;
 }
 
@@ -153,6 +155,7 @@ export interface SettingsPatch {
     monitor?: Partial<FortniteSettings['monitor']>;
     mapLayer?: Partial<FortniteSettings['mapLayer']>;
   };
+  arc?: Partial<ArcSettings>;
   mcp?: Partial<McpSettings>;
 }
 
@@ -726,6 +729,10 @@ export interface ShotCallerApi extends ModulesApi {
   refreshDbd(): Promise<void>;
   getDbdNews(force?: boolean): Promise<DbdPatchNote[]>;
   getDbdPopular(): Promise<DbdPopularList>;
+  /** ARC Raiders: what the screen reader sees. */
+  getArcLive(): Promise<ArcLiveState>;
+  onArcLive(callback: (state: ArcLiveState) => void): Unsubscribe;
+  openArcShots(): Promise<void>;
   /** Opens the second-monitor map window now. */
   showFortniteMonitor(): Promise<void>;
   getFortniteStats(): Promise<FnStatsState>;

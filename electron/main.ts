@@ -11,6 +11,7 @@ import { disposeAltHook, initAltHook, setAltHookRunning } from './altHook';
 import { disposeFortnite, initFortnite, onFortniteChange, setFortniteRunning } from './fortnite/tracker';
 import { onInventory } from './fortnite/inventory';
 import { initFortniteExtras } from './fortnite/ranked';
+import { onArcLive, setArcReaderRunning } from './arc/screenReader';
 import { disposeOcr } from './ocr';
 import { onFortniteScreen, setFortniteReaderRunning } from './fortnite/screenReader';
 import { initLiveMap, onLiveMap } from './fortnite/liveMap';
@@ -179,6 +180,12 @@ if (!app.requestSingleInstanceLock()) {
       syncFortniteMonitor(playing);
     };
 
+    const syncArc = () => {
+      const playing = getDetectionState().running.some((rg) => rg.moduleId === 'arc-raiders');
+      const arc = getSettings().arc;
+      setArcReaderRunning(playing, arc.screenReader, arc.recorder);
+    };
+
     onOverlayStateChange((state) => {
       syncInputHook();
       setHotkeysInGame(!!state.game || state.preview);
@@ -195,6 +202,7 @@ if (!app.requestSingleInstanceLock()) {
       setOverlayGame(overlayGameFrom(state.running));
       syncScreenReader();
       syncFortnite();
+      syncArc();
       syncAiChatWindow(state.running.length > 0);
       syncModuleMonitor();
       if (started.some(wantsOverlay) && getSettings().startup.onGameLaunch === 'window') openMain();
@@ -223,6 +231,7 @@ if (!app.requestSingleInstanceLock()) {
       if (next.channel !== prev.channel) void checkForUpdates();
       if (next.skillshot.screenReader !== prev.skillshot.screenReader) syncScreenReader();
       if (next.fortnite.screenReader !== prev.fortnite.screenReader || next.fortnite.recorder !== prev.fortnite.recorder) syncFortnite();
+      if (next.arc.screenReader !== prev.arc.screenReader || next.arc.recorder !== prev.arc.recorder) syncArc();
       if (JSON.stringify(next.fortnite.monitor) !== JSON.stringify(prev.fortnite.monitor)) fortniteMonitorSettingsChanged();
       if (JSON.stringify(next.fortnite.wishlist) !== JSON.stringify(prev.fortnite.wishlist)) wishlistChanged();
       if (next.mcp.enabled !== prev.mcp.enabled || next.mcp.chat !== prev.mcp.chat) syncMcpServer();
@@ -255,6 +264,7 @@ if (!app.requestSingleInstanceLock()) {
     onShop((s) => broadcast(IPC.fortniteShopChanged, s));
     initOnline();
     initDbdIcons();
+    onArcLive((s) => broadcast(IPC.arcLiveChanged, s));
     onDbdChange((s) => broadcast(IPC.dbdChanged, s));
     onDbdData((at) => broadcast(IPC.dbdDataChanged, at));
     onAiChat((s) => broadcast(IPC.aiChatChanged, s));
@@ -262,6 +272,7 @@ if (!app.requestSingleInstanceLock()) {
     // The map is small to keep and needed for the lobby view too: load it (and look for a new season) now.
     void ensureSeasonMap();
     syncScreenReader();
+    syncArc();
     syncFortnite(); // Starts in the right state ("off" or "game not running") before any game is seen.
     syncMcpServer();
     void importSteamLibrary().then(() => Promise.all([initHub(), initSkillshot()]));
@@ -290,6 +301,7 @@ if (!app.requestSingleInstanceLock()) {
     setScreenReaderRunning(false, false);
     stopSquad();
     setFortniteReaderRunning(false, false, false);
+    setArcReaderRunning(false, false, false);
     disposeFortnite();
     disposeOcr();
     disposeOnline();

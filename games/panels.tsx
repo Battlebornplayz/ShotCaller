@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type ComponentType } from 'react';
 import type { HotkeyAction, RunningGame, Settings } from '../shared/types';
 import { SkillshotPanel } from './skillshot-city/overlay';
 import { FortniteCard } from './fortnite/overlay';
+import { ArcLookPanel } from './arc-raiders/overlay';
 
 /**
  * Renderer-side registry of overlay panels, keyed "<moduleId>/<panelId>" to match the
@@ -88,4 +89,5 @@ export const overlayPanels: Record<string, ComponentType<PanelProps>> = {
   'skillshot-city/round': SkillshotRoundPanel,
   'generic/session': GenericSessionPanel,
   'fortnite/card': FortniteCard,
+  'arc-raiders/look': ArcLookPanel,
 };

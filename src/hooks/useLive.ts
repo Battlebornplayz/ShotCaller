@@ -1,6 +1,7 @@
 import type { AiChatState } from '../../shared/ai';
 import { useEffect, useState } from 'react';
 import type { ScreenReadStatus, SkillshotData, SkillshotLiveState } from '../../shared/skillshot';
+import type { ArcLiveState } from '../../shared/arcRaiders';
 import type { SkillCollection } from '../../shared/skillshotCollection';
 import type { FnLiveState, FnMapState, FnScreenStatus, FnShopState, FnStatsState } from '../../shared/fortnite';
 import type { AuthState, DetectionState, HotkeyStatus, HubState, Library, OverlayState, Settings } from '../../shared/types';
@@ -46,6 +47,8 @@ export const useFortniteScreen = (): FnScreenStatus | null => useLive(() => api(
 export const useFortniteMap = (): FnMapState | null => useLive(() => api().getFortniteMap(), (cb) => api().onFortniteMap(cb));
 export const useFortniteStats = (): FnStatsState | null => useLive(() => api().getFortniteStats(), (cb) => api().onFortniteStats(cb));
 export const useFortniteShop = (): FnShopState | null => useLive(() => api().getFortniteShop(), (cb) => api().onFortniteShop(cb));
+
+export const useArcLive = (): ArcLiveState | null => useLive(() => api().getArcLive(), (cb) => api().onArcLive(cb));
 
 /** Loads a value and reloads it whenever the hub's data changes (or `deps` change). */
 export function useHubQuery<T>(load: () => Promise<T>, deps: unknown[]): { value: T | null; loading: boolean; reload: () => void } {

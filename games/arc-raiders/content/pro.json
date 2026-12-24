@@ -1,0 +1,1691 @@
+{
+ "sources": [
+  {
+   "id": "pro-src-off20",
+   "title": "Frozen Trail - 2.0 Update",
+   "url": "https://arcraiders.com/news/frozen-trail-2-0-update",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "pro-src-off29",
+   "title": "Live Update 2.9.0",
+   "url": "https://arcraiders.com/news/live-update-2-9-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "pro-src-ratwatch",
+   "title": "ARC Raiders patch notes tracker (fan site)",
+   "url": "https://ratwatch.gg/patch-notes",
+   "kind": "community",
+   "author": "ratwatch.gg",
+   "date": null
+  },
+  {
+   "id": "pro-src-gg26",
+   "title": "Update 2.6.0 patch notes",
+   "url": "https://games.gg/arc-raiders/guides/arc-raiders-update-2-6-0-patch-notes-latest-changes/",
+   "kind": "article",
+   "author": "games.gg",
+   "date": "2026-11-17"
+  },
+  {
+   "id": "pro-src-skills",
+   "title": "Skills - ARC Raiders Wiki",
+   "url": "https://arcraiders.wiki/wiki/Skills",
+   "kind": "wiki",
+   "author": "arcraiders.wiki",
+   "date": null
+  },
+  {
+   "id": "pro-src-timesaver",
+   "title": "ARC Raiders PvP Tips: Why You Lose Fights and How to Fix It",
+   "url": "https://timesaver.gg/blog/arc-raiders-pvp-tips",
+   "kind": "article",
+   "author": "timesaver.gg",
+   "date": "2026-11-11"
+  },
+  {
+   "id": "pro-src-lepre-combat",
+   "title": "Combat Tactics: PvPvE Guide",
+   "url": "https://leprestore.com/guides/arc-raiders/combat-tactics-pvpve/",
+   "kind": "article",
+   "author": "LepreStore",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "pro-src-lepre-exit",
+   "title": "Extraction Guide: Safe Exits on All 7 Maps",
+   "url": "https://leprestore.com/guides/arc-raiders/escape-routes-safe-exits/",
+   "kind": "article",
+   "author": "LepreStore",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "pro-src-lepre-squad",
+   "title": "Squad Coordination Guide",
+   "url": "https://leprestore.com/guides/arc-raiders/squad-coordination-guide/",
+   "kind": "article",
+   "author": "LepreStore",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "pro-src-gamebrief",
+   "title": "Best Squad Loadouts: Three Roles for a Trio",
+   "url": "https://www.gamebrief.net/arc-raiders/arc-raiders-best-squad-loadouts",
+   "kind": "article",
+   "author": "Finn Calloway, GameBrief",
+   "date": "2026-10-28"
+  },
+  {
+   "id": "pro-src-epic",
+   "title": "Weapon Tier List: Best Guns After Frozen Trail",
+   "url": "https://epiccarry.com/blogs/arc-raiders-weapon-tier-list/",
+   "kind": "article",
+   "author": "EpicCarry",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "pro-src-aru-pvp",
+   "title": "Best PvP Weapons: 2026 Tier List",
+   "url": "https://arcraidersultimate.com/blog/arc-raiders-best-pvp-weapons/",
+   "kind": "article",
+   "author": "arcraidersultimate.com",
+   "date": "2026-11-16"
+  },
+  {
+   "id": "pro-src-aru-exit",
+   "title": "How to Extract: Every Method Explained",
+   "url": "https://arcraidersultimate.com/blog/arc-raiders-how-to-extract/",
+   "kind": "article",
+   "author": "arcraidersultimate.com",
+   "date": "2026-11-18"
+  },
+  {
+   "id": "pro-src-coe-pvp",
+   "title": "Arc Raiders Best for PvP",
+   "url": "https://coe.gg/best-for-pvp/",
+   "kind": "article",
+   "author": "coe.gg",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "pro-src-coe-move",
+   "title": "Arc Raiders Movement Guide",
+   "url": "https://coe.gg/movement-guide/",
+   "kind": "article",
+   "author": "coe.gg",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "pro-src-stun",
+   "title": "How to Stun ARC: New Stun Mechanics and Best Tools",
+   "url": "https://www.theclick.gg/arc-raiders-how-to-stun-arc/",
+   "kind": "article",
+   "author": "theclick.gg",
+   "date": null
+  },
+  {
+   "id": "pro-src-queen",
+   "title": "How to Defeat Queen: Leg Weak Points, Attacks and Reactor Loot",
+   "url": "https://www.theclick.gg/arc-raiders-how-to-defeat-queen/",
+   "kind": "article",
+   "author": "theclick.gg",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "pro-src-matri",
+   "title": "MATRIARCH Boss Complete Guide (page says Steam removed it for a guideline violation)",
+   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3785127224",
+   "kind": "community",
+   "author": "Talon, Steam",
+   "date": null
+  },
+  {
+   "id": "pro-src-hydra",
+   "title": "How to Kill Hydra",
+   "url": "https://games.gg/arc-raiders/guides/how-to-kill-hydra/",
+   "kind": "article",
+   "author": "games.gg",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "pro-src-blox",
+   "title": "All 27 ARC Enemies and Event Machines",
+   "url": "https://bloxodes.com/wiki/arc-raiders/enemies",
+   "kind": "wiki",
+   "author": "Bloxodes",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "pro-src-recon",
+   "title": "How to Kill Every ARC Enemy",
+   "url": "https://www.gamesrecon.com/how-to-beat-every-arc-in-arc-raiders-weaknesses-and-target-spots",
+   "kind": "article",
+   "author": "GamesRecon",
+   "date": "2026-10-23"
+  },
+  {
+   "id": "pro-src-aoeah",
+   "title": "2.0 Best Skill Tree Builds",
+   "url": "https://www.aoeah.com/news/4869--arc-raiders-20-best-skill-tree-builds-frozen-trail-update",
+   "kind": "article",
+   "author": "aoeah.com",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "pro-src-expset",
+   "title": "ARC Raiders Best Settings: FPS, Visibility, Controls",
+   "url": "https://expcarry.com/arc-raiders-best-settings-fps-visibility-controls",
+   "kind": "article",
+   "author": "expcarry.com",
+   "date": "2026-08-03"
+  },
+  {
+   "id": "pro-src-arcstatus",
+   "title": "ARC Raiders Best Settings",
+   "url": "https://arcstatus.com/arc-raiders-best-settings",
+   "kind": "article",
+   "author": "arcstatus.com",
+   "date": null
+  },
+  {
+   "id": "pro-src-noob",
+   "title": "ARC Raiders Guide: dominate PvP",
+   "url": "https://www.noobfeed.com/articles/arc-raiders-dominate-pvp",
+   "kind": "article",
+   "author": "Faviyan Mustafiz, NoobFeed",
+   "date": "2025-11-02"
+  },
+  {
+   "id": "pro-src-rectify",
+   "title": "Arc Raiders Best PvP Tips",
+   "url": "https://www.rectifygaming.com/arc-raiders-best-pvp-tips/",
+   "kind": "article",
+   "author": "Ali Amir, Rectify Gaming",
+   "date": "2025-11-17"
+  },
+  {
+   "id": "pro-src-mmogah-pvp",
+   "title": "PvP Guide: Essential Skills",
+   "url": "https://www.mmogah.com/news/arc-raiders/arc-raiders-pvp-guide-essential-skills-you-need-to-master-to-win-more-fights",
+   "kind": "article",
+   "author": "MmoGah",
+   "date": "2025-11-28"
+  },
+  {
+   "id": "pro-src-mmogah-pro",
+   "title": "Pro Tips and Advanced Strategies",
+   "url": "https://www.mmogah.com/news/arc-raiders/arc-raiders-pro-tips-and-advanced-strategies-how-to-win-more-fights-and-get-better-loot",
+   "kind": "article",
+   "author": "MmoGah",
+   "date": "2025-11-18"
+  },
+  {
+   "id": "pro-src-mmogah-21",
+   "title": "21 Pro Tips Summarized by Veteran Players",
+   "url": "https://www.mmogah.com/news/arc-raiders/advanced-guide-to-arc-raiders-21-pro-tips-summarized-by-veteran-players",
+   "kind": "article",
+   "author": "Justina, MmoGah",
+   "date": "2025-12-26"
+  },
+  {
+   "id": "pro-src-techtimes",
+   "title": "Movement Tips and Positioning Guide",
+   "url": "https://www.techtimes.com/articles/314150/20260119/arc-raiders-movement-tips-positioning-guide-master-combat-survival-strategies.htm",
+   "kind": "article",
+   "author": "Renz Soliman, Tech Times",
+   "date": "2026-01-19"
+  },
+  {
+   "id": "pro-src-ggwtb-pvp",
+   "title": "PvP Ultimate Guide",
+   "url": "https://ggwtb.com/blog/arc-raiders-pvp-ultimate-guide-everything-you-need-to-know",
+   "kind": "article",
+   "author": "ggwtb.com",
+   "date": "2026-03-10"
+  },
+  {
+   "id": "pro-src-ggwtb-adv",
+   "title": "Advanced Movement, Economy Math, and Hidden Mechanics",
+   "url": "https://ggwtb.com/blog/arc-raiders-guide-advanced-movement--economy-math--and-hidden-mechanics",
+   "kind": "article",
+   "author": "ggwtb.com",
+   "date": "2026-01-26"
+  },
+  {
+   "id": "pro-src-ggwtb-route",
+   "title": "Solo Loot Routes for Every Map",
+   "url": "https://ggwtb.com/blog/arc-raiders-solo-loot-routes-best-pve-routes-for-every-map--rare-blueprints--and-coin-runs",
+   "kind": "article",
+   "author": "ggwtb.com",
+   "date": "2026-05-08"
+  },
+  {
+   "id": "pro-src-ezg",
+   "title": "Advanced Guide: Hidden Mechanics and Pro Tips",
+   "url": "https://www.ezg.com/blog/arc-raiders-advanced-guide-hidden-mechanics-pro-tips",
+   "kind": "article",
+   "author": "ezg.com",
+   "date": "2026-02-04"
+  },
+  {
+   "id": "pro-src-techradar",
+   "title": "Arc Raiders does matchmake you based on how friendly or aggressive you are",
+   "url": "https://www.techradar.com/gaming/yes-arc-raiders-does-matchmake-you-based-on-how-friendly-or-aggressive-you-are",
+   "kind": "article",
+   "author": "TechRadar",
+   "date": "2026-01-05"
+  },
+  {
+   "id": "pro-src-taxi",
+   "title": "RANK 1 ARC RAIDER w @cloakzy (stream transcript)",
+   "url": "https://www.twitchtranscripts.com/channel/taxi2g/2684190685",
+   "kind": "video",
+   "author": "taxi2g",
+   "date": "2026-01-30"
+  },
+  {
+   "id": "pro-src-nick0129",
+   "title": "#1 ARC RAIDERS PVP PRO PLAYER (stream transcript)",
+   "url": "https://www.twitchtranscripts.com/channel/nickmercs/2683425737",
+   "kind": "video",
+   "author": "NICKMERCS",
+   "date": "2026-01-29"
+  },
+  {
+   "id": "pro-src-nick0224",
+   "title": "ARC RAIDERS NEW UPDATE! #1 PVP POV (stream transcript)",
+   "url": "https://www.twitchtranscripts.com/channel/nickmercs/2706455630",
+   "kind": "video",
+   "author": "NICKMERCS",
+   "date": "2026-02-24"
+  },
+  {
+   "id": "pro-src-nick0302",
+   "title": "NEW EXPEDITION IN ARC RAIDERS (stream transcript)",
+   "url": "https://www.twitchtranscripts.com/channel/nickmercs/2711851693",
+   "kind": "video",
+   "author": "NICKMERCS",
+   "date": "2026-03-02"
+  },
+  {
+   "id": "pro-src-nick0317",
+   "title": "NEW ARC RAIDERS UPDATE WITH TBE (stream transcript)",
+   "url": "https://www.twitchtranscripts.com/channel/nickmercs/2724650084",
+   "kind": "video",
+   "author": "NICKMERCS",
+   "date": "2026-03-17"
+  },
+  {
+   "id": "pro-src-nick0501",
+   "title": "NEW ARC RAIDERS UPDATE w/ HUTCHMF & NICO (stream transcript)",
+   "url": "https://www.twitchtranscripts.com/channel/nickmercs/2761465737",
+   "kind": "video",
+   "author": "NICKMERCS",
+   "date": "2026-05-01"
+  }
+ ],
+ "guides": [
+  {
+   "id": "pro-guide-fight",
+   "title": "How to take a PvP fight",
+   "level": "advanced",
+   "summary": "A repeatable order for any fight, solo or squad.",
+   "steps": [
+    {
+     "title": "Decide",
+     "text": "Does this fight help your goal, and do you have cover, ammo, healing and a way out? If not, leave."
+    },
+    {
+     "title": "Set up",
+     "text": "Pick your position, your fallback and the path between them. Swap shoulder. Check that machines nearby will not join in."
+    },
+    {
+     "title": "Open",
+     "text": "Shoot first from cover with the longer-range gun and aim for the head."
+    },
+    {
+     "title": "Trade",
+     "text": "Peek, fire, hide. Change angle after you take damage. Any shield charge gives full protection, so a short recharge is enough."
+    },
+    {
+     "title": "Push or leave",
+     "text": "Push when their shield breaks or they reload. Leave if you cannot see them, are outnumbered or your shield is gone."
+    },
+    {
+     "title": "Finish safely",
+     "text": "Wait about five seconds, listen, heal, then loot. The flare brings others."
+    }
+   ],
+   "sources": [
+    "pro-src-timesaver",
+    "pro-src-lepre-combat",
+    "pro-src-ggwtb-pvp",
+    "pro-src-mmogah-pro"
+   ]
+  },
+  {
+   "id": "pro-guide-queen",
+   "title": "Queen fight since update 2.9.0",
+   "level": "advanced",
+   "summary": "Leg damage matters far more since 8 December 2026.",
+   "steps": [
+    {
+     "title": "Prepare",
+     "text": "Find her at the Harvester on Dam Battlegrounds, Spaceport or The Blue Gate. Bring heavy anti-armour weapons and rechargers."
+    },
+    {
+     "title": "Pick cover first",
+     "text": "Choose solid cover before anyone shoots. She now notices you from further away."
+    },
+    {
+     "title": "Focus one leg",
+     "text": "Everyone hits the same leg. Strip the plate, then the yellow joint. Breaking the plate alone does not count."
+    },
+    {
+     "title": "Read the attacks",
+     "text": "Leave mortar markers, hide from the laser, and stay away from her feet."
+    },
+    {
+     "title": "Take the core when it shows",
+     "text": "Do not waste ammo on intact body plating."
+    },
+    {
+     "title": "Loot and go",
+     "text": "Search the body and the detached leg pieces. Other players can loot them too."
+    }
+   ],
+   "sources": [
+    "pro-src-queen",
+    "pro-src-off29",
+    "pro-src-off20"
+   ]
+  },
+  {
+   "id": "pro-guide-practice",
+   "title": "Two weeks from new to dangerous",
+   "level": "advanced",
+   "summary": "My suggested order for Aiden, built from the sourced tips. The plan itself is mine, not a pro's.",
+   "steps": [
+    {
+     "title": "Settings",
+     "text": "Set field of view, Night Mode, binds and crosshair. Test in the Practice Range."
+    },
+    {
+     "title": "Machines",
+     "text": "Learn weak points in Ceasefire raids, where players cannot hurt you."
+    },
+    {
+     "title": "One gun",
+     "text": "Use Ferro and Stitcher until you know how many shots a Medium Shield takes."
+    },
+    {
+     "title": "Cheap fights",
+     "text": "Take 6 to 10 real fights in a session with a cheap kit. It teaches more than careful loot runs."
+    },
+    {
+     "title": "Review",
+     "text": "After each death, name the cause: aim, position or decision. Fix the one that repeats."
+    }
+   ],
+   "sources": [
+    "pro-src-ggwtb-pvp",
+    "pro-src-timesaver",
+    "pro-src-off29",
+    "pro-src-epic"
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "id": "pro-peek-reset",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Peek, shoot, reset",
+   "text": "Expose yourself briefly, fire, and get back behind cover while the gun recovers. Do not show at the same angle again after taking damage; change height, side or position first.",
+   "sources": [
+    "pro-src-lepre-combat",
+    "pro-src-mmogah-pvp",
+    "pro-src-mmogah-pro"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-shoulder-swap",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Swap shoulders before every corner",
+   "text": "Put the camera on the side that lets you see round the corner while your body stays hidden. Update 2.1 added a short animation cooldown for repeated swapping, so swap before the fight, not over and over during it.",
+   "sources": [
+    "pro-src-lepre-combat",
+    "pro-src-mmogah-pvp",
+    "pro-src-noob"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-hard-cover",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Hide behind things that stop bullets",
+   "text": "Walls, containers and big structures stop shots. Bushes, smoke and darkness only hide you. Fight from hard cover and use soft cover only to move between pieces of it.",
+   "sources": [
+    "pro-src-lepre-combat",
+    "pro-src-techtimes"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-cover-one-move",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Fight one move away from cover",
+   "text": "Before you shoot, pick a near position, a fallback and the path between them. If you cannot reach cover in one move, you chose the wrong place to start the fight.",
+   "sources": [
+    "pro-src-timesaver",
+    "pro-src-lepre-combat"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-shield-maths",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Any shield charge gives full protection",
+   "text": "A shield cuts damage as long as it has at least 1 charge, so a partial recharge is enough to peek again. At zero charge you take full damage. The mirror image: push the moment you break theirs. Figures are for update 2.3.0 and later: Light 40 charge and 40%, Medium 70 and 42.5%, Heavy 90 and 52.5%.",
+   "sources": [
+    "pro-src-timesaver"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-heal-order",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Heal health or shield first?",
+   "text": "Players disagree. Two November 2025 guides say health first because health items work slowly and a recharger is instant. A November 2026 guide lists the standard Shield Recharger as 2 seconds to use and 40 charge over 10 seconds, so it is not instant now, and another 2026 guide prefers rechargers mid-fight. Sensible reading: if the shield is at zero and you are about to be shot, get some charge; if you have a safe gap, start the health heal first.",
+   "sources": [
+    "pro-src-noob",
+    "pro-src-rectify",
+    "pro-src-timesaver",
+    "pro-src-coe-pvp"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "pro-stack-heals",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Overlap slow and fast healing",
+   "text": "Start a Bandage for healing over time, then use a Vita Spray on top. Combine a standard Shield Recharger with a Surge one in the same way. Tip dates from December 2025.",
+   "sources": [
+    "pro-src-mmogah-21"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-breakpoints",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Learn your gun in shots, not damage",
+   "text": "Body shots / headshots to down a full Medium Shield: Anvil 4/2, Ferro 4/2, Renegade 4/3, Bantam 6/5, Rattler 15/9, Kettle 16/9, Stitcher 21/14, Bobcat 22/14. Base weapons, every shot landing, published 11 November 2026. Later patch notes checked up to 2.10.0 list no weapon damage changes.",
+   "sources": [
+    "pro-src-timesaver",
+    "pro-src-ratwatch"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-extended-mag",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "20 rounds is barely one kill",
+   "text": "The Stitcher needs 21 body shots and the Bobcat 22 against a full Medium Shield, but both hold 20 rounds. Fit an extended magazine before taking either into a fight.",
+   "sources": [
+    "pro-src-timesaver"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-swap-dont-reload",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Swap weapons instead of reloading",
+   "text": "Bring two guns that cover different ranges and swap when the first runs dry. Reload only behind cover.",
+   "sources": [
+    "pro-src-coe-pvp",
+    "pro-src-timesaver",
+    "pro-src-mmogah-pvp"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-shotgun-roll",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Shoot, roll, shoot with shotguns",
+   "text": "Shotguns were reported to keep reloading during a dodge roll, so firing, rolling and firing again was a strong indoor pattern. Reported November 2025 and January 2026; test it in the Practice Range first.",
+   "sources": [
+    "pro-src-techtimes",
+    "pro-src-mmogah-pvp"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-shotgun-body",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Aim shotguns at the body",
+   "text": "Shotguns were reported to have no headshot multiplier, so centre mass is the better target. Reported December 2025.",
+   "sources": [
+    "pro-src-mmogah-21"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-third-party",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Join other fights only with a way out",
+   "text": "Players disagree on how fast to arrive. One guide says push at once so nobody can heal. Others say treat gunfire as information and go only with cover, ammo, healing and an exit. Matchmaking also counts third-partying as starting a fight, as of update 1.39.0.",
+   "sources": [
+    "pro-src-mmogah-pvp",
+    "pro-src-lepre-combat",
+    "pro-src-ratwatch"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "pro-after-kill",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Wait five seconds before looting",
+   "text": "After a kill, listen, check the ways in, heal, then loot quickly under cover. Take healing and throwables first. A downed player fires a flare that everyone nearby can see.",
+   "sources": [
+    "pro-src-ggwtb-pvp",
+    "pro-src-noob",
+    "pro-src-rectify"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-downed-bait",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Use a downed player as bait",
+   "text": "Squads often rush a revive and solos often rush loot. Hold an angle on the body rather than running to it. Watch for fake flares.",
+   "sources": [
+    "pro-src-noob",
+    "pro-src-rectify"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-mine-alarm",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Mines are alarms as well as traps",
+   "text": "Put a mine on the chokepoint behind you so you hear anyone flanking. On the stream of 29 January 2026 this comes up at 01:11:52, with a second mine outside the position at 01:12:03.",
+   "sources": [
+    "pro-src-nick0129",
+    "pro-src-mmogah-pvp"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-clear-corners",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Aim into the deep corners and pillars",
+   "text": "When you enter a room, put your crosshair at head height on the far corners and pillars where people hide. Said on the 17 March 2026 stream at 01:50:02.",
+   "sources": [
+    "pro-src-nick0317"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-hold-building",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Do not give up a good building",
+   "text": "If you own the building, make them come to you: stay on your side and block entrances. From the 17 March 2026 stream at 02:16:09 and 01:44:21.",
+   "sources": [
+    "pro-src-nick0317"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-sprinters",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Someone sprinting at you wants to fight",
+   "text": "Read movement before words. A player running straight at you is coming to fight. From the 29 January 2026 stream at 00:32:14.",
+   "sources": [
+    "pro-src-nick0129"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-corner-nade",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Break a corner camper with utility",
+   "text": "Do not walk into a held angle. Use a frag or impact grenade to move them, make them expose themselves, or go another way. Impact grenades go off on contact, so bounce the angle of the corner itself.",
+   "sources": [
+    "pro-src-lepre-combat",
+    "pro-src-mmogah-pro"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-smoke",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Smoke hides you but does not protect you",
+   "text": "A Smoke Grenade lasts about 20 seconds with a 7.5 m radius. Use it to revive, recharge or leave, and move once it lands because bullets still go through.",
+   "sources": [
+    "pro-src-timesaver",
+    "pro-src-mmogah-pvp",
+    "pro-src-lepre-combat"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-hipfire",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Start close fights from the hip",
+   "text": "Fire from the hip and move into aiming while holding the trigger. Waiting about 0.3 seconds for the sights can lose a close fight. January 2026.",
+   "sources": [
+    "pro-src-ggwtb-adv"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-fire-damage",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Do not stack fire on one player",
+   "text": "All fire sources were tested at 5 damage a second for 10 seconds and did not stack. Use one at a time and spread the rest to block doors and paths. Tested February 2026.",
+   "sources": [
+    "pro-src-ezg"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-anvil-vs-auto",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Which gun is best?",
+   "text": "Lists disagree. Anvil is rated top in both recent tier lists, and coe.gg picks Anvil or Tempest. The Tempest is S in one and A in another. Bobcat ranges from S to B, and Stitcher from S to C. On stream on 24 February 2026 (02:06:39) NICKMERCS called the Bobcat the best gun in the game. All agree that you want one ranged gun and one close gun.",
+   "sources": [
+    "pro-src-epic",
+    "pro-src-aru-pvp",
+    "pro-src-coe-pvp",
+    "pro-src-nick0224"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "pro-vary-peek",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Play against the timer, not the player",
+   "text": "Heavy single-shot guns such as the Anvil and Ferro need a gap between shots. Peek for one shot, hide for the gap, and peek again. If they use one, push during that gap.",
+   "sources": [
+    "pro-src-mmogah-pvp",
+    "pro-src-timesaver"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-holster",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Put the gun away to run",
+   "text": "You sprint faster with the weapon holstered; one test put it at about 20%. Holster between areas and draw before you enter one.",
+   "sources": [
+    "pro-src-techtimes",
+    "pro-src-coe-move",
+    "pro-src-noob",
+    "pro-src-rectify"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-stamina-reserve",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Keep stamina for the escape",
+   "text": "Never arrive at a fight empty. Keep enough for two rolls. A sprint roll goes further but costs about twice as much as a walking roll (roughly 4 against 8 per bar, January 2026).",
+   "sources": [
+    "pro-src-techtimes",
+    "pro-src-timesaver",
+    "pro-src-lepre-combat"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-slide-downhill",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Slide downhill",
+   "text": "Sliding downhill keeps your speed and lets stamina recover. On flat ground, holster and run instead.",
+   "sources": [
+    "pro-src-noob",
+    "pro-src-rectify",
+    "pro-src-techtimes"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-scramble",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Use the 2.0 slope and wall moves",
+   "text": "Since 2.0 (8 October 2026), sprinting at a steep slope lets you scramble up it briefly, and Wall Run is a late Mobility skill. Since update 2.2, jumping off a wall run needs you to hold backward.",
+   "sources": [
+    "pro-src-off20",
+    "pro-src-ratwatch",
+    "pro-src-skills"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-steer-roll",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Steer your landing rolls",
+   "text": "Since update 2.10.0 (15 December 2026) the recovery roll after a heavy landing can be steered. Aim it at cover.",
+   "sources": [
+    "pro-src-ratwatch"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-crash-pad",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Crash Pad is now a real escape",
+   "text": "Since 2.9.0 (8 December 2026) it removes all fall damage up to 24 m. Beyond that, normal fall damage applies. Good for leaving a rooftop that someone is pushing.",
+   "sources": [
+    "pro-src-off29"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-snap-hook",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Snap Hook costs more than old videos show",
+   "text": "Update 2.0 cut range from 20 m to 18 m, raised durability use from 2% to 4% per use, and power cost from 50 to 60. Use it for a planned climb or escape, not for general travel.",
+   "sources": [
+    "pro-src-off20"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-adrenaline",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "One Adrenaline Shot at a time",
+   "text": "It fills stamina and lasts 10 seconds. Since update 2.3.0 you can use it at full stamina, but a second one only restarts the timer.",
+   "sources": [
+    "pro-src-timesaver",
+    "pro-src-ratwatch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-crosshair-blocked",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Check that your gun is not hitting the wall",
+   "text": "In third person the camera can see round cover when the barrel cannot. Do not hug walls, and turn on the option that moves the crosshair when your line of fire is blocked.",
+   "sources": [
+    "pro-src-expset",
+    "pro-src-noob"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-listen",
+   "topic": "stealth",
+   "level": "advanced",
+   "title": "Move at the speed your ears need",
+   "text": "Sprinting is loud and hides other sounds. Slow to a walk near likely fights. Footsteps, doors, healing, reloading and recharging can all give a player away.",
+   "sources": [
+    "pro-src-noob",
+    "pro-src-rectify",
+    "pro-src-mmogah-pvp"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-close-doors",
+   "topic": "stealth",
+   "level": "advanced",
+   "title": "Close doors behind you",
+   "text": "A closed door has to be opened, and you hear that a second or two before they reach you.",
+   "sources": [
+    "pro-src-mmogah-pro"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-read-arc-lights",
+   "topic": "stealth",
+   "level": "advanced",
+   "title": "Use ARC lights to find players",
+   "text": "Yellow means a machine is investigating and red means it has a target. If one goes red and it is not looking at you, someone else is there.",
+   "sources": [
+    "pro-src-noob",
+    "pro-src-rectify"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-proximity-chat",
+   "topic": "stealth",
+   "level": "advanced",
+   "title": "Your proximity mic gives you away",
+   "text": "Nearby players outside your party can hear it. Use push-to-talk, with separate buttons for party and proximity chat.",
+   "sources": [
+    "pro-src-lepre-squad",
+    "pro-src-expset",
+    "pro-src-noob"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-bag-noise",
+   "topic": "stealth",
+   "level": "advanced",
+   "title": "Does a full bag make noise?",
+   "text": "One January 2026 guide claims a fuller backpack is louder and suggests stopping at 70-80%. No other source I read says this, and it gives no proof, so treat it as a rumour.",
+   "sources": [
+    "pro-src-ggwtb-adv"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-stun-29",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Damage first, then stun",
+   "text": "Since 2.9.0 (8 December 2026) damaged machines are easier to stun and stuns from different items add up. Shoot first, throw the Showstopper or Hornet Driver next, and have someone ready to fire. Older stun times no longer apply.",
+   "sources": [
+    "pro-src-off29",
+    "pro-src-stun"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-queen-legs",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Break legs on the Queen and Matriarch",
+   "text": "Since 2.9.0 leg damage counts for much more and body shots for less. Put the whole squad on one leg: strip the plate, then hit the yellow joint. Guides from before 8 December 2026 that say to shoot only the body or core are out of date.",
+   "sources": [
+    "pro-src-off29",
+    "pro-src-queen"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-queen-loot",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Loot the legs too",
+   "text": "Since 2.0 the better Queen and Matriarch loot is in the leg pieces, not the armour plates.",
+   "sources": [
+    "pro-src-off20",
+    "pro-src-queen"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-queen-attacks",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Queen: solid cover, away from her feet",
+   "text": "Mortar shells explode about 2 seconds after landing, so leave the markers. Break line of sight when the laser charges; do not try to outrun it. Close range brings a slam or an electric attack.",
+   "sources": [
+    "pro-src-queen"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-matriarch",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Matriarch: hide when she calls for help",
+   "text": "When you hear the summon sound, stop shooting and get behind hard cover. Turn away from flashbangs. Her shield blocks fire from outside, so wait for it to drop or go inside it already healed and reloaded.",
+   "sources": [
+    "pro-src-matri",
+    "pro-src-blox"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-boss-aggro",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "One player holds the boss, one shoots",
+   "text": "On taxi2g's stream of 30 January 2026 (02:42:46), the plan was for the team to hold the boss's attention while one player sits still and deals damage. They also said to plan for 500-600 rounds with someone feeding ammo (02:39:43). Ammo numbers predate the 2.9.0 changes.",
+   "sources": [
+    "pro-src-taxi"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-hydra",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Hydra: get behind it",
+   "text": "Its back has no armour. One or two teammates draw the front guns while another flanks with a high-penetration gun. Since 2.6.0 a Lure Grenade pulls only some of its guns. A fan patch tracker says that since 2.9.0 it cannot see through smoke.",
+   "sources": [
+    "pro-src-hydra",
+    "pro-src-blox",
+    "pro-src-ratwatch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-leaper",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Leaper: fight from a doorway",
+   "text": "It cannot fit through doors. Shoot the eye and leg joints from inside; a broken leg stops the leaps. Fire still helps but was reported as weaker by October 2026.",
+   "sources": [
+    "pro-src-recon",
+    "pro-src-blox"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-bastion",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Bastion and Bombardier: knee, then back",
+   "text": "Break a yellow leg joint to stagger it, move behind, and hit the rear canister and then the core. For the Bombardier, take out the Spotters first to buy time, but they come back.",
+   "sources": [
+    "pro-src-recon",
+    "pro-src-blox"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-rocketeer",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Rocketeer: thrusters from solid cover",
+   "text": "Shoot the exposed tops of the thrusters and move when its lock finishes. A Showstopper or Hornet Driver can stun it.",
+   "sources": [
+    "pro-src-blox",
+    "pro-src-recon"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-flyers",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Wasps and Hornets: shoot the thrusters",
+   "text": "Two broken Wasp thrusters bring it down. On a Hornet the front thrusters are armoured, so get to the side and hit the rear ones.",
+   "sources": [
+    "pro-src-blox",
+    "pro-src-recon"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-snitch",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Snitch: act before the call",
+   "text": "Destroy it or break its line of sight before it finishes calling. Since update 1.42.0 it can bring a Rocketeer.",
+   "sources": [
+    "pro-src-blox",
+    "pro-src-ratwatch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-explosives",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Explosives open armour, bullets finish",
+   "text": "Since 2.0 explosives do over 50% more to ARC armour plates and about 30% less to fragile parts. Use the Hullcracker on plating and switch to a gun once the weak point shows.",
+   "sources": [
+    "pro-src-off20",
+    "pro-src-epic"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-vaporizer",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Vaporizer: break the shield, then hit underneath",
+   "text": "The shield breaks more easily and recovers more slowly since 2.9.0. Use a fast gun on the shield, then shoot the core in the underside. Stay out of the burning trail.",
+   "sources": [
+    "pro-src-off29",
+    "pro-src-blox",
+    "pro-src-recon"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-firefly",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Firefly: now hurts shields fully",
+   "text": "A bug that made its fire do only a third of its damage to shields was fixed in 2.9.0. Shoot the fuel canister, which is now easier to hit, and never fight it at close range.",
+   "sources": [
+    "pro-src-off29",
+    "pro-src-blox"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-arc-weapon",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "Turn ARC on other players",
+   "text": "Shoot a machine or throw a Lure Grenade so it moves onto the squad you are fighting. Make sure your own cover blocks both directions.",
+   "sources": [
+    "pro-src-noob",
+    "pro-src-rectify",
+    "pro-src-lepre-combat"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-hatch-key",
+   "topic": "extraction",
+   "level": "advanced",
+   "title": "Carry a Raider Hatch Key",
+   "text": "Hatches are quiet and open at once, for about 10-15 seconds. Shani sells keys for 9,000 coins, two a day. Hatches are off during Night Raid, Electromagnetic Storm, Hidden Bunker, Locked Gate and ARC Frigate, and Pendola Pass has none.",
+   "sources": [
+    "pro-src-aru-exit",
+    "pro-src-lepre-exit"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-exit-wait",
+   "topic": "extraction",
+   "level": "advanced",
+   "title": "Call the lift, then leave the button",
+   "text": "The alarm tells everyone where you are. Clear flying machines first, call it, and wait behind cover with a view of the approach. Check the console and the corners for mines before you touch it.",
+   "sources": [
+    "pro-src-aru-exit",
+    "pro-src-mmogah-pro"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-exit-time",
+   "topic": "extraction",
+   "level": "advanced",
+   "title": "Leave with 10-20 minutes left",
+   "text": "That is a middle ground between safety and loot. Under 10 minutes, everyone heads for the last open exits. Each exit has its own closing time, so plan a second one.",
+   "sources": [
+    "pro-src-aru-exit",
+    "pro-src-lepre-exit"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-gondola",
+   "topic": "extraction",
+   "level": "advanced",
+   "title": "Pendola Pass uses a gondola",
+   "text": "Call it at a transceiver, then follow the map marker because it does not land where you called it. Each of the three pods holds one player and it leaves about 10 seconds after the first person boards, so a trio should board together. Since 2.1 nobody can be eliminated inside while extracting.",
+   "sources": [
+    "pro-src-lepre-exit",
+    "pro-src-aru-exit",
+    "pro-src-ratwatch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-exit-mode",
+   "topic": "extraction",
+   "level": "advanced",
+   "title": "Set your stop point before you drop",
+   "text": "Decide what you came for. When you have it, go to the exit, and do not take a fight that is not in the way.",
+   "sources": [
+    "pro-src-lepre-combat",
+    "pro-src-ggwtb-route"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-squad-caller",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "One caller, everyone reports",
+   "text": "Before the drop agree on the goal, who makes the calls, where to regroup and when to leave. Anyone can call danger, but one person decides.",
+   "sources": [
+    "pro-src-lepre-squad"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-squad-callout",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "What, where, what to do",
+   "text": "A good callout says what happened, where it is by landmark, and the next action. Do not guess enemy health. Ping as well as speak.",
+   "sources": [
+    "pro-src-lepre-squad"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-squad-door",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "Do not all use the same door",
+   "text": "Stop at cover first, leave someone on the angle behind you, and regroup after every room.",
+   "sources": [
+    "pro-src-lepre-squad"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-squad-loot",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "Two loot, one watches",
+   "text": "After a fight one player holds a high angle while the other two loot, then swap.",
+   "sources": [
+    "pro-src-ggwtb-pvp"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-squad-revive",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "Smoke first, then revive",
+   "text": "Never revive in the open. Smoke the body and use a Defibrillator, which is faster and gives more health. Since 2.6.0 a player revived that way cannot be downed again straight away.",
+   "sources": [
+    "pro-src-mmogah-pvp",
+    "pro-src-gamebrief",
+    "pro-src-gg26",
+    "pro-src-lepre-combat"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-squad-space",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "One takes space, one covers",
+   "text": "The mover calls each enemy while the other holds walls and the back. From the 1 May 2026 stream at 02:21:43 and 02:22:35.",
+   "sources": [
+    "pro-src-nick0501"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-squad-ammo",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "Split ammo types across the trio",
+   "text": "If all three use the same ammo you will fight over it. Mix heavy, medium and light.",
+   "sources": [
+    "pro-src-gamebrief"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-solo-kit",
+   "topic": "solo",
+   "level": "advanced",
+   "title": "Solo: Medium Shield and a flexible gun",
+   "text": "One 2026 guide calls Medium the default for solo play and Heavy better for holding ground. Heavy improved in 2.0 and 2.3.0 (10% slower instead of 15%, and 90 charge), so try both.",
+   "sources": [
+    "pro-src-timesaver",
+    "pro-src-off20"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-solo-six",
+   "topic": "solo",
+   "level": "advanced",
+   "title": "Look behind you every 15-20 seconds",
+   "text": "Players will follow a solo for a long time before shooting.",
+   "sources": [
+    "pro-src-mmogah-pro"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-solo-trust",
+   "topic": "solo",
+   "level": "advanced",
+   "title": "Friendly does not mean safe",
+   "text": "Talk if you like, but keep cover between you and never turn your back.",
+   "sources": [
+    "pro-src-mmogah-pvp"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-solo-pick",
+   "topic": "solo",
+   "level": "advanced",
+   "title": "Do not spend everything on one fight",
+   "text": "Leaving is a skill. If you cannot see the shooter, are outnumbered or have no shield, break off and move.",
+   "sources": [
+    "pro-src-mmogah-pro",
+    "pro-src-lepre-combat",
+    "pro-src-timesaver"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-aggression",
+   "topic": "solo",
+   "level": "advanced",
+   "title": "How you play changes who you meet",
+   "text": "Embark confirmed that matchmaking considers how aggressive you are. As of 1.36.0 it is tracked separately for solo, duo and trio, and 1.39.0 counted only fights you start. One guide notes that no later patch note confirms the 1.39.0 rule as permanent.",
+   "sources": [
+    "pro-src-techradar",
+    "pro-src-ratwatch",
+    "pro-src-timesaver"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-ceasefire",
+   "topic": "solo",
+   "level": "advanced",
+   "title": "Practise machines in Ceasefire",
+   "text": "Since 8 December 2026 there is always one Ceasefire raid where players cannot hurt each other. Machines are tougher there. It is the cheapest place to learn boss fights.",
+   "sources": [
+    "pro-src-off29"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-skill-pvp",
+   "topic": "skills",
+   "level": "advanced",
+   "title": "PvP skill split after 2.0",
+   "text": "A published PvP build uses Mobility 34, Conditioning 22, Survival 20. Many older builds are out of date because 2.0 reworked the tree: middle nodes are now a choice, and end nodes let you take two of three.",
+   "sources": [
+    "pro-src-aoeah",
+    "pro-src-off20"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-skill-first",
+   "topic": "skills",
+   "level": "advanced",
+   "title": "Take stamina first",
+   "text": "On 2 March 2026 (00:26:43) NICKMERCS put early points into cheaper movement, then the skill that makes shields slow you less. In the current tree those match Marathon Runner and Used To The Weight.",
+   "sources": [
+    "pro-src-nick0302",
+    "pro-src-timesaver",
+    "pro-src-skills"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-skill-reset",
+   "topic": "skills",
+   "level": "advanced",
+   "title": "Resetting costs coins",
+   "text": "A reset costs 2,000 coins per point spent, according to the wiki, so plan the late nodes at 30 and 40 points before you spend.",
+   "sources": [
+    "pro-src-skills"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-set-fov",
+   "topic": "settings",
+   "level": "advanced",
+   "title": "Field of view 80",
+   "text": "Both settings guides agree. Drop to 75 if targets are hard to pick out.",
+   "sources": [
+    "pro-src-expset",
+    "pro-src-arcstatus"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-set-audio",
+   "topic": "settings",
+   "level": "advanced",
+   "title": "Night Mode on, music down",
+   "text": "Night Mode raises quiet sounds against loud ones. Use the headphone output with a headset and keep effects volume high.",
+   "sources": [
+    "pro-src-expset"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-set-video",
+   "topic": "settings",
+   "level": "advanced",
+   "title": "Clear picture over pretty picture",
+   "text": "Motion blur off, VSync off with a frame cap, shadows and post-processing low, view distance high, and global illumination set to Static.",
+   "sources": [
+    "pro-src-expset",
+    "pro-src-arcstatus"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-set-foliage",
+   "topic": "settings",
+   "level": "advanced",
+   "title": "Foliage low or medium?",
+   "text": "One guide says Low because it removes bushes that block your view. The other says Medium as a balance. Low is the competitive choice if you can live with the look.",
+   "sources": [
+    "pro-src-arcstatus",
+    "pro-src-expset"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "pro-set-framegen",
+   "topic": "settings",
+   "level": "advanced",
+   "title": "Frame generation",
+   "text": "Guides disagree. One turns it on for a big frame-rate gain. The other says leave it off with mouse and keyboard and never use it to rescue a low frame rate.",
+   "sources": [
+    "pro-src-arcstatus",
+    "pro-src-expset"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "pro-set-aa",
+   "topic": "settings",
+   "level": "advanced",
+   "title": "Aim assist on controller",
+   "text": "Guides disagree. One says On; the other says Low or Off with a linear curve because it pulls to the chest. Start with it on.",
+   "sources": [
+    "pro-src-expset",
+    "pro-src-arcstatus"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "pro-set-binds",
+   "topic": "settings",
+   "level": "advanced",
+   "title": "Keep your thumbs and fingers in place",
+   "text": "Put roll, crouch and shoulder swap where you can press them without stopping. On controller, NICKMERCS uses back paddles for jump and for slide and roll (2 March 2026 stream, 00:36:29).",
+   "sources": [
+    "pro-src-nick0302",
+    "pro-src-expset",
+    "pro-src-ggwtb-pvp"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-set-crosshair",
+   "topic": "settings",
+   "level": "advanced",
+   "title": "Turn on the honest crosshair",
+   "text": "Use a bright colour with a dark outline, and switch on reload progress and damage direction.",
+   "sources": [
+    "pro-src-expset"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-quick-slots",
+   "topic": "looting",
+   "level": "advanced",
+   "title": "Same quick slots every raid",
+   "text": "For example: 1 emergency stim, 2 smoke, 3 grenade or Defibrillator, 4 onward heals. You should not have to look.",
+   "sources": [
+    "pro-src-ggwtb-pvp"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-recycle",
+   "topic": "economy",
+   "level": "advanced",
+   "title": "Recycle worn guns, do not sell them",
+   "text": "Low-durability gear sells for almost nothing but was reported to recycle for full materials. November 2025; check one item first.",
+   "sources": [
+    "pro-src-mmogah-pro"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-energy-limits",
+   "topic": "economy",
+   "level": "advanced",
+   "title": "Buy boss ammo the day before",
+   "text": "Since 2.0 Launcher Ammo and Energy Clips have a daily purchase limit.",
+   "sources": [
+    "pro-src-ratwatch",
+    "pro-src-gamebrief",
+    "pro-src-hydra"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-route-late",
+   "topic": "maps",
+   "level": "advanced",
+   "title": "Rush only if you spawned close",
+   "text": "For hot rooms, go straight there only from a near spawn. Otherwise start on the edge and arrive after the first fight.",
+   "sources": [
+    "pro-src-ggwtb-route",
+    "pro-src-techtimes"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pro-route-1",
+   "topic": "maps",
+   "level": "advanced",
+   "title": "Solo loot route: Dam Battlegrounds",
+   "text": "Electric Tower, Water Towers, Formai, Wreckage, Raider Camp, Floodgates, Pipeline Tower, Power Rod Room. Leave by Red Lakes Hatch. Written for the May 2026 version, so check spots and hatches before relying on it.",
+   "sources": [
+    "pro-src-ggwtb-route"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-route-2",
+   "topic": "maps",
+   "level": "advanced",
+   "title": "Solo loot route: Buried City",
+   "text": "Plaza Rosa Pharmacy, Cross-Street Building, Santa Maria Houses, Red Tower, second Pharmacy, Space Travel floors 5-6, Research, Parking Garage, Hospital roof. Leave by the hatch. Written for the May 2026 version, so check spots and hatches before relying on it.",
+   "sources": [
+    "pro-src-ggwtb-route"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-route-3",
+   "topic": "maps",
+   "level": "advanced",
+   "title": "Solo loot route: Spaceport",
+   "text": "Outer weapon case, breach room near Fuel Lines, Fuel Lines, Departure staff room, Arrival, Medical Wing, North Trench Tower, Rocket Assembly. Leave by East Trench Hatch. Written for the May 2026 version, so check spots and hatches before relying on it.",
+   "sources": [
+    "pro-src-ggwtb-route"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-route-4",
+   "topic": "maps",
+   "level": "advanced",
+   "title": "Solo loot route: The Blue Gate",
+   "text": "Security Wing if you spawned close, Red Room battery puzzle, Maintenance connector and side room, Supply Call Station, Maintenance Wing, Warehouse, Highway Collapse. Leave by Reinforced Hatch. Written for the May 2026 version, so check spots and hatches before relying on it.",
+   "sources": [
+    "pro-src-ggwtb-route"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pro-route-5",
+   "topic": "maps",
+   "level": "advanced",
+   "title": "Solo loot route: Riven Tides",
+   "text": "Customs House, Transfer Depot, Stacking Yard, Upper Stacking Yard, Wave Breaker, Beach lockers, Tennis Court. Leave by Hilltop Hatch. Written for the May 2026 version, so check spots and hatches before relying on it. Update 2.9.0 added loot to the harbour and hotel and removed Shredders and Sentinels.",
+   "sources": [
+    "pro-src-ggwtb-route",
+    "pro-src-off29"
+   ],
+   "checked": "single-source"
+  }
+ ],
+ "loadouts": [
+  {
+   "id": "pro-load-budget-pvp",
+   "name": "Budget PvP",
+   "purpose": "Cheap practice for fights",
+   "items": [
+    "Stitcher",
+    "Anvil, or Bantam if you have no Anvil blueprint",
+    "Tactical Mk. 2 augment",
+    "Medium Shield",
+    "Smoke Grenade"
+   ],
+   "notes": "Add an extended magazine to the Stitcher. Smoke is my addition, from the general advice to carry one every raid. Published for 2.3.0.",
+   "sources": [
+    "pro-src-aru-pvp",
+    "pro-src-timesaver",
+    "pro-src-ggwtb-pvp"
+   ]
+  },
+  {
+   "id": "pro-load-cheap-range",
+   "name": "Ferro and Stitcher",
+   "purpose": "Cheapest pair that covers both ranges",
+   "items": [
+    "Ferro",
+    "Stitcher",
+    "Light or Medium Shield"
+   ],
+   "notes": "Open with the Ferro, then swap. The Ferro costs 5 Metal Parts and 2 Rubber Parts.",
+   "sources": [
+    "pro-src-epic",
+    "pro-src-aru-pvp"
+   ]
+  },
+  {
+   "id": "pro-load-close-long",
+   "name": "Renegade and Vulcano",
+   "purpose": "Mid-range opener with a strong indoor finish",
+   "items": [
+    "Renegade",
+    "Vulcano",
+    "Medium Shield"
+   ],
+   "notes": "The Vulcano needs frequent repairs, as noted on stream on 17 March 2026 at 02:46:44. The shield is my suggestion.",
+   "sources": [
+    "pro-src-aru-pvp",
+    "pro-src-nick0317"
+   ]
+  },
+  {
+   "id": "pro-load-trio-anchor",
+   "name": "Trio: Anchor",
+   "purpose": "Goes in first",
+   "items": [
+    "Combat Mk. 3 (Aggressive)",
+    "Heavy Shield",
+    "Bettina",
+    "Anvil"
+   ],
+   "notes": "Both guns use heavy ammo. Take Used To The Weight.",
+   "sources": [
+    "pro-src-gamebrief"
+   ]
+  },
+  {
+   "id": "pro-load-trio-medic",
+   "name": "Trio: Medic",
+   "purpose": "Stays behind the anchor and revives",
+   "items": [
+    "Tactical Mk. 3 (Revival)",
+    "Light Shield",
+    "Renegade",
+    "Venator"
+   ],
+   "notes": "The augment has a built-in defibrillator and takes only a Light Shield.",
+   "sources": [
+    "pro-src-gamebrief"
+   ]
+  },
+  {
+   "id": "pro-load-trio-looter",
+   "name": "Trio: Looter",
+   "purpose": "Carries the valuables",
+   "items": [
+    "Looting Mk. 3 (Survivor)",
+    "Light or Medium Shield",
+    "Ferro",
+    "Hairpin"
+   ],
+   "notes": "The best loot goes in this player's Safe Pocket. Keep the guns cheap.",
+   "sources": [
+    "pro-src-gamebrief"
+   ]
+  },
+  {
+   "id": "pro-load-boss",
+   "name": "Boss hunt",
+   "purpose": "Queen and Matriarch",
+   "items": [
+    "Hullcracker for armour",
+    "Jupiter or Equalizer",
+    "Heavy Shield",
+    "5-10 Shield Rechargers",
+    "5-10 Herbal Bandages",
+    "3 Defibrillators",
+    "Showstopper",
+    "Raider Hatch Key"
+   ],
+   "notes": "Buy Launcher Ammo and Energy Clips the day before. Aim for the legs since 2.9.0.",
+   "sources": [
+    "pro-src-matri",
+    "pro-src-gamebrief",
+    "pro-src-stun",
+    "pro-src-queen"
+   ]
+  },
+  {
+   "id": "pro-load-hydra",
+   "name": "Frigate and Hydra",
+   "purpose": "ARC Frigate condition",
+   "items": [
+    "Hullcracker or Equalizer",
+    "Bettina or Anvil",
+    "Medium or Heavy Shield",
+    "Photoelectric Cloak",
+    "Barricade Kit",
+    "Herbal or Sterile Bandages",
+    "Shield Rechargers",
+    "Energy Clips"
+   ],
+   "notes": "Free kits are not allowed. Needs three players for several steps.",
+   "sources": [
+    "pro-src-hydra"
+   ]
+  }
+ ]
+}

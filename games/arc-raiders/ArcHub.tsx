@@ -1,0 +1,520 @@
+import { useMemo, useState } from 'react';
+import {
+  ARC_KINDS,
+  ARC_TOPICS,
+  searchArc,
+  type ArcEntry,
+  type ArcGuide,
+  type ArcHit,
+  type ArcKind,
+  type ArcLevel,
+  type ArcLiveState,
+  type ArcLoadout,
+  type ArcTip,
+  type ArcTopic,
+} from '../../shared/arcRaiders';
+import { AiChatPanel } from '../../src/components/AiChat';
+import { useArcLive, useSettings } from '../../src/hooks/useLive';
+import { Card, CheckedTag, comparedToAverage, EntryName, Sources, TooHigh, WeaponBars } from './arcShared';
+import { arcContent, arcEntry, ARC_RULES_URL } from './content';
+import './arc.css';
+
+/** ARC Raiders section of the game page: guides to follow, a searchable encyclopedia, tips, and the screen reader. */
+
+type Tab = 'start' | 'browse' | 'tips' | 'loadouts' | 'ask' | 'options';
+
+const KINDS = (Object.keys(ARC_KINDS) as ArcKind[]).filter((k) => arcContent.entries.some((e) => e.kind === k));
+const TABS: [Tab, string][] = [
+  ['start', 'Start here'],
+  ...(KINDS.length ? [['browse', 'Look up'] as [Tab, string]] : []),
+  ['tips', 'Tips'],
+  ...(arcContent.loadouts.length ? [['loadouts', 'Loadouts'] as [Tab, string]] : []),
+  ['ask', 'Ask AI'],
+  ['options', 'Options'],
+];
+
+export function ArcHub() {
+  const [tab, setTab] = useState<Tab>('start');
+  const [query, setQuery] = useState('');
+  const [open, setOpen] = useState<string | null>(null);
+  const live = useArcLive();
+  const level = useSettings()?.arc.level ?? null;
+  const entry = open ? arcEntry(open) : null;
+
+  return (
+    <div className="arc">
+      <div className="arc-top">
+        <div className="segmented">
+          {TABS.map(([id, label]) => (
+            <button
+              key={id}
+              aria-pressed={tab === id && !query}
+              onClick={() => {
+                setTab(id);
+                setQuery('');
+                setOpen(null);
+              }}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+        <input
+          type="search"
+          value={query}
+          onChange={(e) => {
+            setQuery(e.target.value);
+            setOpen(null);
+          }}
+          placeholder="Search guns, enemies, items, tips…"
+          aria-label="Search the ARC Raiders guide"
+        />
+      </div>
+
+      {entry ? (
+        <EntryPage entry={entry} level={level} onBack={() => setOpen(null)} />
+      ) : query.trim() ? (
+        <Results query={query} level={level} onOpen={setOpen} />
+      ) : tab === 'start' ? (
+        <StartTab live={live} onOpen={setOpen} onOptions={() => setTab('options')} />
+      ) : tab === 'browse' ? (
+        <BrowseTab level={level} onOpen={setOpen} />
+      ) : tab === 'tips' ? (
+        <TipsTab />
+      ) : tab === 'loadouts' ? (
+        <div className="arc-grid">
+          {arcContent.loadouts.map((l) => (
+            <LoadoutTile key={l.id} loadout={l} />
+          ))}
+        </div>
+      ) : tab === 'ask' ? (
+        <AiChatPanel page="ARC Raiders" />
+      ) : (
+        <OptionsTab live={live} />
+      )}
+
+      <div className="muted" style={{ fontSize: 12 }}>
+        {arcContent.gameVersion ? `Checked against ${arcContent.gameVersion}` : 'Written from the sources on each card'}
+        {arcContent.checkedOn ? ` on ${arcContent.checkedOn}` : ''}. The game changes often, so trust the game over this page.
+      </div>
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------------------------------------
+// Start here
+
+const DONE_KEY = 'sc.arc.steps';
+
+function readDone(): string[] {
+  try {
+    const v: unknown = JSON.parse(localStorage.getItem(DONE_KEY) ?? '[]');
+    return Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+function StartTab({ live, onOpen, onOptions }: { live: ArcLiveState | null; onOpen: (id: string) => void; onOptions: () => void }) {
+  const [done, setDone] = useState(readDone);
+  const [advanced, setAdvanced] = useState(false);
+  const toggle = (key: string) => {
+    const next = done.includes(key) ? done.filter((k) => k !== key) : [...done, key];
+    setDone(next);
+    localStorage.setItem(DONE_KEY, JSON.stringify(next));
+  };
+  const seen = live?.seen ? arcEntry(live.seen.id) : null;
+  const patch = arcContent.patches[0];
+  const guides = arcContent.guides.filter((g) => (g.level === 'advanced') === advanced);
+  const hasAdvanced = arcContent.guides.some((g) => g.level === 'advanced');
+
+  return (
+    <>
+      {live?.mode === 'off' && (
+        <Card title="Have ShotCaller explain what you look at">
+          <p>Look at a gun in game and the overlay says “Assault rifle” in place of its model name, and how it compares with the average.</p>
+          <div>
+            <button className="btn primary" onClick={onOptions}>
+              Read the rules and turn it on
+            </button>
+          </div>
+        </Card>
+      )}
+      {seen && live?.seen && (
+        <Card title="Last thing you looked at">
+          <button className="tile arc-tile" onClick={() => onOpen(seen.id)}>
+            <EntryName entry={seen} tier={live.seen.tier} size={16} />
+          </button>
+        </Card>
+      )}
+      {hasAdvanced && (
+        <div className="segmented" style={{ justifySelf: 'start' }}>
+          <button aria-pressed={!advanced} onClick={() => setAdvanced(false)}>
+            New to the game
+          </button>
+          <button aria-pressed={advanced} onClick={() => setAdvanced(true)}>
+            Getting better
+          </button>
+        </div>
+      )}
+      {guides.map((g) => (
+        <GuideCard key={g.id} guide={g} done={done} onToggle={toggle} />
+      ))}
+      {patch && (
+        <Card title={`What’s new: ${patch.title ?? patch.version}`} right={<span className="muted">{patch.date}</span>}>
+          <ul className="arc-list">
+            {patch.changes.map((c) => (
+              <li key={c}>{c}</li>
+            ))}
+          </ul>
+          <Sources ids={patch.sources} />
+        </Card>
+      )}
+    </>
+  );
+}
+
+function GuideCard({ guide, done, onToggle }: { guide: ArcGuide; done?: string[]; onToggle?: (key: string) => void }) {
+  const key = (i: number) => `${guide.id}:${i}`;
+  const count = done ? guide.steps.filter((_, i) => done.includes(key(i))).length : 0;
+  return (
+    <Card
+      title={guide.title}
+      right={
+        done && (
+          <span className="muted" style={{ fontSize: 12 }}>
+            {count} of {guide.steps.length} done
+          </span>
+        )
+      }
+    >
+      <p className="muted">{guide.summary}</p>
+      {guide.steps.map((s, i) => {
+        const isDone = !!done?.includes(key(i));
+        return (
+          <label key={s.title} className={`arc-step${isDone ? ' done' : ''}`}>
+            {onToggle ? <input type="checkbox" checked={isDone} onChange={() => onToggle(key(i))} /> : <b>{i + 1}</b>}
+            <span>
+              <b>{s.title}</b>
+              <span className="muted" style={{ display: 'block' }}>
+                {s.text}
+              </span>
+            </span>
+          </label>
+        );
+      })}
+      <Sources ids={guide.sources} />
+    </Card>
+  );
+}
+
+// ---------------------------------------------------------------------------------------------
+// Look up
+
+function EntryTile({ entry, level, onOpen }: { entry: ArcEntry; level: number | null; onOpen: (id: string) => void }) {
+  return (
+    <button className="tile arc-tile" onClick={() => onOpen(entry.id)}>
+      <EntryName entry={entry} />
+      <TooHigh entry={entry} level={level} />
+      <span className="muted" style={{ fontSize: 12.5, lineHeight: 1.4 }}>
+        {entry.plainUse?.[0] ?? entry.summary}
+      </span>
+    </button>
+  );
+}
+
+function BrowseTab({ level, onOpen }: { level: number | null; onOpen: (id: string) => void }) {
+  const [kind, setKind] = useState<ArcKind>(KINDS[0]);
+  const [group, setGroup] = useState('');
+  const list = arcContent.entries.filter((e) => e.kind === kind);
+  const groupOf = (e: ArcEntry) => (kind === 'weapon' ? e.plainType : e.group) ?? '';
+  const groups = [...new Set(list.map(groupOf).filter(Boolean))].sort();
+  return (
+    <>
+      <div className="arc-top">
+        <div className="segmented" style={{ flexWrap: 'wrap' }}>
+          {KINDS.map((k) => (
+            <button
+              key={k}
+              aria-pressed={kind === k}
+              onClick={() => {
+                setKind(k);
+                setGroup('');
+              }}
+            >
+              {ARC_KINDS[k]}
+            </button>
+          ))}
+        </div>
+        {groups.length > 1 && (
+          <select value={group} onChange={(e) => setGroup(e.target.value)} aria-label="Type">
+            <option value="">All types</option>
+            {groups.map((g) => (
+              <option key={g}>{g}</option>
+            ))}
+          </select>
+        )}
+      </div>
+      <div className="arc-grid">
+        {list
+          .filter((e) => !group || groupOf(e) === group)
+          .map((e) => (
+            <EntryTile key={e.id} entry={e} level={level} onOpen={onOpen} />
+          ))}
+      </div>
+    </>
+  );
+}
+
+function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | null; onBack: () => void }) {
+  const compared = comparedToAverage(entry);
+  return (
+    <Card
+      right={
+        <button className="btn" onClick={onBack}>
+          Back
+        </button>
+      }
+    >
+      <EntryName entry={entry} size={22} />
+      <TooHigh entry={entry} level={level} />
+      {!!entry.plainUse?.length && (
+        <ul className="arc-list">
+          {entry.plainUse.map((t) => (
+            <li key={t}>{t}</li>
+          ))}
+        </ul>
+      )}
+      <p>{entry.summary}</p>
+      {compared && (
+        <>
+          <p>
+            <b>{compared}</b>
+          </p>
+          <WeaponBars entry={entry} />
+          <p className="muted" style={{ fontSize: 12 }}>
+            The white line is the average of every weapon, at its first tier.
+          </p>
+        </>
+      )}
+      {entry.rank && (
+        <div style={{ display: 'grid', gap: 4 }}>
+          <span>
+            Ranked <b>{entry.rank.tier}</b> by players
+          </span>
+          <Sources ids={entry.rank.sources} />
+        </div>
+      )}
+      {!!entry.facts?.length && (
+        <dl className="arc-facts">
+          {entry.facts.map((f) => (
+            <div key={f.label}>
+              <dt>{f.label}</dt>
+              <dd>{f.value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+      {!!entry.tips?.length && (
+        <ul className="arc-list">
+          {entry.tips.map((t) => (
+            <li key={t}>{t}</li>
+          ))}
+        </ul>
+      )}
+      <Sources ids={entry.sources} />
+    </Card>
+  );
+}
+
+// ---------------------------------------------------------------------------------------------
+// Tips, loadouts, search results
+
+function TipTile({ tip }: { tip: ArcTip }) {
+  return (
+    <div className="tile arc-tile">
+      <b style={{ fontSize: 14 }}>{tip.title}</b>
+      <span style={{ fontSize: 13, lineHeight: 1.45 }}>{tip.text}</span>
+      <span style={{ display: 'flex', gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
+        <span className="muted" style={{ fontSize: 12 }}>
+          {ARC_TOPICS[tip.topic]}
+        </span>
+        <CheckedTag checked={tip.checked} />
+      </span>
+      <Sources ids={tip.sources} />
+    </div>
+  );
+}
+
+function LoadoutTile({ loadout }: { loadout: ArcLoadout }) {
+  return (
+    <div className="tile arc-tile">
+      <b style={{ fontSize: 14 }}>{loadout.name}</b>
+      <span className="muted" style={{ fontSize: 13 }}>
+        {loadout.purpose}
+      </span>
+      <ul className="arc-list">
+        {loadout.items.map((i) => (
+          <li key={i}>{i}</li>
+        ))}
+      </ul>
+      {loadout.notes && <span style={{ fontSize: 13 }}>{loadout.notes}</span>}
+      <Sources ids={loadout.sources} />
+    </div>
+  );
+}
+
+function TipsTab() {
+  const [topic, setTopic] = useState<ArcTopic | ''>('');
+  const [level, setLevel] = useState<ArcLevel | ''>('');
+  const topics = (Object.keys(ARC_TOPICS) as ArcTopic[]).filter((t) => arcContent.tips.some((x) => x.topic === t));
+  const list = arcContent.tips.filter((t) => (!topic || t.topic === topic) && (!level || t.level === level));
+  return (
+    <>
+      <div className="arc-top">
+        <select value={topic} onChange={(e) => setTopic(e.target.value as ArcTopic | '')} aria-label="Topic">
+          <option value="">All topics</option>
+          {topics.map((t) => (
+            <option key={t} value={t}>
+              {ARC_TOPICS[t]}
+            </option>
+          ))}
+        </select>
+        {arcContent.tips.some((t) => t.level === 'advanced') && (
+          <div className="segmented">
+            {(
+              [
+                ['', 'All'],
+                ['beginner', 'Beginner'],
+                ['advanced', 'Advanced'],
+              ] as [ArcLevel | '', string][]
+            ).map(([id, label]) => (
+              <button key={label} aria-pressed={level === id} onClick={() => setLevel(id)}>
+                {label}
+              </button>
+            ))}
+          </div>
+        )}
+        <span className="muted" style={{ fontSize: 12 }}>
+          {list.length} tips
+        </span>
+      </div>
+      {list.length ? (
+        <div className="arc-grid">
+          {list.map((t) => (
+            <TipTile key={t.id} tip={t} />
+          ))}
+        </div>
+      ) : (
+        <div className="card muted">No tips for that yet.</div>
+      )}
+    </>
+  );
+}
+
+function Results({ query, level, onOpen }: { query: string; level: number | null; onOpen: (id: string) => void }) {
+  const hits = useMemo(() => searchArc(arcContent, query), [query]);
+  if (!hits.length) return <div className="card muted">Nothing in the guide matches “{query.trim()}”.</div>;
+  const tile = (h: ArcHit) => {
+    switch (h.type) {
+      case 'entry':
+        return <EntryTile key={h.item.id} entry={h.item} level={level} onOpen={onOpen} />;
+      case 'tip':
+        return <TipTile key={h.item.id} tip={h.item} />;
+      case 'loadout':
+        return <LoadoutTile key={h.item.id} loadout={h.item} />;
+      case 'guide':
+        return <GuideCard key={h.item.id} guide={h.item} />;
+      case 'term':
+        return (
+          <div key={h.item.term} className="tile arc-tile">
+            <b>{h.item.term}</b>
+            <span style={{ fontSize: 13 }}>{h.item.meaning}</span>
+            <Sources ids={h.item.sources} />
+          </div>
+        );
+    }
+  };
+  return <div className="arc-grid">{hits.map(tile)}</div>;
+}
+
+// ---------------------------------------------------------------------------------------------
+// Options
+
+const MODE_TEXT: Record<ArcLiveState['mode'], string> = {
+  off: 'Off',
+  'no-game': 'Waiting for ARC Raiders to start',
+  'not-front': 'Waiting for ARC Raiders to be in front',
+  watching: 'Reading the screen',
+  'no-text': 'Can’t read the screen on this PC',
+};
+
+function OptionsTab({ live }: { live: ArcLiveState | null }) {
+  const arc = useSettings()?.arc;
+  if (!arc) return <div className="card muted">Loading…</div>;
+  const set = (patch: Partial<typeof arc>) => void window.shotcaller.updateSettings({ arc: patch });
+  return (
+    <>
+      <Card title="Explain what I’m looking at">
+        <p>
+          ShotCaller takes a screenshot about once a second while ARC Raiders is in front, reads the names on it on this PC, and shows the
+          plain-words card in the overlay. It never touches the game’s memory, files or logs, and never presses anything.
+        </p>
+        <p>
+          <b>What the rules say:</b> Embark allows overlays and game assistants “only if they do not interfere with gameplay or offer an unfair
+          advantage”. It hasn’t approved ShotCaller, and it says to leave a program off if you’re not sure. Bans can cover every Embark game.
+        </p>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <button className="btn" onClick={() => void window.shotcaller.openExternal(ARC_RULES_URL)}>
+            Embark’s rules
+          </button>
+          <button className={`btn${arc.screenReader ? '' : ' primary'}`} onClick={() => set({ screenReader: !arc.screenReader })}>
+            {arc.screenReader ? 'Turn off the screen reader' : 'I understand, turn it on'}
+          </button>
+        </div>
+        <p className="muted">
+          {live ? MODE_TEXT[live.mode] : ''}
+          {live?.mode === 'watching' && live.readMs !== null ? ` · last read took ${live.readMs} ms` : ''}
+        </p>
+        <p className="muted">Needs Windows, and ARC Raiders set to borderless or windowed.</p>
+      </Card>
+
+      <Card title="Your level">
+        <label style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
+          <input
+            inputMode="numeric"
+            style={{ width: 80 }}
+            defaultValue={arc.level ?? ''}
+            placeholder="Level"
+            aria-label="Your level"
+            onBlur={(e) => {
+              const n = Number(e.target.value);
+              set({ level: e.target.value.trim() && Number.isInteger(n) && n > 0 ? n : null });
+            }}
+          />
+          <span className="muted" style={{ fontSize: 13 }}>
+            Marks things you can’t use yet, and Ask AI takes it into account.
+          </span>
+        </label>
+      </Card>
+
+      {arc.screenReader && (
+        <Card title="Check the reader">
+          <p className="muted">
+            The words it read last. If a gun’s name is here but no card showed up, the name isn’t in the guide or was misread.
+          </p>
+          <p>{live?.lines.length ? live.lines.join(' · ') : 'Nothing read yet.'}</p>
+          <label style={{ display: 'flex', gap: 10, alignItems: 'center', fontSize: 13.5 }}>
+            <input type="checkbox" checked={arc.recorder} onChange={(e) => set({ recorder: e.target.checked })} />
+            Save a picture every 10 seconds to help improve the reader (stays on this PC, 200 at most, {live?.shots ?? 0} saved)
+          </label>
+          <div>
+            <button className="btn" onClick={() => void window.shotcaller.openArcShots()}>
+              Open the pictures folder
+            </button>
+          </div>
+        </Card>
+      )}
+    </>
+  );
+}
