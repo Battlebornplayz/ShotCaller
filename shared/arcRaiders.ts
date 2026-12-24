@@ -101,6 +101,14 @@ export interface ArcUnlock {
   sources: string[];
 }
 
+/** Something a trader sells, and the player level it opens at (0: from the start). */
+export interface ArcShopItem {
+  trader: string;
+  level: number;
+  /** With its tier, as the shop writes it: "Osprey I". */
+  item: string;
+}
+
 export interface ArcSource {
   id: string;
   title: string;
@@ -157,8 +165,6 @@ export interface ArcEntry {
   stats?: Record<string, number>;
   /** A dated community tier list's verdict. */
   rank?: { tier: string; sources: string[] };
-  /** Player level it needs. */
-  level?: number;
   tips?: string[];
   sources: string[];
 }
@@ -249,6 +255,7 @@ export function applyVerdicts(c: ArcContent, verdicts: ArcVerdict[]): ArcContent
         ...e,
         summary: drop.has('summary') ? '' : e.summary,
         plainUse: drop.has('plainUse') ? undefined : e.plainUse,
+        tips: drop.has('tips') ? undefined : e.tips,
         rank: drop.has('rank') ? undefined : e.rank,
         facts: e.facts?.filter((f) => !drop.has(f.label)),
         stats: e.stats && Object.fromEntries(Object.entries(e.stats).filter(([k]) => !drop.has(k))),
@@ -257,15 +264,38 @@ export function applyVerdicts(c: ArcContent, verdicts: ArcVerdict[]): ArcContent
   };
 }
 
-export type ArcStatus = ArcChecked | 'unverified' | 'unchecked';
+export type ArcStatus = ArcChecked | 'partly' | 'unverified' | 'unchecked';
+
+const settled = (v: ArcVerdict | undefined): ArcStatus | null => (v && v.verdict !== 'wrong' && v.verdict !== 'outdated' ? v.verdict : null);
+
+/** How sure the guide is of one fact, by its label. */
+export const fieldStatus = (verdicts: ArcVerdict[], field: string): ArcStatus =>
+  settled(verdicts.find((v) => v.field === field)) ?? 'unchecked';
+
+/** Facts that are our own advice, so there is nothing to look up. */
+export const OUR_ADVICE = ['Keep or recycle', 'Why'];
+
+/** What an entry shows that can be checked. */
+export const entryFields = (e: ArcEntry): string[] => [
+  ...(e.summary ? ['summary'] : []),
+  ...(e.plainUse?.length ? ['plainUse'] : []),
+  ...(e.tips?.length ? ['tips'] : []),
+  ...(e.facts ?? []).map((f) => f.label).filter((l) => !OUR_ADVICE.includes(l)),
+  ...Object.keys(e.stats ?? {}),
+];
 
 /**
- * How sure the guide is of something. Only the fact-check can call it confirmed; the researcher's own warnings
- * still show before it has been checked.
+ * How sure the guide is of a whole tip or entry, from the verdicts about it. Only the fact-check can call something
+ * confirmed; the researcher's own warnings still show before it has been checked. An entry checked fact by fact is
+ * confirmed once every one of its `fields` is.
  */
-export function arcStatus(verdicts: ArcVerdict[], id: string, own?: ArcChecked): ArcStatus {
-  const v = verdicts.find((x) => x.id === id && x.field === null)?.verdict;
-  if (v && v !== 'wrong' && v !== 'outdated') return v;
+export function arcStatus(verdicts: ArcVerdict[], own?: ArcChecked, fields: string[] = []): ArcStatus {
+  const whole = settled(verdicts.find((v) => v.field === null));
+  if (whole) return whole;
+  const each = fields.map((f) => fieldStatus(verdicts, f));
+  if (each.length && each.every((s) => s === each[0])) return each[0];
+  if (each.includes('confirmed')) return 'partly';
+  if (each.some((s) => s !== 'unchecked')) return each.find((s) => s !== 'unchecked')!;
   return own && own !== 'confirmed' ? own : 'unchecked';
 }
 
@@ -439,6 +469,24 @@ const RANK_WORDS: Record<string, string> = { S: 'One of the best guns', A: 'A ve
 /** The community tier list's letter in plain words. */
 export const rankWords = (e: ArcEntry): string | null => (e.rank ? (RANK_WORDS[e.rank.tier.toUpperCase()] ?? null) : null);
 
+/** Where a trader sells this, lowest level first. "Osprey I" in the shop is the guide's "Osprey". */
+export function shopFor(shop: ArcShopItem[], e: Pick<ArcEntry, 'name'>): ArcShopItem[] {
+  const name = e.name.toLowerCase();
+  return shop
+    .filter((s) => {
+      const item = s.item.toLowerCase();
+      return item === name || item.replace(/ (i|ii|iii|iv|v)$/, '') === name;
+    })
+    .sort((a, b) => a.level - b.level);
+}
+
+/** What the player's level has opened so far, and the next level that opens something. */
+export function unlocksAt(unlocks: ArcUnlock[], level: number): { open: ArcUnlock[]; next: ArcUnlock[] } {
+  const later = unlocks.filter((u) => u.level > level);
+  const nextLevel = Math.min(...later.map((u) => u.level));
+  return { open: unlocks.filter((u) => u.level <= level), next: later.filter((u) => u.level === nextLevel) };
+}
+
 // ---------------------------------------------------------------------------------------------
 // Matching text read off the screen
 
@@ -506,7 +554,7 @@ export interface ArcSettings {
   screenReader: boolean;
   /** Save a picture now and then, so the reader can be checked against the real game. Stays on this PC. */
   recorder: boolean;
-  /** Your level, typed in: used to flag things you can't use yet. */
+  /** Your level, typed in: used to show what traders sell you and what opens next. */
   level: number | null;
 }
 

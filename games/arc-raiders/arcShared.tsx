@@ -1,26 +1,40 @@
 import type { ReactNode } from 'react';
-import { compareSentence, compareWeapon, type ArcChecked, type ArcEntry, type ArcStatus } from '../../shared/arcRaiders';
-import { arcContent, arcSources, statusOf, verdictFor } from './content';
+import { compareSentence, compareWeapon, OUR_ADVICE, shopFor, type ArcChecked, type ArcEntry, type ArcStatus } from '../../shared/arcRaiders';
+import { arcContent, arcShop, arcSources, entryStatus, factStatus, statusOf, verdictNote } from './content';
 
 /** Pieces shared by the ARC Raiders hub and overlay. */
 
 const STATUS: Record<ArcStatus, [label: string, tone: string, title: string]> = {
   confirmed: ['Confirmed', 'green', 'Checked against an official source, or two sources that don’t copy each other.'],
-  'single-source': ['One source', 'muted', 'Only one source says this, so take it as a hint.'],
+  'single-source': ['Lightly sourced', 'muted', 'Rests on one source, or only on the community wiki and players. Take it as a hint.'],
+  partly: ['Partly confirmed', 'muted', 'Some of this page is confirmed. A tick marks each confirmed fact.'],
   disputed: ['Sources disagree', 'gold', 'Good sources say different things about this.'],
   unverified: ['Couldn’t confirm', 'gold', 'The fact-check couldn’t find enough to back this up.'],
   unchecked: ['Not fact-checked yet', 'muted', 'It has a source, but nobody has double-checked it.'],
 };
 
-/** How sure the guide is of a tip, entry or (with `field`) one fact on it. */
-export function CheckedTag({ id, own, field = null }: { id: string; own?: ArcChecked; field?: string | null }) {
-  const v = verdictFor(id, field);
-  const status = field === null ? statusOf(id, own) : v && v.verdict !== 'wrong' && v.verdict !== 'outdated' ? v.verdict : null;
-  if (!status) return null;
+function StatusPill({ status, note }: { status: ArcStatus; note?: string | null }) {
   const [label, tone, title] = STATUS[status];
   return (
-    <span className={`pill ${tone}`} style={{ fontSize: 11, justifySelf: 'start' }} title={v?.note || title}>
+    <span className={`pill ${tone}`} style={{ fontSize: 11, justifySelf: 'start' }} title={note || title}>
       {label}
+    </span>
+  );
+}
+
+/** How sure the guide is of a tip, guide, question or loadout. */
+export const CheckedTag = ({ id, own }: { id: string; own?: ArcChecked }) => <StatusPill status={statusOf(id, own)} note={verdictNote(id)} />;
+
+export const EntryTag = ({ entry }: { entry: ArcEntry }) => <StatusPill status={entryStatus(entry)} note={verdictNote(entry.id)} />;
+
+/** One fact on an entry: a quiet tick when it's confirmed, words when it isn't. Nothing while the entry is unchecked. */
+export function FactTag({ entry, field }: { entry: ArcEntry; field: string }) {
+  if (entryStatus(entry) === 'unchecked' || OUR_ADVICE.includes(field)) return null;
+  const status = factStatus(entry, field);
+  if (status !== 'confirmed') return <StatusPill status={status} note={verdictNote(entry.id, field)} />;
+  return (
+    <span role="img" aria-label="Confirmed" title={STATUS.confirmed[2]} style={{ color: 'var(--green)' }}>
+      ✓
     </span>
   );
 }
@@ -101,11 +115,16 @@ export function WeaponBars({ entry }: { entry: ArcEntry }) {
 
 export const comparedToAverage = (entry: ArcEntry) => compareSentence(compareWeapon(arcContent.entries, entry));
 
-export function TooHigh({ entry, level }: { entry: ArcEntry; level: number | null }) {
-  if (!entry.level || level === null || entry.level <= level) return null;
+const SHOP_NOTE = 'Trader levels come from one site, so check the lock in the game.';
+
+/** Whether a trader sells this at the player's level. You can still find or loot it at any level. */
+export function ShopTag({ entry, level }: { entry: ArcEntry; level: number | null }) {
+  const first = shopFor(arcShop, entry)[0];
+  if (!first) return null;
+  const locked = level !== null && first.level > level;
   return (
-    <span className="pill gold" style={{ fontSize: 11 }}>
-      Needs level {entry.level}
+    <span className={`pill ${locked ? 'gold' : 'muted'}`} style={{ fontSize: 11, justifySelf: 'start' }} title={SHOP_NOTE}>
+      {locked || (level === null && first.level > 0) ? `${first.trader} sells it from level ${first.level}` : `${first.trader} sells it`}
     </span>
   );
 }

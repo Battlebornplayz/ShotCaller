@@ -1,8 +1,9 @@
-import { applyVerdicts, arcStatus, mergeArcContent, type ArcChecked, type ArcContent, type ArcVerdict } from '../../shared/arcRaiders';
+import { applyVerdicts, arcStatus, entryFields, fieldStatus, mergeArcContent, type ArcChecked, type ArcContent, type ArcEntry, type ArcShopItem, type ArcVerdict } from '../../shared/arcRaiders';
 import beginner from './content/beginner.json';
 import data from './content/data.json';
 import enemies from './content/enemies.json';
 import faq from './content/faq.json';
+import levels from './content/levels.json';
 import mapsQuests from './content/maps-quests.json';
 import pro from './content/pro.json';
 import progression from './content/progression.json';
@@ -24,14 +25,22 @@ const everything: ArcContent = mergeArcContent([
   faq,
 ] as unknown as Partial<ArcContent>[]);
 
-export const arcVerdicts = verdicts.verdicts as unknown as ArcVerdict[];
+const allVerdicts = verdicts.verdicts as unknown as ArcVerdict[];
+const verdictsById = new Map<string, ArcVerdict[]>();
+for (const v of allVerdicts) verdictsById.set(v.id, [...(verdictsById.get(v.id) ?? []), v]);
 export const factCheckedOn = verdicts.checkedOn as string | null;
 
 /** What the hub, overlay and Ask AI show: everything the fact-check didn't find wrong or out of date. */
-export const arcContent: ArcContent = applyVerdicts(everything, arcVerdicts);
+export const arcContent: ArcContent = applyVerdicts(everything, allVerdicts);
 
-export const statusOf = (id: string, own?: ArcChecked) => arcStatus(arcVerdicts, id, own);
-export const verdictFor = (id: string, field: string | null = null) => arcVerdicts.find((v) => v.id === id && v.field === field) ?? null;
+/** From one site only, so always shown as something to check in the game. */
+export const arcShop: ArcShopItem[] = levels.traderItems;
+
+const about = (id: string) => verdictsById.get(id) ?? [];
+export const statusOf = (id: string, own?: ArcChecked) => arcStatus(about(id), own);
+export const entryStatus = (e: ArcEntry) => arcStatus(about(e.id), undefined, entryFields(e));
+export const factStatus = (e: ArcEntry, field: string) => fieldStatus(about(e.id), field);
+export const verdictNote = (id: string, field: string | null = null) => about(id).find((v) => v.field === field)?.note ?? null;
 
 /** Embark's own answer on overlays and game assistants. */
 export const ARC_RULES_URL = 'https://id.embark.games/arc-raiders/support/faq/167-common-anti-cheat-questions';

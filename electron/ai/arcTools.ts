@@ -1,6 +1,6 @@
 import { z } from 'zod';
-import { arcContent, arcEntry, arcSources, statusOf } from '../../games/arc-raiders/content';
-import { ARC_KINDS, ARC_TOPICS, compareSentence, compareWeapon, searchArc, type ArcEntry, type ArcKind, type ArcTopic } from '../../shared/arcRaiders';
+import { arcContent, arcEntry, arcShop, arcSources, entryStatus, factStatus, statusOf } from '../../games/arc-raiders/content';
+import { ARC_KINDS, ARC_TOPICS, compareSentence, compareWeapon, entryFields, searchArc, shopFor, unlocksAt, type ArcEntry, type ArcKind, type ArcTopic } from '../../shared/arcRaiders';
 import { getArcLive } from '../arc/screenReader';
 import { getSettings } from '../settings';
 import { fail, json, type ToolSet } from './tools';
@@ -10,7 +10,8 @@ import { fail, json, type ToolSet } from './tools';
 const INSTRUCTIONS = `ARC Raiders (tools start with arc_): a guide built from sourced research, and what the player is looking at in game.
 - The player is new to the game. Say what a thing is in everyday words first ("submachine gun"), then its in-game name.
 - Look things up rather than trusting memory: the game is patched often. If the guide doesn't have it, say so.
-- Each result has "status". Only "confirmed" is settled; for the others, say in a few words that it isn't confirmed.`;
+- "soldBy" says which trader sells a thing and the player level that opens it (0: from the start). It comes from one site, so tell them to check the lock in the game. Anything can still be looted at any level.
+- Each result has "status". Only "confirmed" is settled; "partly" means the facts named in "notConfirmed" (arc_get) aren't; for the others, say in a few words that it isn't confirmed.`;
 
 const KINDS = Object.keys(ARC_KINDS) as [ArcKind, ...ArcKind[]];
 const TOPICS = Object.keys(ARC_TOPICS) as [ArcTopic, ...ArcTopic[]];
@@ -20,11 +21,13 @@ function card(e: ArcEntry) {
   const compared = compareWeapon(arcContent.entries, e);
   return {
     ...e,
-    status: statusOf(e.id),
+    status: entryStatus(e),
+    notConfirmed: entryFields(e).filter((f) => factStatus(e, f) !== 'confirmed'),
     sources: cite(e.sources),
     rank: e.rank ? { tier: e.rank.tier, note: 'One site’s opinion; tier lists disagree.', sources: cite(e.rank.sources) } : null,
     againstAverageWeapon: compareSentence(compared),
     comparedNumbers: compared,
+    soldBy: shopFor(arcShop, e),
   };
 }
 
@@ -47,7 +50,11 @@ export const arcTools: ToolSet = {
           searchArc(arcContent, query, limit ?? 15).map((h) => ({
             type: h.type,
             ...h.item,
-            ...('id' in h.item ? { status: statusOf(h.item.id, 'checked' in h.item ? h.item.checked : undefined) } : {}),
+            ...(h.type === 'entry'
+              ? { status: entryStatus(h.item) }
+              : 'id' in h.item
+                ? { status: statusOf(h.item.id, 'checked' in h.item ? h.item.checked : undefined) }
+                : {}),
             sources: cite(h.item.sources),
           })),
         ),
@@ -99,14 +106,16 @@ export const arcTools: ToolSet = {
     mcp.registerTool(
       'arc_now',
       {
-        description: "The player's level (as they typed it in), what they're looking at or last looked at in game, and which patch the guide was checked against.",
+        description: "The player's level (as they typed it in), what opens at the next level, what they're looking at or last looked at in game, and which patch the guide was checked against.",
         annotations: read,
       },
       async () => {
         const live = getArcLive();
         const e = live.seen ? arcEntry(live.seen.id) : null;
+        const { level } = getSettings().arc;
         return json({
-          level: getSettings().arc.level,
+          level,
+          opensNext: unlocksAt(arcContent.unlocks, level ?? 0).next.map((u) => ({ ...u, sources: cite(u.sources) })),
           screenReader: live.mode,
           lookingAt: e && live.seen ? { ...card(e), tier: live.seen.tier, seenSecondsAgo: Math.round((Date.now() - live.seen.at) / 1000) } : null,
           guideCheckedAgainst: arcContent.gameVersion,

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import { arcContent } from '../../games/arc-raiders/content';
-import { applyVerdicts, arcStatus, checkArcContent, compareSentence, compareWeapon, findOnScreen, mergeArcContent, searchArc, type ArcEntry } from '../../shared/arcRaiders';
+import { arcContent, arcShop } from '../../games/arc-raiders/content';
+import { applyVerdicts, arcStatus, checkArcContent, compareSentence, compareWeapon, findOnScreen, mergeArcContent, searchArc, shopFor, unlocksAt, type ArcEntry } from '../../shared/arcRaiders';
 
 /** ARC Raiders guide (npm run test:arc): the shipped content, search, weapon comparison and screen matching. */
 
@@ -115,10 +115,42 @@ test('the fact-check removes what is wrong and marks the rest', () => {
   assert.equal(out.entries[1].stats?.Damage, 40);
 });
 test('only the fact-check can call something confirmed', () => {
-  assert.equal(arcStatus([], 'a', 'confirmed'), 'unchecked');
-  assert.equal(arcStatus([], 'a', 'disputed'), 'disputed');
-  assert.equal(arcStatus([{ id: 'a', field: null, verdict: 'confirmed' }], 'a', 'disputed'), 'confirmed');
-  assert.equal(arcStatus([{ id: 'a', field: 'Range', verdict: 'confirmed' }], 'a'), 'unchecked');
+  assert.equal(arcStatus([], 'confirmed'), 'unchecked');
+  assert.equal(arcStatus([], 'disputed'), 'disputed');
+  assert.equal(arcStatus([{ id: 'a', field: null, verdict: 'confirmed' }], 'disputed'), 'confirmed');
+});
+test('an entry is confirmed only when all of it is', () => {
+  const range = { id: 'a', field: 'Range', verdict: 'confirmed' as const };
+  assert.equal(arcStatus([range], undefined, ['Range']), 'confirmed');
+  assert.equal(arcStatus([range], undefined, ['Range', 'Damage']), 'partly');
+  assert.equal(arcStatus([range, { id: 'a', field: 'Damage', verdict: 'disputed' }], undefined, ['Range', 'Damage']), 'partly');
+  assert.equal(arcStatus([], undefined, ['Range', 'Damage']), 'unchecked');
+});
+
+test('shop items find their guide page, whatever the tier', () => {
+  const shop = [
+    { trader: 'Tian Wen', level: 12, item: 'Osprey II' },
+    { trader: 'Tian Wen', level: 7, item: 'Osprey I' },
+    { trader: 'Lance', level: 0, item: 'Bandage' },
+  ];
+  assert.deepEqual(
+    shopFor(shop, { name: 'Osprey' }).map((s) => s.level),
+    [7, 12],
+  );
+  assert.equal(shopFor(shop, { name: 'Herbal Bandage' }).length, 0);
+});
+test('every shop item has a guide page', () => {
+  const found = new Set(arcContent.entries.flatMap((e) => shopFor(arcShop, e)));
+  assert.deepEqual(
+    arcShop.filter((s) => !found.has(s)),
+    [],
+  );
+});
+test('a level shows what is open and only the next step', () => {
+  const at = (level: number) => ({ level, what: `level ${level}`, sources: [] });
+  const list = [at(7), at(12), at(12), at(20)];
+  assert.deepEqual(unlocksAt(list, 7), { open: [at(7)], next: [at(12), at(12)] });
+  assert.deepEqual(unlocksAt(list, 75).next, []);
 });
 
 console.log(`${passed} passed; ${arcContent.guides.length} guides, ${arcContent.tips.length} tips, ${arcContent.entries.length} entries`);

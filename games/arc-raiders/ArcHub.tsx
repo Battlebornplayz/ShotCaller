@@ -4,6 +4,7 @@ import {
   ARC_TOPICS,
   rankWords,
   searchArc,
+  unlocksAt,
   type ArcEntry,
   type ArcGuide,
   type ArcHit,
@@ -14,10 +15,11 @@ import {
   type ArcQuestion,
   type ArcTip,
   type ArcTopic,
+  type ArcUnlock,
 } from '../../shared/arcRaiders';
 import { AiChatPanel } from '../../src/components/AiChat';
 import { useArcLive, useSettings } from '../../src/hooks/useLive';
-import { Card, CheckedTag, comparedToAverage, EntryName, Sources, TooHigh, WeaponBars } from './arcShared';
+import { Card, CheckedTag, comparedToAverage, EntryName, EntryTag, FactTag, Sources, ShopTag, WeaponBars } from './arcShared';
 import { arcContent, arcEntry, ARC_RULES_URL, factCheckedOn } from './content';
 import './arc.css';
 
@@ -157,6 +159,7 @@ function StartTab({ live, onOpen, onOptions }: { live: ArcLiveState | null; onOp
           </button>
         </Card>
       )}
+      <LevelCard />
       {hasAdvanced && (
         <div className="segmented" style={{ justifySelf: 'start' }}>
           <button aria-pressed={!advanced} onClick={() => setAdvanced(false)}>
@@ -181,6 +184,61 @@ function StartTab({ live, onOpen, onOptions }: { live: ArcLiveState | null; onOp
         </Card>
       )}
     </>
+  );
+}
+
+function LevelInput() {
+  const level = useSettings()?.arc.level ?? null;
+  return (
+    <input
+      key={level}
+      inputMode="numeric"
+      style={{ width: 80 }}
+      defaultValue={level ?? ''}
+      placeholder="Level"
+      aria-label="Your level"
+      onKeyDown={(e) => e.key === 'Enter' && e.currentTarget.blur()}
+      onBlur={(e) => {
+        const n = Number(e.target.value);
+        const next = e.target.value.trim() && Number.isInteger(n) && n > 0 ? n : null;
+        if (next !== level) void window.shotcaller.updateSettings({ arc: { level: next } });
+      }}
+    />
+  );
+}
+
+/** What opens next at the player's level, and what already has. */
+function LevelCard() {
+  const level = useSettings()?.arc.level ?? null;
+  if (!arcContent.unlocks.length) return null;
+  const { open, next } = unlocksAt(arcContent.unlocks, level ?? 0);
+  const list = (unlocks: ArcUnlock[]) => (
+    <ul className="arc-list">
+      {unlocks.map((u) => (
+        <li key={u.what}>{u.what}</li>
+      ))}
+    </ul>
+  );
+  return (
+    <Card title="Your level" right={<LevelInput />}>
+      {level === null && <p className="muted">Type in your level to see what it opens. ShotCaller doesn’t read it from the game.</p>}
+      {next.length > 0 && (
+        <>
+          <b>Opens at level {next[0].level}</b>
+          {list(next)}
+        </>
+      )}
+      {open.length > 0 && (
+        <details>
+          <summary>Already open at your level</summary>
+          {list(open)}
+        </details>
+      )}
+      <p className="muted" style={{ fontSize: 12 }}>
+        Not fact-checked yet. Trader levels come from one site, so check the lock in the game.
+      </p>
+      <Sources ids={[...new Set(next.flatMap((u) => u.sources))]} />
+    </Card>
   );
 }
 
@@ -226,7 +284,7 @@ function EntryTile({ entry, level, onOpen }: { entry: ArcEntry; level: number | 
   return (
     <button className="tile arc-tile" onClick={() => onOpen(entry.id)}>
       <EntryName entry={entry} />
-      <TooHigh entry={entry} level={level} />
+      <ShopTag entry={entry} level={level} />
       <span className="muted" style={{ fontSize: 12.5, lineHeight: 1.4 }}>
         {entry.plainUse?.[0] ?? entry.summary}
       </span>
@@ -290,8 +348,8 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
       }
     >
       <EntryName entry={entry} size={22} />
-      <CheckedTag id={entry.id} />
-      <TooHigh entry={entry} level={level} />
+      <EntryTag entry={entry} />
+      <ShopTag entry={entry} level={level} />
       {!!entry.plainUse?.length && (
         <ul className="arc-list">
           {entry.plainUse.map((t) => (
@@ -299,7 +357,7 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
           ))}
         </ul>
       )}
-      <p>{entry.summary}</p>
+      {entry.summary && <p>{entry.summary}</p>}
       {compared && (
         <>
           <p>
@@ -325,7 +383,7 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
             <div key={i} className={prose ? 'wide' : undefined}>
               <dt>{f.label}</dt>
               <dd>
-                {f.value} <CheckedTag id={entry.id} field={f.label} />
+                {f.value} <FactTag entry={entry} field={f.label} />
               </dd>
             </div>
           ))}
@@ -519,23 +577,8 @@ function OptionsTab({ live }: { live: ArcLiveState | null }) {
         <p className="muted">Needs Windows, and ARC Raiders set to borderless or windowed.</p>
       </Card>
 
-      <Card title="Your level">
-        <label style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
-          <input
-            inputMode="numeric"
-            style={{ width: 80 }}
-            defaultValue={arc.level ?? ''}
-            placeholder="Level"
-            aria-label="Your level"
-            onBlur={(e) => {
-              const n = Number(e.target.value);
-              set({ level: e.target.value.trim() && Number.isInteger(n) && n > 0 ? n : null });
-            }}
-          />
-          <span className="muted" style={{ fontSize: 13 }}>
-            Ask AI takes it into account. There’s no current list of what each level unlocks, so the guide can’t mark that yet.
-          </span>
-        </label>
+      <Card title="Your level" right={<LevelInput />}>
+        <p className="muted">Shows what traders sell you and what opens next. Ask AI takes it into account too.</p>
       </Card>
 
       <Card title="Credits">
@@ -543,6 +586,14 @@ function OptionsTab({ live }: { live: ArcLiveState | null }) {
           Item, weapon, recipe, map and quest data comes from the ARC Raiders Wiki, MetaForge, djuvinall’s arc-raiders-data (CC BY-SA 4.0), RaidTheory
           and arctracker.io (MIT), and Billypl’s ARC Crafting Atlas. Tier opinions are from ratwatch.gg. Every card links its own sources.
         </p>
+        <div className="row" style={{ justifyContent: 'flex-start' }}>
+          <button className="btn" onClick={() => void window.shotcaller.openExternal('https://metaforge.app/arc-raiders')}>
+            MetaForge
+          </button>
+          <button className="btn" onClick={() => void window.shotcaller.openExternal('https://arcraiders.wiki')}>
+            ARC Raiders Wiki
+          </button>
+        </div>
       </Card>
 
       {arc.screenReader && (

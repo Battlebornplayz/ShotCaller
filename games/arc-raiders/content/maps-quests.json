@@ -505,6 +505,1246 @@
    "date": null
   },
   {
+   "id": "mq-src-mf-maps",
+   "title": "Interactive maps (markers updated to 2026-12-15)",
+   "url": "https://metaforge.app/arc-raiders",
+   "kind": "community",
+   "author": "MetaForge",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "mq-src-mf-quests",
+   "title": "Quest database",
+   "url": "https://metaforge.app/arc-raiders/quests",
+   "kind": "community",
+   "author": "MetaForge",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "mq-src-mf-redirection",
+   "title": "Redirection map condition guide",
+   "url": "https://metaforge.app/arc-raiders/arc-raiders-redirection-map-condition-guide-emperor-relays-beacons-and-payload-loot",
+   "kind": "community",
+   "author": "SoloBoom88, MetaForge",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "mq-src-off-schedule",
+   "title": "Map Conditions live schedule",
+   "url": "https://arcraiders.com/map-conditions",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mq-src-pcg-dam",
+   "title": "All Dam Battlegrounds key locations",
+   "url": "https://www.pcgamer.com/games/third-person-shooter/arc-raiders-dam-battlegrounds-key-locations",
+   "kind": "article",
+   "author": "Sean Martin, PC Gamer",
+   "date": "2026-03-05"
+  },
+  {
+   "id": "mq-src-pcg-turbine",
+   "title": "How to find and kill ARC Turbines",
+   "url": "https://www.pcgamer.com/games/third-person-shooter/arc-raiders-arc-turbine-location-kill/",
+   "kind": "article",
+   "author": "Sean Martin, PC Gamer",
+   "date": "2026-04-29"
+  },
+  {
+   "id": "mq-src-pcg-scrutiny",
+   "title": "Close Scrutiny and Assessors explained",
+   "url": "https://www.pcgamer.com/games/third-person-shooter/arc-raiders-close-scrutiny-assessors",
+   "kind": "article",
+   "author": "Rory Norris, PC Gamer",
+   "date": "2026-03-31"
+  },
+  {
+   "id": "mq-src-gr-harvester",
+   "title": "How to complete the Harvester puzzle",
+   "url": "https://www.gamesradar.com/games/third-person-shooter/arc-raiders-harvester/",
+   "kind": "article",
+   "author": "Joel Franey, GamesRadar+",
+   "date": "2026-02-09"
+  },
+  {
+   "id": "mq-src-gr-gate",
+   "title": "Locked Gate event guide",
+   "url": "https://www.gamesradar.com/games/third-person-shooter/arc-raiders-locked-gate",
+   "kind": "article",
+   "author": "Joel Franey, GamesRadar+",
+   "date": "2025-12-22"
+  },
+  {
+   "id": "mq-src-ig-bunker",
+   "title": "How to open the Hidden Bunker",
+   "url": "https://insider-gaming.com/hidden-bunker-arc-raiders-how-to-open-guide/",
+   "kind": "article",
+   "author": "Grant Taylor-Hill, Insider Gaming",
+   "date": "2026-02-02"
+  },
+  {
+   "id": "mq-src-nerd-bunker",
+   "title": "Hidden Bunker location guide",
+   "url": "https://nerdschalk.com/arc-raiders-hidden-bunker-location-guide",
+   "kind": "article",
+   "author": "Aril Naysha Purty, Nerdschalk",
+   "date": "2026-01-01"
+  },
+  {
+   "id": "mq-src-ig-frigate",
+   "title": "Complete ARC Frigate guide",
+   "url": "https://insider-gaming.com/complete-arc-frigate-guide-for-arc-raiders-how-to-board-sabotage-escape/",
+   "kind": "article",
+   "author": "Charlie Champion, Insider Gaming",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "mq-src-ath-frigate",
+   "title": "Frigate guide: loadout, coils and drop pod",
+   "url": "https://allthings.how/arc-raiders-frigate-guide-loadout-coils-and-drop-pod-escape/",
+   "kind": "article",
+   "author": "AllThings.How",
+   "date": "2026-10-17"
+  },
+  {
+   "id": "mq-src-ath-conditions",
+   "title": "Map conditions reference",
+   "url": "https://allthings.how/arc-raiders/map/map-conditions/",
+   "kind": "article",
+   "author": "AllThings.How",
+   "date": null
+  },
+  {
+   "id": "mq-src-ath-reskey",
+   "title": "Residential Master Key location",
+   "url": "https://allthings.how/arc-raiders-buried-city-residential-master-key-location-and-loot-explained/",
+   "kind": "article",
+   "author": "AllThings.How",
+   "date": "2025-11-15"
+  },
+  {
+   "id": "mq-src-ath-extract",
+   "title": "Extraction elevators, hatches and timers",
+   "url": "https://allthings.how/arc-raiders-extraction-elevators-hatches-and-timers-explained/",
+   "kind": "article",
+   "author": "AllThings.How",
+   "date": "2025-11-07"
+  },
+  {
+   "id": "mq-src-coe-extract",
+   "title": "How to extract",
+   "url": "https://coe.gg/extraction-guide/",
+   "kind": "article",
+   "author": "coe.gg",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mq-src-coe-snow",
+   "title": "Snowblind: Storm Huts and tips",
+   "url": "https://coe.gg/snowblind/",
+   "kind": "article",
+   "author": "coe.gg",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mq-src-cix-huts",
+   "title": "Storm Hut locations",
+   "url": "https://cixgaming.com/articles/arc-raiders-storm-hut-locations/",
+   "kind": "article",
+   "author": "CIX Gaming",
+   "date": null
+  },
+  {
+   "id": "mq-src-hub-snow",
+   "title": "Snowblind guide",
+   "url": "https://arcraidershub.com/guides/snowblind-guide",
+   "kind": "article",
+   "author": "arcraidershub.com",
+   "date": null
+  },
+  {
+   "id": "mq-src-tc-space",
+   "title": "Spaceport keys and doors",
+   "url": "https://www.theclick.gg/?p=83125",
+   "kind": "article",
+   "author": "theclick.gg",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "mq-src-tc-cond",
+   "title": "All map conditions",
+   "url": "https://www.theclick.gg/?p=86406",
+   "kind": "article",
+   "author": "theclick.gg",
+   "date": null
+  },
+  {
+   "id": "mq-src-fuze-riven",
+   "title": "Riven Tides key locations",
+   "url": "https://gamesfuze.com/locations/arc-raiders-all-keys-in-riven-tides-locations/",
+   "kind": "article",
+   "author": "GamesFuze",
+   "date": "2026-05-25"
+  },
+  {
+   "id": "mq-src-mein-buried",
+   "title": "All keys and their doors: Buried City",
+   "url": "https://mein-mmo.de/en/arc-raiders-all-keys-and-their-doors-here-you-can-find-them,1538837/2",
+   "kind": "article",
+   "author": "Mein-MMO",
+   "date": "2025-11-25"
+  },
+  {
+   "id": "mq-src-mein-space",
+   "title": "All keys and their doors: Spaceport",
+   "url": "https://mein-mmo.de/en/arc-raiders-all-keys-and-their-doors-here-you-can-find-them,1538837/3",
+   "kind": "article",
+   "author": "Mein-MMO",
+   "date": "2025-11-25"
+  },
+  {
+   "id": "mq-src-mein-blue",
+   "title": "All keys and their doors: Blue Gate",
+   "url": "https://mein-mmo.de/en/arc-raiders-all-keys-and-their-doors-here-you-can-find-them,1538837/4",
+   "kind": "article",
+   "author": "Mein-MMO",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "mq-src-prima-dam",
+   "title": "All locked rooms and keys in Dam Battlegrounds",
+   "url": "https://primagames.com/tips/all-locked-rooms-and-keys-in-dam-battlegrounds-map-arc-raiders",
+   "kind": "article",
+   "author": "Syed Hamza Bakht, Prima Games",
+   "date": "2025-11-04"
+  },
+  {
+   "id": "mq-src-skeeda",
+   "title": "All locked room locations",
+   "url": "https://widgets.sportskeeda.com/esports/all-locked-room-locations-arc-raiders",
+   "kind": "article",
+   "author": "Sportskeeda",
+   "date": null
+  },
+  {
+   "id": "mq-src-gfin",
+   "title": "All keys and what they unlock",
+   "url": "https://www.gfinityesports.com/article/arc-raiders-all-keys-and-what-they-unlock",
+   "kind": "article",
+   "author": "Ashlee Manalang, Gfinity",
+   "date": "2025-11-10"
+  },
+  {
+   "id": "mq-src-upd-220",
+   "title": "Patch notes for update 2.2.0, copied on the wiki",
+   "url": "https://arcraiders.wiki/wiki/Update:2.2.0",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki contributors (CC BY-SA 4.0)",
+   "date": null
+  },
+  {
+   "id": "mq-src-upd-230",
+   "title": "Patch notes for update 2.3.0, copied on the wiki",
+   "url": "https://arcraiders.wiki/wiki/Update:2.3.0",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki contributors (CC BY-SA 4.0)",
+   "date": null
+  },
+  {
+   "id": "mq-src-upd-260",
+   "title": "Patch notes for update 2.6.0, copied on the wiki",
+   "url": "https://arcraiders.wiki/wiki/Update:2.6.0",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki contributors (CC BY-SA 4.0)",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-hatch-repairs",
+   "title": "Gamer Guides: hatch-repairs",
+   "url": "https://gamer-guides.com/arc-raiders/hatch-repairs/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-bad-feeling",
+   "title": "Gamer Guides: a-bad-feeling",
+   "url": "https://gamer-guides.com/arc-raiders/a-bad-feeling/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-dormant-barons",
+   "title": "Gamer Guides: dormant-barons",
+   "url": "https://gamer-guides.com/arc-raiders/dormant-barons/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-our-presence-up-there",
+   "title": "Gamer Guides: our-presence-up-there",
+   "url": "https://gamer-guides.com/arc-raiders/our-presence-up-there/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-balanced-harvest",
+   "title": "Gamer Guides: a-balanced-harvest",
+   "url": "https://gamer-guides.com/arc-raiders/a-balanced-harvest/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-untended-garden",
+   "title": "Gamer Guides: untended-garden",
+   "url": "https://gamer-guides.com/arc-raiders/untended-garden/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-the-root-of-the-matter",
+   "title": "Gamer Guides: the-root-of-the-matter",
+   "url": "https://gamer-guides.com/arc-raiders/the-root-of-the-matter/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-after-rain-comes",
+   "title": "Gamer Guides: after-rain-comes",
+   "url": "https://gamer-guides.com/arc-raiders/after-rain-comes/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-communication-hideout",
+   "title": "Gamer Guides: communication-hideout",
+   "url": "https://gamer-guides.com/arc-raiders/communication-hideout/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-prescriptions-of-the-past",
+   "title": "Gamer Guides: prescriptions-of-the-past",
+   "url": "https://gamer-guides.com/arc-raiders/prescriptions-of-the-past/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-water-troubles",
+   "title": "Gamer Guides: water-troubles",
+   "url": "https://gamer-guides.com/arc-raiders/water-troubles/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-source-of-the-contamination",
+   "title": "Gamer Guides: source-of-the-contamination",
+   "url": "https://gamer-guides.com/arc-raiders/source-of-the-contamination/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-switching-the-supply",
+   "title": "Gamer Guides: switching-the-supply",
+   "url": "https://gamer-guides.com/arc-raiders/switching-the-supply/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-unexpected-initiative",
+   "title": "Gamer Guides: unexpected-initiative",
+   "url": "https://gamer-guides.com/arc-raiders/unexpected-initiative/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-better-use",
+   "title": "Gamer Guides: a-better-use",
+   "url": "https://gamer-guides.com/arc-raiders/a-better-use/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-power-out",
+   "title": "Gamer Guides: power-out",
+   "url": "https://gamer-guides.com/arc-raiders/power-out/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-picking-up-the-pieces",
+   "title": "Gamer Guides: picking-up-the-pieces",
+   "url": "https://gamer-guides.com/arc-raiders/picking-up-the-pieces/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-trash-into-treasure",
+   "title": "Gamer Guides: trash-into-treasure",
+   "url": "https://gamer-guides.com/arc-raiders/trash-into-treasure/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-clearer-skies",
+   "title": "Gamer Guides: clearer-skies",
+   "url": "https://gamer-guides.com/arc-raiders/clearer-skies/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-off-the-radar",
+   "title": "Gamer Guides: off-the-radar",
+   "url": "https://gamer-guides.com/arc-raiders/off-the-radar/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-the-right-tool",
+   "title": "Gamer Guides: the-right-tool",
+   "url": "https://gamer-guides.com/arc-raiders/the-right-tool/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-down-to-earth",
+   "title": "Gamer Guides: down-to-earth",
+   "url": "https://gamer-guides.com/arc-raiders/down-to-earth/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-the-trifecta",
+   "title": "Gamer Guides: the-trifecta",
+   "url": "https://gamer-guides.com/arc-raiders/the-trifecta/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-greasing-her-palms",
+   "title": "Gamer Guides: greasing-her-palms",
+   "url": "https://gamer-guides.com/arc-raiders/greasing-her-palms/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-doctors-orders",
+   "title": "Gamer Guides: doctors-orders",
+   "url": "https://gamer-guides.com/arc-raiders/doctors-orders/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-what-we-left-behind",
+   "title": "Gamer Guides: what-we-left-behind",
+   "url": "https://gamer-guides.com/arc-raiders/what-we-left-behind/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-medical-merchandise",
+   "title": "Gamer Guides: medical-merchandise",
+   "url": "https://gamer-guides.com/arc-raiders/medical-merchandise/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-broken-monument",
+   "title": "Gamer Guides: broken-monument",
+   "url": "https://gamer-guides.com/arc-raiders/broken-monument/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-marked-for-death",
+   "title": "Gamer Guides: marked-for-death",
+   "url": "https://gamer-guides.com/arc-raiders/marked-for-death/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-straight-record",
+   "title": "Gamer Guides: straight-record",
+   "url": "https://gamer-guides.com/arc-raiders/straight-record/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-market-correction",
+   "title": "Gamer Guides: market-correction",
+   "url": "https://gamer-guides.com/arc-raiders/market-correction/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-eyes-on-the-prize",
+   "title": "Gamer Guides: eyes-on-the-prize",
+   "url": "https://gamer-guides.com/arc-raiders/eyes-on-the-prize/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-industrial-espionage",
+   "title": "Gamer Guides: industrial-espionage",
+   "url": "https://gamer-guides.com/arc-raiders/industrial-espionage/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-keeping-the-memory",
+   "title": "Gamer Guides: keeping-the-memory",
+   "url": "https://gamer-guides.com/arc-raiders/keeping-the-memory/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-echoes-of-victory-ridge",
+   "title": "Gamer Guides: echoes-of-victory-ridge",
+   "url": "https://gamer-guides.com/arc-raiders/echoes-of-victory-ridge/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-eyes-in-the-sky",
+   "title": "Gamer Guides: eyes-in-the-sky",
+   "url": "https://gamer-guides.com/arc-raiders/eyes-in-the-sky/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-reveal-in-ruins",
+   "title": "Gamer Guides: a-reveal-in-ruins",
+   "url": "https://gamer-guides.com/arc-raiders/a-reveal-in-ruins/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-symbol-of-unification",
+   "title": "Gamer Guides: a-symbol-of-unification",
+   "url": "https://gamer-guides.com/arc-raiders/a-symbol-of-unification/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-the-majors-footlocker",
+   "title": "Gamer Guides: the-majors-footlocker",
+   "url": "https://gamer-guides.com/arc-raiders/the-majors-footlocker/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-celestes-journals",
+   "title": "Gamer Guides: celestes-journals",
+   "url": "https://gamer-guides.com/arc-raiders/celestes-journals/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-back-on-top",
+   "title": "Gamer Guides: back-on-top",
+   "url": "https://gamer-guides.com/arc-raiders/back-on-top/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-lay-of-the-land",
+   "title": "Gamer Guides: a-lay-of-the-land",
+   "url": "https://gamer-guides.com/arc-raiders/a-lay-of-the-land/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-lost-in-transmission",
+   "title": "Gamer Guides: lost-in-transmission",
+   "url": "https://gamer-guides.com/arc-raiders/lost-in-transmission/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-warm-place-to-rest",
+   "title": "Gamer Guides: a-warm-place-to-rest",
+   "url": "https://gamer-guides.com/arc-raiders/a-warm-place-to-rest/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-into-the-fray",
+   "title": "Gamer Guides: into-the-fray",
+   "url": "https://gamer-guides.com/arc-raiders/into-the-fray/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-paving-the-way",
+   "title": "Gamer Guides: paving-the-way",
+   "url": "https://gamer-guides.com/arc-raiders/paving-the-way/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-deciphering-the-data",
+   "title": "Gamer Guides: deciphering-the-data",
+   "url": "https://gamer-guides.com/arc-raiders/deciphering-the-data/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-groundbreaking",
+   "title": "Gamer Guides: groundbreaking",
+   "url": "https://gamer-guides.com/arc-raiders/groundbreaking/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-dead-end",
+   "title": "Gamer Guides: a-dead-end",
+   "url": "https://gamer-guides.com/arc-raiders/a-dead-end/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-dust-on-the-wires",
+   "title": "Gamer Guides: dust-on-the-wires",
+   "url": "https://gamer-guides.com/arc-raiders/dust-on-the-wires/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-safe-passage",
+   "title": "Gamer Guides: safe-passage",
+   "url": "https://gamer-guides.com/arc-raiders/safe-passage/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-what-goes-around",
+   "title": "Gamer Guides: what-goes-around",
+   "url": "https://gamer-guides.com/arc-raiders/what-goes-around/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-tribute-to-toledo",
+   "title": "Gamer Guides: tribute-to-toledo",
+   "url": "https://gamer-guides.com/arc-raiders/tribute-to-toledo/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-digging-up-dirt",
+   "title": "Gamer Guides: digging-up-dirt",
+   "url": "https://gamer-guides.com/arc-raiders/digging-up-dirt/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-sparks-fly",
+   "title": "Gamer Guides: sparks-fly",
+   "url": "https://gamer-guides.com/arc-raiders/sparks-fly/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-life-of-a-pharmacist",
+   "title": "Gamer Guides: life-of-a-pharmacist",
+   "url": "https://gamer-guides.com/arc-raiders/life-of-a-pharmacist/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-the-league",
+   "title": "Gamer Guides: the-league",
+   "url": "https://gamer-guides.com/arc-raiders/the-league/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-espresso",
+   "title": "Gamer Guides: espresso",
+   "url": "https://gamer-guides.com/arc-raiders/espresso/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-flickering-threat",
+   "title": "Gamer Guides: flickering-threat",
+   "url": "https://gamer-guides.com/arc-raiders/flickering-threat/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-building-a-library",
+   "title": "Gamer Guides: building-a-library",
+   "url": "https://gamer-guides.com/arc-raiders/building-a-library/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-first-foothold",
+   "title": "Gamer Guides: a-first-foothold",
+   "url": "https://gamer-guides.com/arc-raiders/a-first-foothold/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-reduced-to-rubble",
+   "title": "Gamer Guides: reduced-to-rubble",
+   "url": "https://gamer-guides.com/arc-raiders/reduced-to-rubble/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-out-of-the-shadows",
+   "title": "Gamer Guides: out-of-the-shadows",
+   "url": "https://gamer-guides.com/arc-raiders/out-of-the-shadows/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-bees",
+   "title": "Gamer Guides: bees",
+   "url": "https://gamer-guides.com/arc-raiders/bees/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-new-type-of-plant",
+   "title": "Gamer Guides: a-new-type-of-plant",
+   "url": "https://gamer-guides.com/arc-raiders/a-new-type-of-plant/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-in-my-image",
+   "title": "Gamer Guides: in-my-image",
+   "url": "https://gamer-guides.com/arc-raiders/in-my-image/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-cold-storage",
+   "title": "Gamer Guides: cold-storage",
+   "url": "https://gamer-guides.com/arc-raiders/cold-storage/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-snap-and-salvage",
+   "title": "Gamer Guides: snap-and-salvage",
+   "url": "https://gamer-guides.com/arc-raiders/snap-and-salvage/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-with-a-trace",
+   "title": "Gamer Guides: with-a-trace",
+   "url": "https://gamer-guides.com/arc-raiders/with-a-trace/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-the-clean-dream",
+   "title": "Gamer Guides: the-clean-dream",
+   "url": "https://gamer-guides.com/arc-raiders/the-clean-dream/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-toxic-trail",
+   "title": "Gamer Guides: a-toxic-trail",
+   "url": "https://gamer-guides.com/arc-raiders/a-toxic-trail/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-with-a-view",
+   "title": "Gamer Guides: with-a-view",
+   "url": "https://gamer-guides.com/arc-raiders/with-a-view/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-combat-recon",
+   "title": "Gamer Guides: combat-recon",
+   "url": "https://gamer-guides.com/arc-raiders/combat-recon/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-on-deaf-ears",
+   "title": "Gamer Guides: on-deaf-ears",
+   "url": "https://gamer-guides.com/arc-raiders/on-deaf-ears/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-worth-your-salt",
+   "title": "Gamer Guides: worth-your-salt",
+   "url": "https://gamer-guides.com/arc-raiders/worth-your-salt/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-keeping-an-eye-out",
+   "title": "Gamer Guides: keeping-an-eye-out",
+   "url": "https://gamer-guides.com/arc-raiders/keeping-an-eye-out/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-outstanding-balance",
+   "title": "Gamer Guides: outstanding-balance",
+   "url": "https://gamer-guides.com/arc-raiders/outstanding-balance/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-fragmented-logs",
+   "title": "Gamer Guides: fragmented-logs",
+   "url": "https://gamer-guides.com/arc-raiders/fragmented-logs/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-furtive-meetings",
+   "title": "Gamer Guides: furtive-meetings",
+   "url": "https://gamer-guides.com/arc-raiders/furtive-meetings/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-last-entry",
+   "title": "Gamer Guides: last-entry",
+   "url": "https://gamer-guides.com/arc-raiders/last-entry/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-battening-down",
+   "title": "Gamer Guides: battening-down",
+   "url": "https://gamer-guides.com/arc-raiders/battening-down/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-line-in-the-sand",
+   "title": "Gamer Guides: line-in-the-sand",
+   "url": "https://gamer-guides.com/arc-raiders/line-in-the-sand/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-shoring-up-defenses",
+   "title": "Gamer Guides: shoring-up-defenses",
+   "url": "https://gamer-guides.com/arc-raiders/shoring-up-defenses/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-safe-harbor",
+   "title": "Gamer Guides: safe-harbor",
+   "url": "https://gamer-guides.com/arc-raiders/safe-harbor/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-wrench-in-the-works",
+   "title": "Gamer Guides: a-wrench-in-the-works",
+   "url": "https://gamer-guides.com/arc-raiders/a-wrench-in-the-works/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-clean-hands",
+   "title": "Gamer Guides: clean-hands",
+   "url": "https://gamer-guides.com/arc-raiders/clean-hands/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-exploring-pendola-pass",
+   "title": "Gamer Guides: exploring-pendola-pass",
+   "url": "https://gamer-guides.com/arc-raiders/exploring-pendola-pass/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-boarding-the-frigate",
+   "title": "Gamer Guides: boarding-the-frigate",
+   "url": "https://gamer-guides.com/arc-raiders/boarding-the-frigate/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-celestes-childhood-drawings",
+   "title": "Gamer Guides: celestes-childhood-drawings",
+   "url": "https://gamer-guides.com/arc-raiders/celestes-childhood-drawings/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-sizing-things-up",
+   "title": "Gamer Guides: sizing-things-up",
+   "url": "https://gamer-guides.com/arc-raiders/sizing-things-up/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-taking-stock",
+   "title": "Gamer Guides: taking-stock",
+   "url": "https://gamer-guides.com/arc-raiders/taking-stock/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-tracks-of-the-beast",
+   "title": "Gamer Guides: tracks-of-the-beast",
+   "url": "https://gamer-guides.com/arc-raiders/tracks-of-the-beast/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-wires-crossed",
+   "title": "Gamer Guides: wires-crossed",
+   "url": "https://gamer-guides.com/arc-raiders/wires-crossed/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-ruins-and-reverberations",
+   "title": "Gamer Guides: ruins-and-reverberations",
+   "url": "https://gamer-guides.com/arc-raiders/ruins-and-reverberations/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-path-not-yours",
+   "title": "Gamer Guides: a-path-not-yours",
+   "url": "https://gamer-guides.com/arc-raiders/a-path-not-yours/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-nothing-ventured",
+   "title": "Gamer Guides: nothing-ventured",
+   "url": "https://gamer-guides.com/arc-raiders/nothing-ventured/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-home-to-roost",
+   "title": "Gamer Guides: home-to-roost",
+   "url": "https://gamer-guides.com/arc-raiders/home-to-roost/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-someone-elses-shoes",
+   "title": "Gamer Guides: someone-elses-shoes",
+   "url": "https://gamer-guides.com/arc-raiders/someone-elses-shoes/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-empathetic-prototypes",
+   "title": "Gamer Guides: empathetic-prototypes",
+   "url": "https://gamer-guides.com/arc-raiders/empathetic-prototypes/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-the-first-nomads",
+   "title": "Gamer Guides: the-first-nomads",
+   "url": "https://gamer-guides.com/arc-raiders/the-first-nomads/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-movie-night",
+   "title": "Gamer Guides: movie-night",
+   "url": "https://gamer-guides.com/arc-raiders/movie-night/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-turnabout",
+   "title": "Gamer Guides: turnabout",
+   "url": "https://gamer-guides.com/arc-raiders/turnabout/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-mixed-signals",
+   "title": "Gamer Guides: mixed-signals",
+   "url": "https://gamer-guides.com/arc-raiders/mixed-signals/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-armored-transports",
+   "title": "Gamer Guides: armored-transports",
+   "url": "https://gamer-guides.com/arc-raiders/armored-transports/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-the-stench-of-corruption",
+   "title": "Gamer Guides: the-stench-of-corruption",
+   "url": "https://gamer-guides.com/arc-raiders/the-stench-of-corruption/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-bombing-run",
+   "title": "Gamer Guides: bombing-run",
+   "url": "https://gamer-guides.com/arc-raiders/bombing-run/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-prime-specimen",
+   "title": "Gamer Guides: a-prime-specimen",
+   "url": "https://gamer-guides.com/arc-raiders/a-prime-specimen/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-on-the-map",
+   "title": "Gamer Guides: on-the-map",
+   "url": "https://gamer-guides.com/arc-raiders/on-the-map/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-stable-housing",
+   "title": "Gamer Guides: stable-housing",
+   "url": "https://gamer-guides.com/arc-raiders/stable-housing/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-a-rising-tide",
+   "title": "Gamer Guides: a-rising-tide",
+   "url": "https://gamer-guides.com/arc-raiders/a-rising-tide/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-test-case",
+   "title": "Gamer Guides: test-case",
+   "url": "https://gamer-guides.com/arc-raiders/test-case/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-clamoring-for-attention",
+   "title": "Gamer Guides: clamoring-for-attention",
+   "url": "https://gamer-guides.com/arc-raiders/clamoring-for-attention/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-waking-the-grid",
+   "title": "Gamer Guides: waking-the-grid",
+   "url": "https://gamer-guides.com/arc-raiders/waking-the-grid/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-settled-in-full",
+   "title": "Gamer Guides: settled-in-full",
+   "url": "https://gamer-guides.com/arc-raiders/settled-in-full/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-collision-course",
+   "title": "Gamer Guides: collision-course",
+   "url": "https://gamer-guides.com/arc-raiders/collision-course/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-to-the-skies",
+   "title": "Gamer Guides: to-the-skies",
+   "url": "https://gamer-guides.com/arc-raiders/to-the-skies/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-belly-of-the-beast",
+   "title": "Gamer Guides: belly-of-the-beast",
+   "url": "https://gamer-guides.com/arc-raiders/belly-of-the-beast/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-celestes-teenage-rebellion",
+   "title": "Gamer Guides: celestes-teenage-rebellion",
+   "url": "https://gamer-guides.com/arc-raiders/celestes-teenage-rebellion/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-bait-fetch-blast",
+   "title": "Gamer Guides: bait-fetch-blast",
+   "url": "https://gamer-guides.com/arc-raiders/bait-fetch-blast/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-divided",
+   "title": "Gamer Guides: divided",
+   "url": "https://gamer-guides.com/arc-raiders/divided/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-nothing-gained",
+   "title": "Gamer Guides: nothing-gained",
+   "url": "https://gamer-guides.com/arc-raiders/nothing-gained/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-when-everything-falls",
+   "title": "Gamer Guides: when-everything-falls",
+   "url": "https://gamer-guides.com/arc-raiders/when-everything-falls/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
+   "id": "mq-src-gg-disrupting-the-frigate",
+   "title": "Gamer Guides: disrupting-the-frigate",
+   "url": "https://gamer-guides.com/arc-raiders/disrupting-the-frigate/",
+   "kind": "article",
+   "author": "Gamer Guides",
+   "date": null
+  },
+  {
    "id": "mq-src-quest-hatch-repairs",
    "title": "ARC Raiders Wiki: Hatch Repairs",
    "url": "https://arcraiders.wiki/wiki/Hatch_Repairs",
@@ -1523,7 +2763,7 @@
     },
     {
      "label": "Hatches",
-     "value": "Sunroof Hatch, Pump House Hatch, Spillway Hatch, Good Old Baron's Hatch"
+     "value": "Sunroof Hatch, Pump House Hatch, Spillway Hatch (also called Red Lakes Hatch), Good Old Baron's Hatch"
     },
     {
      "label": "Keys",
@@ -1532,6 +2772,42 @@
     {
      "label": "Conditions",
      "value": "Night Raid, Electromagnetic Storm, Cold Snap, Hurricane, Close Scrutiny, ARC Frigate, Ceasefire, Lush Blooms, Prospecting Probes, Husk Graveyard, Uncovered Caches, Harvester, Matriarch"
+    },
+    {
+     "label": "Where exits are",
+     "value": "North Complex Elevator at Generator Hall; Central Swamp Lift north of Water Treatment Control; Water Treatment Elevator west of Primary Facility; Red Lakes Balcony Lift northwest of Electrical Tower"
+    },
+    {
+     "label": "Where hatches are",
+     "value": "Sunroof Hatch at Ben Welder's Sunroof; Pump House Hatch south of East Broken Bridge; Spillway Hatch (also called Red Lakes Hatch) northeast of Red Lakes Balcony; Good Old Baron's Hatch north of Water Towers"
+    },
+    {
+     "label": "More places",
+     "value": "Ben Welder's Sunroof, Red Lakes Balcony, Generator Hall"
+    },
+    {
+     "label": "Weapon cases",
+     "value": "125 spots, most at Formicai Outpost (22), Floodgates (21), South Swamp Outpost (17), Raider Outpost East (14)"
+    },
+    {
+     "label": "Security lockers",
+     "value": "22 spots, most at Research & Administration and Control Tower (6), Testing Annex (5), Hydroponic Dome Complex (5), Power Generation Complex (3)"
+    },
+    {
+     "label": "Medical crates",
+     "value": "50 spots, most at Research & Administration and Control Tower (11), Hydroponic Dome Complex (7), Testing Annex (4), Pipeline Tower (3)"
+    },
+    {
+     "label": "Field Depots",
+     "value": "6 spots, most at Hydroponic Dome Complex (1), Primary Facility (1), Red Lakes Balcony (1), Electrical Substation (1)"
+    },
+    {
+     "label": "Big ARC",
+     "value": "Bastion (Hydroponic Dome Complex, Pipeline Tower, Red Lakes Balcony); Bombardier (Hydroponic Dome Complex, Primary Facility, Red Lakes Balcony); Rocketeer (Hydroponic Dome Complex, Primary Facility, Power Generation Complex); Sentinel (Research & Administration and Control Tower, Floodgates, The Breach); Shredder (Power Generation Complex, Hydroponic Dome Complex, Controlled Access Zone); Queen (East Broken Bridge); Matriarch (Electrical Substation); Turbine (Hydroponic Dome Complex, Red Lakes Balcony, Research & Administration)"
+    },
+    {
+     "label": "Plants",
+     "value": "Moss (Hydroponic Dome Complex, Wreckage); Mushroom (Hydroponic Dome Complex, Water Treatment Control); Apricot (Electrical Tower, East Broken Bridge); Prickly Pear (Raider Outpost East, West Broken Bridge); Great Mullein (Water Treatment Control, Hydroponic Dome Complex); Agave (Ben Welder's Sunroof, Pale Apartments)"
     }
    ],
    "tips": [
@@ -1544,7 +2820,8 @@
     "mq-src-wiki-maps",
     "mq-src-wiki-quests",
     "mq-src-yt-caz",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-mf-maps"
    ]
   },
   {
@@ -1589,6 +2866,42 @@
     {
      "label": "Conditions",
      "value": "Night Raid, Cold Snap, Hurricane, Close Scrutiny, ARC Frigate, Ceasefire, Bird City, Lush Blooms, Prospecting Probes, Husk Graveyard, Uncovered Caches"
+    },
+    {
+     "label": "Where exits are",
+     "value": "Northern Station east of Library; Western Station at Piazza Roma; Eastern Station north of Red Tower; Southern Station at Plaza Rosa"
+    },
+    {
+     "label": "Where hatches are",
+     "value": "Collapsed Supermarket Hatch at Market Ruins; Train Station Hatch at Marano Station; Highway Overpass Hatch at Town Hall; Old Town Hatch northeast of Abandoned Highway Camp"
+    },
+    {
+     "label": "More places",
+     "value": "Market Ruins, Dune's End, Warehouse, Marano Station, Su Durante Warehouses, Gas Station, Buried Properties, Main Street, Corso da Vinci, Church Ruins, Abandoned Highway Camp, Maintenance Depot"
+    },
+    {
+     "label": "Weapon cases",
+     "value": "48 spots, most at Santa Maria Houses (6), Piazza Arbusto (6), Grandioso Apartments (5), Piazza Roma (4)"
+    },
+    {
+     "label": "Security lockers",
+     "value": "19 spots, most at Piazza Arbusto (3), Piazza Roma (3), Santa Maria Houses (2), Hospital (2)"
+    },
+    {
+     "label": "Medical crates",
+     "value": "41 spots, most at Piazza Arbusto (6), Town Hall (5), Parking Garage (5), Red Tower (3)"
+    },
+    {
+     "label": "Field Depots",
+     "value": "3 spots at Main Street (1), Buried Properties (1), Hospital (1)"
+    },
+    {
+     "label": "Big ARC",
+     "value": "Bastion (Red Tower, Parking Garage, Marano Park); Bombardier (Marano Park, Parking Garage, Main Street); Rocketeer (Piazza Roma, Santa Maria Houses, Hospital); Sentinel (Piazza Arbusto, Town Hall, Abandoned Highway Camp); Shredder (Piazza Arbusto, Grandioso Apartments, Red Tower); Turbine (Marano Park, Gas Station, Piazza Arbusto)"
+    },
+    {
+     "label": "Plants",
+     "value": "Moss (Grandioso Apartments, Piazza Roma); Apricot (Marano Park, Plaza Rosa); Lemon (Grandioso Apartments, Marano Park); Prickly Pear (Plaza Rosa, Red Tower); Great Mullein (Galleria, Marano Station); Agave (Buried Properties, Church Ruins)"
     }
    ],
    "tips": [
@@ -1600,6 +2913,7 @@
     "mq-src-wiki-maps",
     "mq-src-yt-buried",
     "mq-src-wiki-bird",
+    "mq-src-mf-maps",
     "mq-src-dataset"
    ]
   },
@@ -1645,6 +2959,42 @@
     {
      "label": "Conditions",
      "value": "Night Raid, Electromagnetic Storm, Cold Snap, Hurricane, Hidden Bunker, Close Scrutiny, ARC Frigate, Ceasefire, Lush Blooms, Prospecting Probes, Husk Graveyard, Uncovered Caches, Launch Tower Loot, Harvester, Matriarch"
+    },
+    {
+     "label": "Where exits are",
+     "value": "Central Elevator north of Launch Towers; West Elevator west of Departure Building; South Elevator east of Fuel Lines; East Elevator northeast of Container Storage"
+    },
+    {
+     "label": "Where hatches are",
+     "value": "Trench Hatch West at West Container Yard; Trench Hatch East at East Container Yard; Departures Hatch north of Control Tower A6; Control Hatch at Control Tower A6"
+    },
+    {
+     "label": "More places",
+     "value": "Car Park, Fuel Depot, Jiangsu Warehouse, Water Towers, West Container Yard, Fuel Processing, West Hangar, East Hangar, The Trench, Little Hangar, East Container Yard, East Plains Warehouse, Fuel Lines, Communications Tower, Service Buildings, Security Checkpoint, Staff Parking, Maintenance Hangar, Electrical Substation, Fuel Storage"
+    },
+    {
+     "label": "Weapon cases",
+     "value": "41 spots, most at Departure Building (8), Fuel Lines (6), Launch Towers (5), Arrival Building (4)"
+    },
+    {
+     "label": "Security lockers",
+     "value": "20 spots, most at Arrival Building (4), Shipping Warehouse (2), Control Tower A6 (2), Launch Towers (2)"
+    },
+    {
+     "label": "Medical crates",
+     "value": "24 spots, most at Control Tower A6 (5), Departure Building (4), Arrival Building (3), Launch Towers (3)"
+    },
+    {
+     "label": "Field Depots",
+     "value": "5 spots, most at Car Park (1), Maintenance Hangar (1), Fuel Lines (1), East Plains Warehouse (1)"
+    },
+    {
+     "label": "Big ARC",
+     "value": "Bastion (Departure Building, Control Tower A6, North Trench Tower); Bombardier (Departure Building, Control Tower A6, West Container Yard); Rocketeer (Launch Towers, Rocket Assembly, Control Tower A6); Sentinel (Container Storage, South Trench Tower, Departure Building); Shredder (Departure Building, Shipping Warehouse, Vehicle Maintenance); Queen (Maintenance Hangar); Matriarch (Launch Towers); Turbine (Fuel Lines, Car Park, Departure Building)"
+    },
+    {
+     "label": "Plants",
+     "value": "Moss (Communications Tower, East Plains Warehouse); Mushroom (Launch Towers, Arrival Building); Apricot (Communications Tower, East Plains Warehouse); Lemon (Car Park, Staff Parking); Olives (West Container Yard); Prickly Pear (Staff Parking, Container Storage); Great Mullein (Maintenance Hangar, Departure Building); Agave (Staff Parking, Fuel Depot)"
     }
    ],
    "tips": [
@@ -1655,6 +3005,7 @@
     "mq-src-wiki-space",
     "mq-src-wiki-maps",
     "mq-src-yt-space",
+    "mq-src-mf-maps",
     "mq-src-dataset"
    ]
   },
@@ -1700,6 +3051,42 @@
     {
      "label": "Conditions",
      "value": "Night Raid, Electromagnetic Storm, Cold Snap, Hurricane, Locked Gate, Close Scrutiny, ARC Frigate, Ceasefire, Lush Blooms, Prospecting Probes, Husk Graveyard, Uncovered Caches, Harvester, Matriarch"
+    },
+    {
+     "label": "Where exits are",
+     "value": "Cliffside Airshaft west of Security Wing; Warehouse Airshaft northeast of Maintenance Wing; Forest Airshaft northwest of Highway Collapse; Overlook Airshaft at Maintenance Bunker"
+    },
+    {
+     "label": "Where hatches are",
+     "value": "Lucky Hatch northwest of Reinforced Reception; Reinforced Hatch northwest of Adorned Wreckage; Prefab Hatch at Abandoned Housing Project; Fragrant Hatch north of Olive Grove"
+    },
+    {
+     "label": "More places",
+     "value": "Outer Gates"
+    },
+    {
+     "label": "Weapon cases",
+     "value": "35 spots, most at Data Vault (5), Maintenance Wing (4), Raider's Refuge (3), Checkpoint (3)"
+    },
+    {
+     "label": "Security lockers",
+     "value": "22 spots, most at Security Wing (5), Maintenance Wing (4), Pilgrim's Peak (2), Data Vault (2)"
+    },
+    {
+     "label": "Medical crates",
+     "value": "28 spots, most at Maintenance Wing (6), Security Wing (4), Pilgrim's Peak (3), Adorned Wreckage (3)"
+    },
+    {
+     "label": "Field Depots",
+     "value": "None marked"
+    },
+    {
+     "label": "Big ARC",
+     "value": "Bastion (Checkpoint, Outer Gates, Traffic Tunnel); Bombardier (Checkpoint, Raider's Refuge, Maintenance Wing); Rocketeer (Checkpoint, Maintenance Wing, Maintenance Bunker); Sentinel (Outer Gates, Traffic Tunnel, Pilgrim's Peak); Shredder (Security Wing, Reinforced Reception); Queen (Trapper's Glade); Matriarch (Security Wing); Turbine (Adorned Wreckage, Pilgrim's Peak, Ridgeline)"
+    },
+    {
+     "label": "Plants",
+     "value": "Moss (Adorned Wreckage, Raider's Refuge); Mushroom (Traffic Tunnel, Headhouse); Apricot (Olive Grove, Village); Lemon (Ruined Homestead, Village); Olives (Olive Grove, Village); Great Mullein (Trapper's Glade, Raider's Refuge)"
     }
    ],
    "tips": [
@@ -1713,6 +3100,7 @@
     "mq-src-wiki-maps",
     "mq-src-yt-bluepuz",
     "mq-src-off-2100",
+    "mq-src-mf-maps",
     "mq-src-dataset"
    ]
   },
@@ -1758,6 +3146,42 @@
     {
      "label": "Conditions",
      "value": "Night Raid, Cold Snap, Ceasefire, Lush Blooms, Prospecting Probes, Husk Graveyard, Uncovered Caches"
+    },
+    {
+     "label": "Where exits are",
+     "value": "Customs Elevator at Customs House; Seaside Elevator southwest of Wreckage"
+    },
+    {
+     "label": "Where hatches are",
+     "value": "Saltswept Hatch at Wharf; Hilltop Hatch west of Railyard; Weighbridge Hatch at Transfer Depot"
+    },
+    {
+     "label": "More places",
+     "value": "Wavebreaker, Beach Bar, Poolside, Tennis Court, Special Handling Tunnel, Marano Road"
+    },
+    {
+     "label": "Weapon cases",
+     "value": "47 spots, most at Stacking Yard (16), Hotel Panorama Azzurro (14), Port Authority Building (8), Customs House (3)"
+    },
+    {
+     "label": "Security lockers",
+     "value": "12 spots, most at Stacking Yard (5), Port Authority Building (3), Hotel Panorama Azzurro (2), Transfer Depot (1)"
+    },
+    {
+     "label": "Medical crates",
+     "value": "44 spots, most at Hotel Panorama Azzurro (12), Stacking Yard (11), Port Authority Building (8), Wavebreaker (4)"
+    },
+    {
+     "label": "Field Depots",
+     "value": "1 spot at Dried Riverbed (1)"
+    },
+    {
+     "label": "Big ARC",
+     "value": "Bastion (Hotel Panorama Azzurro, Stacking Yard, Dried Riverbed); Bombardier (Wreckage, Customs House, Dried Riverbed); Rocketeer (Wreckage, Dried Riverbed, Special Handling Tunnel); Turbine (Railyard, Stacking Yard, Transfer Depot)"
+    },
+    {
+     "label": "Plants",
+     "value": "Moss (Dried Riverbed, Wharf); Mushroom (Wavebreaker, Dried Riverbed); Apricot (Dried Riverbed); Prickly Pear (Dried Riverbed, Marano Road); Great Mullein (Hotel Panorama Azzurro, Dried Riverbed); Agave (Dried Riverbed, Azzurro Beach)"
     }
    ],
    "tips": [
@@ -1769,6 +3193,7 @@
     "mq-src-wiki-riven",
     "mq-src-wiki-maps",
     "mq-src-yt-rivroute",
+    "mq-src-mf-maps",
     "mq-src-dataset"
    ]
   },
@@ -1793,11 +3218,11 @@
     },
     {
      "label": "Medium loot",
-     "value": "Assembly Workshops (technological); Lobby and Security Bridge (security, technological); Sandbox (mechanical, technological)"
+     "value": "Assembly Workshops (technological); Lobby and Security Bridge (security, technological); Loading Bay (industrial)"
     },
     {
      "label": "Other places",
-     "value": "Assembly (technological, exodus); Loading Bay (industrial); Business Center (exodus, commercial); Communications (electrical, technological); Atrium (commercial); Eastern Tunnel (electrical, old world); Western Tunnel (electrical); Lobby Metro (industrial, technological)"
+     "value": "Sandbox (mechanical, technological); Assembly (technological, exodus); Business Center (exodus, commercial); Communications (electrical, technological); Atrium (commercial); Eastern Tunnel (electrical, old world); Western Tunnel (electrical); Lobby Metro (industrial, technological)"
     },
     {
      "label": "Exits",
@@ -1814,6 +3239,42 @@
     {
      "label": "Conditions",
      "value": "Night Raid, Ceasefire"
+    },
+    {
+     "label": "Where exits are",
+     "value": "Lobby Metro Station north of Lobby Metro; Loading Bay Metro Station south of Cargo Dock A; Seed Vault Airshaft northwest of Seed Vault"
+    },
+    {
+     "label": "Where hatches are",
+     "value": "Assembly Hatch north of Collapsed Tunnel; Sandbox Hatch southwest of Robotic Sandbox B; Eastern Tunnel Hatch south of Eastern Tunnel"
+    },
+    {
+     "label": "More places",
+     "value": "Robotic Sandbox B, Robotic Sandbox A, Control Room, Logistics Admin, Collapsed Tunnel, Viewing Deck, Cargo Dock A, Cargo Dock B, Central Corridor, Assembly Line, Cafeteria, Auditorium, Business Lounge"
+    },
+    {
+     "label": "Weapon cases",
+     "value": "27 spots, most at Lobby (5), Loading Bay (3), Auditorium (3), Seed Vault (3)"
+    },
+    {
+     "label": "Security lockers",
+     "value": "14 spots, most at Lobby (3), Central Corridor (2), Control Room (2), Assembly Workshop (1)"
+    },
+    {
+     "label": "Medical crates",
+     "value": "40 spots, most at Medical Research (9), Lobby (5), Assembly Workshop (3), Business Center (3)"
+    },
+    {
+     "label": "Field Depots",
+     "value": "None marked"
+    },
+    {
+     "label": "Big ARC",
+     "value": "Bastion (Loading Bay); Sentinel (Atrium, Cafeteria); Shredder (Lobby, Cultural Archives, Medical Research)"
+    },
+    {
+     "label": "Plants",
+     "value": "Great Mullein (Lobby Metro, Atrium)"
     }
    ],
    "tips": [
@@ -1824,7 +3285,8 @@
     "mq-src-wiki-stella",
     "mq-src-wiki-maps",
     "mq-src-yt-stella",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-mf-maps"
    ]
   },
   {
@@ -1869,19 +3331,58 @@
     {
      "label": "Conditions",
      "value": "Night Raid, Snowblind, ARC Frigate, Ceasefire, Uncovered Caches, Redirection"
+    },
+    {
+     "label": "Where exits are",
+     "value": "Northern Transceiver at Frozen River; Reckless Transceiver at Piazza della Rupe; Supermarket Transceiver at Commissary Supermarket; Glacial Transceiver north of Frozen River"
+    },
+    {
+     "label": "Where hatches are",
+     "value": "None"
+    },
+    {
+     "label": "More places",
+     "value": "Transit Tunnel, Deep-Space Telescope, Controlled Receiving Facility"
+    },
+    {
+     "label": "Weapon cases",
+     "value": "71 spots, most at Old Town (11), Railyard (11), Cielo Sereno Observatory (7), Commissary Supermarket (7)"
+    },
+    {
+     "label": "Security lockers",
+     "value": "19 spots, most at Old Town (4), Railyard (4), Dispatch Tower (2), Electrical Substation (1)"
+    },
+    {
+     "label": "Medical crates",
+     "value": "66 spots, most at Old Town (12), Commissary Supermarket (6), Researcher Lodgings (6), Frozen River (6)"
+    },
+    {
+     "label": "Field Depots",
+     "value": "None marked"
+    },
+    {
+     "label": "Big ARC",
+     "value": "Bastion (Researcher Lodgings, Cielo Sereno Observatory, Transit Tunnel); Bombardier (Dispatch Tower, Old Town, Cielo Sereno Observatory); Sentinel (Railyard, Piazza della Rupe, Frozen River); Shredder (Commissary Supermarket, Old Town, Fallen Emperor); Queen (Dispatch Tower, Piazza della Rupe, Railroad Junction); Turbine (Almatera Station, Railyard, Commissary Supermarket); Hydra (Fallen Emperor); Bully (Frozen River, Commissary Supermarket, Dispatch Tower); Skulker (Frozen River, Old Hamlet, Dispatch Tower)"
+    },
+    {
+     "label": "Plants",
+     "value": "Moss (Fallen Emperor, Frozen River); Mushroom (Porta Benvenuti); Great Mullein (Commissary Supermarket, Old Town)"
     }
    ],
    "tips": [
     "Leave the open within about a minute when a Flash Freeze hits. Storm Huts only open during one, so being near a hut is a reason to stay out.",
     "The transceiver calls a gondola that lands about 100 to 150 metres away. Look for green smoke and light, and expect it to wait about two minutes.",
     "Once someone boards, the gondola countdown drops to about ten seconds.",
-    "Trucks and carriages under the Railyard, the Old Town pharmacy and the Supermarket basement hold loot that is not marked on the map."
+    "Trucks and carriages under the Railyard, the Old Town pharmacy and the Supermarket basement hold loot that is not marked on the map.",
+    "Storm Huts stand by Researcher Lodgings, Dispatch Tower, Frozen River, the Observatory, the Supermarket, Railroad Junction, the Controlled Receiving Facility, Old Town and the Freight Terminal."
    ],
    "sources": [
     "mq-src-wiki-pendola",
     "mq-src-wiki-maps",
     "mq-src-yt-gondola",
     "mq-src-yt-secret",
+    "mq-src-mf-maps",
+    "mq-src-hub-snow",
     "mq-src-beebom",
     "mq-src-altchar",
     "mq-src-gamesgg",
@@ -1930,6 +3431,42 @@
     {
      "label": "Conditions",
      "value": "None"
+    },
+    {
+     "label": "Where exits are",
+     "value": "None"
+    },
+    {
+     "label": "Where hatches are",
+     "value": "None"
+    },
+    {
+     "label": "More places",
+     "value": "None"
+    },
+    {
+     "label": "Weapon cases",
+     "value": "None"
+    },
+    {
+     "label": "Security lockers",
+     "value": "None"
+    },
+    {
+     "label": "Medical crates",
+     "value": "None"
+    },
+    {
+     "label": "Field Depots",
+     "value": "None"
+    },
+    {
+     "label": "Big ARC",
+     "value": "None"
+    },
+    {
+     "label": "Plants",
+     "value": "None"
     }
    ],
    "tips": [
@@ -1973,6 +3510,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Bring a key if you have one. This is the best normal condition to spend it in."
     }
@@ -1982,7 +3523,9 @@
    ],
    "sources": [
     "mq-src-wiki-night",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2017,6 +3560,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "A blue glow on the ground marks where lightning is about to hit. Move off it."
     }
@@ -2027,7 +3574,9 @@
    ],
    "sources": [
     "mq-src-wiki-emstorm",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2062,6 +3611,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Move between buildings to warm up, and carry extra healing for outdoor routes."
     }
@@ -2073,7 +3626,9 @@
    "sources": [
     "mq-src-wiki-cold",
     "mq-src-yt-rivcold",
-    "mq-src-wiki-ff26"
+    "mq-src-wiki-ff26",
+    "mq-src-off-schedule",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2108,6 +3663,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Find a Storm Hut Override Code in containers or by digging with a Mountaineer's Detector, then open a hut. Codes expire if you extract with them."
     }
@@ -2115,13 +3674,18 @@
    "tips": [
     "Bring several Mountaineer's Detectors and at least two stacks of Herbal Bandages.",
     "Avalanche poles mark small groups of dig spots.",
-    "Red flashing lights and beeping mark a locked hut.",
-    "One creator estimates one code per 15 to 20 digs."
+    "Red lights and beeping mark a locked hut. There are nine huts.",
+    "Guides differ on how common codes are: from one in 6 digs to one in 20.",
+    "Small containers in the Commissary Supermarket can hold a code too."
    ],
    "sources": [
     "mq-src-wiki-snowblind",
     "mq-src-off-290",
-    "mq-src-yt-snow"
+    "mq-src-yt-snow",
+    "mq-src-off-schedule",
+    "mq-src-coe-snow",
+    "mq-src-cix-huts",
+    "mq-src-hub-snow"
    ]
   },
   {
@@ -2156,6 +3720,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Search for First Wave Caches and keep something solid between you and the wind."
     }
@@ -2165,7 +3733,9 @@
    ],
    "sources": [
     "mq-src-wiki-hurricane",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2200,17 +3770,26 @@
      "value": "40 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
-     "value": "Activate four rooftop antennas near the middle of the map. Each needs two interactions: the first calls Wasps and Hornets, the second completes it. Then stay beside a bunker terminal until its download ends. Each terminal works once."
+     "value": "Activate four rooftop antennas near the middle of the map. Each needs two interactions: the first calls Wasps and Hornets, the second completes it. Then stay beside a bunker terminal until its download ends. Each terminal works once. The bunker is southwest of the Departure Building, between Fuel Processing and Fuel Lines."
     }
    ],
    "tips": [
     "Zoom the map all the way out to see antennas that still need doing.",
     "Walking away from a download cancels it and locks that terminal.",
-    "Two Bastions and a Bombardier patrol the entrances just west of the Departure Building."
+    "Two Bastions and a Bombardier patrol the two entrances.",
+    "Everyone in the lobby is told when the bunker opens, so expect players waiting outside."
    ],
    "sources": [
-    "mq-src-wiki-bunker"
+    "mq-src-wiki-bunker",
+    "mq-src-off-schedule",
+    "mq-src-ig-bunker",
+    "mq-src-nerd-bunker",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2245,6 +3824,10 @@
      "value": "40 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Collect a code from Raider's Refuge, Pilgrim's Peak, Reinforced Reception and the Ancient Fort. Enter them in the Gate Control Room to open the gate at Checkpoint."
     }
@@ -2254,7 +3837,10 @@
     "Codes turn into expired codes if you take them home."
    ],
    "sources": [
-    "mq-src-wiki-gate"
+    "mq-src-wiki-gate",
+    "mq-src-off-schedule",
+    "mq-src-gr-gate",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2289,17 +3875,25 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Go to a red beam, clear the Vaporizers, breach the pylon whose platform is out, take the loot and leave. A pylon left for about five minutes launches away."
     }
    ],
    "tips": [
     "Do not spend keys here, because key rooms are already open.",
-    "The first breach is loud and calls a swarm. Smoke or a cloak helps you walk away."
+    "The first breach is loud and calls a swarm. Smoke or a cloak helps you walk away.",
+    "Assessors keep landing through the raid, starting a few minutes in. Wait for the platform to fan out before you breach."
    ],
    "sources": [
     "mq-src-wiki-scrutiny",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-pcg-scrutiny",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2334,17 +3928,27 @@
      "value": "35 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Ride an ARC Reclaimer up to the ship's landing. Destroy the outside Power Cores, clear the inner rooms, destroy the last cores, undo four latches, breach the two round latches, then ride the Cargo down and loot it."
     }
    ],
    "tips": [
     "Bring a Grappling Hook or Snap Hook. It skips the lower elevator.",
-    "Some buttons need two players at the same time."
+    "Three pedestals must be held at the same time to raise the lower core tower, and the latches near the end need two people each, so a solo run needs help or a climbing route.",
+    "Move Amplification Modules to your safe pocket straight away.",
+    "Shoot yellow buttons to fold out steps, stop fans or open doors. Shoot orange cores to destroy them."
    ],
    "sources": [
     "mq-src-wiki-frigate",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-ig-frigate",
+    "mq-src-ath-frigate",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2379,6 +3983,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Pick the map that shows Ceasefire on the map screen. It is the calmest way to learn a map and finish quests."
     }
@@ -2389,7 +3997,8 @@
    "sources": [
     "mq-src-wiki-ceasefire",
     "mq-src-off-290",
-    "mq-src-off-pve"
+    "mq-src-off-pve",
+    "mq-src-off-schedule"
    ]
   },
   {
@@ -2424,6 +4033,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Use ziplines or a hook to reach rooftops and search the chimney nests."
     }
@@ -2433,7 +4046,9 @@
    ],
    "sources": [
     "mq-src-wiki-bird",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2468,6 +4083,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Farm fruit, mushrooms and baskets in green areas."
     }
@@ -2477,7 +4096,9 @@
    ],
    "sources": [
     "mq-src-wiki-lush",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2512,6 +4133,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Clear the Wasps first, then breach the Probe."
     }
@@ -2521,7 +4146,9 @@
    ],
    "sources": [
     "mq-src-wiki-probes",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2529,7 +4156,7 @@
    "kind": "event",
    "name": "Husk Graveyard",
    "group": null,
-   "summary": "Many more Wasp, Rocketeer and Courier husks to loot.",
+   "summary": "Many more Wasp, Rocketeer and Courier husks to loot. Embark's live schedule did not list it on December 23, 2026, so you may not see it for now.",
    "facts": [
     {
      "label": "Type",
@@ -2556,6 +4183,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Not on Embark's current list"
+    },
+    {
      "label": "How it works",
      "value": "Move from husk to husk for ARC parts."
     }
@@ -2565,7 +4196,10 @@
    ],
    "sources": [
     "mq-src-wiki-husk",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-tc-cond",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2573,7 +4207,7 @@
    "kind": "event",
    "name": "Uncovered Caches",
    "group": null,
-   "summary": "Many more Raider Caches with better loot.",
+   "summary": "Many more Raider Caches with better loot. Embark's live schedule did not list it on December 23, 2026, so you may not see it for now.",
    "facts": [
     {
      "label": "Type",
@@ -2600,6 +4234,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Not on Embark's current list"
+    },
+    {
      "label": "How it works",
      "value": "Listen for a cache and open it quickly. It explodes if left too long."
     }
@@ -2609,7 +4247,10 @@
    ],
    "sources": [
     "mq-src-wiki-caches",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-tc-cond",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2644,6 +4285,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Put a fuel cell in the generator at the base to open the zipline doors, then ride up."
     }
@@ -2653,7 +4298,9 @@
    ],
    "sources": [
     "mq-src-wiki-launch",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2688,17 +4335,25 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
-     "value": "Slip past the Queen, enter a ground-level vent, insert three fusion cores, then destroy twelve yellow targets. Three containers drop."
+     "value": "Slip past the Queen and get in by a pried door or an air vent. Put three fuel cells in the central terminal, then shoot the yellow targets that come out of the walls. If the fire trap throws the cells out, plug them back in. Three containers open at the end."
     }
    ],
    "tips": [
     "You do not have to kill the Queen.",
-    "Watch her patrol for about 30 seconds before you run in, or use smoke or a cloak."
+    "Watch her patrol for about 30 seconds before you run in, or use smoke or a cloak.",
+    "Yellow console lights warn of the fire trap and blue lights warn of the electric one."
    ],
    "sources": [
     "mq-src-wiki-harvester",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-gr-harvester",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2733,6 +4388,10 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
      "value": "Stay in hard cover from the missiles, break leg joints and face plates, then burst the core. Shots from outside her shield do nothing."
     }
@@ -2742,7 +4401,9 @@
    ],
    "sources": [
     "mq-src-wiki-matriarch",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2777,16 +4438,24 @@
      "value": "30 minutes"
     },
     {
+     "label": "In rotation",
+     "value": "Yes"
+    },
+    {
      "label": "How it works",
-     "value": "Loot an Emperor Beacon, deploy it, stand clear while the Payload lands, then breach it."
+     "value": "Go to a red beam or relay icon and search the Damaged Emperor Relay for an Emperor Beacon. Deploy it under open sky, stand clear while the Payload lands, then breach it."
     }
    ],
    "tips": [
-    "Call the Payload close to your extraction. It can hold the Emperor Gateway Conduit blueprint."
+    "Call the Payload close to your extraction. It can hold the Emperor Gateway Conduit blueprint.",
+    "The beam and the landing are visible across the map. Update 2.3.0 lowered the chance of the Conduit blueprint from Payloads."
    ],
    "sources": [
     "mq-src-wiki-redirection",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-off-schedule",
+    "mq-src-mf-redirection",
+    "mq-src-ath-conditions"
    ]
   },
   {
@@ -2830,10 +4499,12 @@
     }
    ],
    "tips": [
-    "A spare Hatch Key is in a small box near the hatch. You can claim it once."
+    "A spare Hatch Key is right by the hatch. The wiki says a small box and another guide says a broken drone, so check both. You can claim it once."
    ],
    "sources": [
-    "mq-src-quest-hatch-repairs"
+    "mq-src-quest-hatch-repairs",
+    "mq-src-mf-quests",
+    "mq-src-gg-hatch-repairs"
    ]
   },
   {
@@ -2876,9 +4547,13 @@
      "value": "Hatch Repairs, The Right Tool, Safe Passage, In My Image"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Dam south of Raider Outpost East."
+   ],
    "sources": [
-    "mq-src-quest-a-bad-feeling"
+    "mq-src-quest-a-bad-feeling",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-bad-feeling"
    ]
   },
   {
@@ -2921,9 +4596,13 @@
      "value": "Mixed Signals, What We Left Behind, Clamoring for Attention"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Blue Gate at Barren Clearing; Dam at The Breach, at Old Battleground, at Water Treatment Control; Spaceport west of Vehicle Maintenance, north of Fuel Storage, east of Fuel Depot."
+   ],
    "sources": [
-    "mq-src-quest-dormant-barons"
+    "mq-src-quest-dormant-barons",
+    "mq-src-mf-quests",
+    "mq-src-gg-dormant-barons"
    ]
   },
   {
@@ -2967,10 +4646,13 @@
     }
    ],
    "tips": [
-    "Flip the switch on the first floor of Pattern House, then take the zipline to the roof for the antenna."
+    "Find the switch low in Pattern House, in a dark room beside the main stairs, then take the zipline to the roof for the antenna. Guides disagree on whether that is the ground or first floor.",
+    "Community map markers: Dam at Pattern House."
    ],
    "sources": [
-    "mq-src-quest-our-presence-up-there"
+    "mq-src-quest-our-presence-up-there",
+    "mq-src-mf-quests",
+    "mq-src-gg-our-presence-up-there"
    ]
   },
   {
@@ -3014,10 +4696,13 @@
     }
    ],
    "tips": [
-    "The item to harvest is on the top floor."
+    "The item to harvest is on the top floor.",
+    "Community map markers: Dam at Control Tower."
    ],
    "sources": [
-    "mq-src-quest-a-balanced-harvest"
+    "mq-src-quest-a-balanced-harvest",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-balanced-harvest"
    ]
   },
   {
@@ -3064,7 +4749,9 @@
     "The data is on a computer in the northwest dome. The nearest Field Depot for the upload is southwest of it."
    ],
    "sources": [
-    "mq-src-quest-untended-garden"
+    "mq-src-quest-untended-garden",
+    "mq-src-mf-quests",
+    "mq-src-gg-untended-garden"
    ]
   },
   {
@@ -3108,10 +4795,13 @@
     }
    ],
    "tips": [
-    "The room with the view faces the park, on the north side, on the floor where the up and down ziplines meet."
+    "The room with the view faces the park, on the north side. Guides disagree on the floor, so check each room on that side.",
+    "Community map markers: Buried City at Research."
    ],
    "sources": [
-    "mq-src-quest-the-root-of-the-matter"
+    "mq-src-quest-the-root-of-the-matter",
+    "mq-src-mf-quests",
+    "mq-src-gg-the-root-of-the-matter"
    ]
   },
   {
@@ -3154,9 +4844,13 @@
      "value": "Water Troubles"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City northeast of Grandioso Apartments, at Grandioso Apartments."
+   ],
    "sources": [
-    "mq-src-quest-after-rain-comes"
+    "mq-src-quest-after-rain-comes",
+    "mq-src-mf-quests",
+    "mq-src-gg-after-rain-comes"
    ]
   },
   {
@@ -3199,9 +4893,13 @@
      "value": "Into The Fray"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City at Red Tower."
+   ],
    "sources": [
-    "mq-src-quest-communication-hideout"
+    "mq-src-quest-communication-hideout",
+    "mq-src-mf-quests",
+    "mq-src-gg-communication-hideout"
    ]
   },
   {
@@ -3244,9 +4942,13 @@
      "value": "Power Out"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Spaceport at Departure Building."
+   ],
    "sources": [
-    "mq-src-quest-prescriptions-of-the-past"
+    "mq-src-quest-prescriptions-of-the-past",
+    "mq-src-mf-quests",
+    "mq-src-gg-prescriptions-of-the-past"
    ]
   },
   {
@@ -3290,10 +4992,13 @@
     }
    ],
    "tips": [
-    "The flood access tunnel is on the outer wall of the dam. The intake is on the left at the end of it."
+    "The flood access tunnel is on the outer wall of the dam. The intake is on the left at the end of it.",
+    "Community map markers: Dam at Red Lakes Balcony."
    ],
    "sources": [
-    "mq-src-quest-water-troubles"
+    "mq-src-quest-water-troubles",
+    "mq-src-mf-quests",
+    "mq-src-gg-water-troubles"
    ]
   },
   {
@@ -3337,10 +5042,13 @@
     }
    ],
    "tips": [
-    "Look for the flood spill intake by the swamp."
+    "Look for the flood spill intake by the swamp.",
+    "Community map markers: Dam northeast of Water Treatment Control, east of Water Treatment Control."
    ],
    "sources": [
-    "mq-src-quest-source-of-the-contamination"
+    "mq-src-quest-source-of-the-contamination",
+    "mq-src-mf-quests",
+    "mq-src-gg-source-of-the-contamination"
    ]
   },
   {
@@ -3383,9 +5091,13 @@
      "value": "A Warm Place To Rest"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Spaceport southwest of Launch Towers, south of Shipping Warehouse."
+   ],
    "sources": [
-    "mq-src-quest-switching-the-supply"
+    "mq-src-quest-switching-the-supply",
+    "mq-src-mf-quests",
+    "mq-src-gg-switching-the-supply"
    ]
   },
   {
@@ -3428,9 +5140,13 @@
      "value": "A Symbol of Unification"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City at Grandioso Apartments, southwest of Piazza Roma, south of Piazza Roma, northeast of Grandioso Apartments, at Piazza Roma."
+   ],
    "sources": [
-    "mq-src-quest-unexpected-initiative"
+    "mq-src-quest-unexpected-initiative",
+    "mq-src-mf-quests",
+    "mq-src-gg-unexpected-initiative"
    ]
   },
   {
@@ -3475,7 +5191,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-a-better-use"
+    "mq-src-quest-a-better-use",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-better-use"
    ]
   },
   {
@@ -3518,9 +5236,13 @@
      "value": "Flickering Threat"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Spaceport at Electrical Substation."
+   ],
    "sources": [
-    "mq-src-quest-power-out"
+    "mq-src-quest-power-out",
+    "mq-src-mf-quests",
+    "mq-src-gg-power-out"
    ]
   },
   {
@@ -3565,7 +5287,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-picking-up-the-pieces"
+    "mq-src-quest-picking-up-the-pieces",
+    "mq-src-mf-quests",
+    "mq-src-gg-picking-up-the-pieces"
    ]
   },
   {
@@ -3610,7 +5334,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-trash-into-treasure"
+    "mq-src-quest-trash-into-treasure",
+    "mq-src-mf-quests",
+    "mq-src-gg-trash-into-treasure"
    ]
   },
   {
@@ -3655,7 +5381,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-clearer-skies"
+    "mq-src-quest-clearer-skies",
+    "mq-src-mf-quests",
+    "mq-src-gg-clearer-skies"
    ]
   },
   {
@@ -3700,7 +5428,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-off-the-radar"
+    "mq-src-quest-off-the-radar",
+    "mq-src-mf-quests",
+    "mq-src-gg-off-the-radar"
    ]
   },
   {
@@ -3747,7 +5477,9 @@
     "Any weapon works. Hornets patrol open areas, while Fireballs and Turrets are usually inside buildings."
    ],
    "sources": [
-    "mq-src-quest-the-right-tool"
+    "mq-src-quest-the-right-tool",
+    "mq-src-mf-quests",
+    "mq-src-gg-the-right-tool"
    ]
   },
   {
@@ -3792,7 +5524,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-down-to-earth"
+    "mq-src-quest-down-to-earth",
+    "mq-src-mf-quests",
+    "mq-src-gg-down-to-earth"
    ]
   },
   {
@@ -3837,7 +5571,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-the-trifecta"
+    "mq-src-quest-the-trifecta",
+    "mq-src-mf-quests",
+    "mq-src-gg-the-trifecta"
    ]
   },
   {
@@ -3882,10 +5618,13 @@
    ],
    "tips": [
     "For Spaceport, go up to the large rocket thrusters just southwest of Rocket Assembly.",
-    "A spare Dam Surveillance Key can be at the southern entrance to Water Treatment."
+    "A spare Dam Surveillance Key can be at the southern entrance to Water Treatment.",
+    "Community map markers: Buried City at Space Travel; Dam east of Water Treatment Control; Spaceport northeast of Control Tower A6."
    ],
    "sources": [
-    "mq-src-quest-greasing-her-palms"
+    "mq-src-quest-greasing-her-palms",
+    "mq-src-mf-quests",
+    "mq-src-gg-greasing-her-palms"
    ]
   },
   {
@@ -3893,7 +5632,7 @@
    "kind": "quest",
    "name": "Doctor's Orders",
    "group": "Lance",
-   "summary": "Quest from Lance on any map, with 4 steps. Gives 2,500 XP.",
+   "summary": "Quest from Lance on any map, with 5 steps. Gives 2,500 XP.",
    "facts": [
     {
      "label": "Map",
@@ -3901,7 +5640,7 @@
     },
     {
      "label": "Steps",
-     "value": "1. Obtain 1 Syringe 2. Obtain 2 Antiseptic 3. Obtain 1 Durable Cloth 4. Obtain 1 Great Mullein"
+     "value": "1. Obtain 1 Syringe 2. Obtain 2 Antiseptic 3. Obtain 1 Durable Cloth 4. Obtain 1 Great Mullein 5. Heal any Raider"
     },
     {
      "label": "Hand in",
@@ -3930,7 +5669,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-doctors-orders"
+    "mq-src-quest-doctors-orders",
+    "mq-src-mf-quests",
+    "mq-src-gg-doctors-orders"
    ]
   },
   {
@@ -3973,9 +5714,13 @@
      "value": "Broken Monument"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City at Parking Garage, at Space Travel; Dam at South Swamp Outpost; Spaceport at Container Storage."
+   ],
    "sources": [
-    "mq-src-quest-what-we-left-behind"
+    "mq-src-quest-what-we-left-behind",
+    "mq-src-mf-quests",
+    "mq-src-gg-what-we-left-behind"
    ]
   },
   {
@@ -4020,10 +5765,13 @@
    ],
    "tips": [
     "On Spaceport, the exam room is on the first floor, left of the stairs up from the ground floor.",
-    "On Dam, look for the door with a white cross on green on the first floor."
+    "On Dam, look for the door with a white cross on green on the first floor.",
+    "Community map markers: Buried City at Hospital; Dam at Control Tower; Spaceport at Departure Building."
    ],
    "sources": [
-    "mq-src-quest-medical-merchandise"
+    "mq-src-quest-medical-merchandise",
+    "mq-src-mf-quests",
+    "mq-src-gg-medical-merchandise"
    ]
   },
   {
@@ -4066,9 +5814,13 @@
      "value": "Marked For Death, Straight Record"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Dam at Scrap Yard, at Wreckage."
+   ],
    "sources": [
-    "mq-src-quest-broken-monument"
+    "mq-src-quest-broken-monument",
+    "mq-src-mf-quests",
+    "mq-src-gg-broken-monument"
    ]
   },
   {
@@ -4112,10 +5864,13 @@
     }
    ],
    "tips": [
-    "The cache is outside the north side of the warehouse. Follow the footprints northwest into the dune shrubs."
+    "The cache is outside the warehouse. Look for footprints leading west or northwest into the dune shrubs.",
+    "Community map markers: Buried City at Su Durante Warehouses."
    ],
    "sources": [
-    "mq-src-quest-marked-for-death"
+    "mq-src-quest-marked-for-death",
+    "mq-src-mf-quests",
+    "mq-src-gg-marked-for-death"
    ]
   },
   {
@@ -4158,9 +5913,13 @@
      "value": "Keeping The Memory"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Dam south of West Broken Bridge, southwest of West Broken Bridge, northeast of Hydroponic Dome Complex, at Ruby Residence."
+   ],
    "sources": [
-    "mq-src-quest-straight-record"
+    "mq-src-quest-straight-record",
+    "mq-src-mf-quests",
+    "mq-src-gg-straight-record"
    ]
   },
   {
@@ -4203,9 +5962,13 @@
      "value": "Eyes On The Prize"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City at Marano Station."
+   ],
    "sources": [
-    "mq-src-quest-market-correction"
+    "mq-src-quest-market-correction",
+    "mq-src-mf-quests",
+    "mq-src-gg-market-correction"
    ]
   },
   {
@@ -4248,9 +6011,13 @@
      "value": "Industrial Espionage"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City southwest of Main Street, southwest of Plaza Rosa."
+   ],
    "sources": [
-    "mq-src-quest-eyes-on-the-prize"
+    "mq-src-quest-eyes-on-the-prize",
+    "mq-src-mf-quests",
+    "mq-src-gg-eyes-on-the-prize"
    ]
   },
   {
@@ -4293,9 +6060,13 @@
      "value": "Unexpected Initiative"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City at Gas Station."
+   ],
    "sources": [
-    "mq-src-quest-industrial-espionage"
+    "mq-src-quest-industrial-espionage",
+    "mq-src-mf-quests",
+    "mq-src-gg-industrial-espionage"
    ]
   },
   {
@@ -4338,9 +6109,13 @@
      "value": "Echoes Of Victory Ridge"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Dam at Wreckage."
+   ],
    "sources": [
-    "mq-src-quest-keeping-the-memory"
+    "mq-src-quest-keeping-the-memory",
+    "mq-src-mf-quests",
+    "mq-src-gg-keeping-the-memory"
    ]
   },
   {
@@ -4384,10 +6159,13 @@
     }
    ],
    "tips": [
-    "One spot is under the bridge."
+    "One spot is under the bridge.",
+    "Community map markers: Dam southeast of West Broken Bridge, at Ruby Residence."
    ],
    "sources": [
-    "mq-src-quest-echoes-of-victory-ridge"
+    "mq-src-quest-echoes-of-victory-ridge",
+    "mq-src-mf-quests",
+    "mq-src-gg-echoes-of-victory-ridge"
    ]
   },
   {
@@ -4430,9 +6208,13 @@
      "value": "After Rain Comes, A Balanced Harvest, Back on Top"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City at Galleria; Dam east of Control Tower, at Control Tower; Spaceport at Communications Tower."
+   ],
    "sources": [
-    "mq-src-quest-eyes-in-the-sky"
+    "mq-src-quest-eyes-in-the-sky",
+    "mq-src-mf-quests",
+    "mq-src-gg-eyes-in-the-sky"
    ]
   },
   {
@@ -4475,9 +6257,13 @@
      "value": "A Lay Of The Land"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Blue Gate northwest of Village; Buried City at Piazza Arbusto, at Hospital, at Plaza Rosa, at Galleria."
+   ],
    "sources": [
-    "mq-src-quest-a-reveal-in-ruins"
+    "mq-src-quest-a-reveal-in-ruins",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-reveal-in-ruins"
    ]
   },
   {
@@ -4521,10 +6307,13 @@
     }
    ],
    "tips": [
-    "At Formicai Outpost, the flag is in a bag on the medical bed. Raise it on the balcony."
+    "At Formicai Outpost, the flag is in a bag on the medical bed. Raise it on the balcony.",
+    "Community map markers: Dam at Formicai Outpost."
    ],
    "sources": [
-    "mq-src-quest-a-symbol-of-unification"
+    "mq-src-quest-a-symbol-of-unification",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-symbol-of-unification"
    ]
   },
   {
@@ -4568,10 +6357,13 @@
     }
    ],
    "tips": [
-    "The objective is on the third floor."
+    "The objective is on the third floor.",
+    "Community map markers: Dam at Ruby Residence."
    ],
    "sources": [
-    "mq-src-quest-the-majors-footlocker"
+    "mq-src-quest-the-majors-footlocker",
+    "mq-src-mf-quests",
+    "mq-src-gg-the-majors-footlocker"
    ]
   },
   {
@@ -4614,9 +6406,13 @@
      "value": "Back on Top"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Dam at South Swamp Outpost, east of Raider Outpost East."
+   ],
    "sources": [
-    "mq-src-quest-celestes-journals"
+    "mq-src-quest-celestes-journals",
+    "mq-src-mf-quests",
+    "mq-src-gg-celestes-journals"
    ]
   },
   {
@@ -4659,9 +6455,13 @@
      "value": "Our Presence up There"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Blue Gate south of Gate Control Room; Buried City north of Buried Properties, east of Galleria; Dam at Pattern House; Spaceport at South Trench Tower."
+   ],
    "sources": [
-    "mq-src-quest-back-on-top"
+    "mq-src-quest-back-on-top",
+    "mq-src-mf-quests",
+    "mq-src-gg-back-on-top"
    ]
   },
   {
@@ -4705,10 +6505,13 @@
     }
    ],
    "tips": [
-    "The shipping notes are in the foreman's office, and the LiDAR scanners are in Control Tower A6."
+    "The shipping notes are in the foreman's office, and the LiDAR scanners are in Control Tower A6.",
+    "Community map markers: Spaceport at Jiangsu Warehouse, at Control Tower A6."
    ],
    "sources": [
-    "mq-src-quest-a-lay-of-the-land"
+    "mq-src-quest-a-lay-of-the-land",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-lay-of-the-land"
    ]
   },
   {
@@ -4752,10 +6555,13 @@
     }
    ],
    "tips": [
-    "Bring the key you are given when you accept. The Control Tower draws fights, so go very early or late."
+    "Bring the key you are given when you accept. The Control Tower draws fights, so go very early or late.",
+    "Community map markers: Spaceport at Control Tower A6."
    ],
    "sources": [
-    "mq-src-quest-lost-in-transmission"
+    "mq-src-quest-lost-in-transmission",
+    "mq-src-mf-quests",
+    "mq-src-gg-lost-in-transmission"
    ]
   },
   {
@@ -4798,9 +6604,13 @@
      "value": "Prescriptions of the Past"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City at Buried Properties, at Abandoned Highway Camp, south of Abandoned Highway Camp."
+   ],
    "sources": [
-    "mq-src-quest-a-warm-place-to-rest"
+    "mq-src-quest-a-warm-place-to-rest",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-warm-place-to-rest"
    ]
   },
   {
@@ -4845,7 +6655,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-into-the-fray"
+    "mq-src-quest-into-the-fray",
+    "mq-src-mf-quests",
+    "mq-src-gg-into-the-fray"
    ]
   },
   {
@@ -4893,7 +6705,9 @@
     "The Researcher's Flat is on floor 6 of the Convinio Apartments."
    ],
    "sources": [
-    "mq-src-quest-paving-the-way"
+    "mq-src-quest-paving-the-way",
+    "mq-src-mf-quests",
+    "mq-src-gg-paving-the-way"
    ]
   },
   {
@@ -4938,10 +6752,13 @@
    ],
    "tips": [
     "Start at the southwest entrance of Fuel Control and use the terminal at the end of the room.",
-    "Then go to the top-floor offices of the Arrival Building and use the second-to-last terminal on the right."
+    "Then go to the top-floor offices of the Arrival Building and use the second-to-last terminal on the right.",
+    "Community map markers: Spaceport at Fuel Control, at Arrival Building."
    ],
    "sources": [
-    "mq-src-quest-deciphering-the-data"
+    "mq-src-quest-deciphering-the-data",
+    "mq-src-mf-quests",
+    "mq-src-gg-deciphering-the-data"
    ]
   },
   {
@@ -4985,10 +6802,13 @@
     }
    ],
    "tips": [
-    "Part of it is in the locked room at Pilgrim's Peak, and another part is the Abandoned Housing Project."
+    "Part of it is in the locked room at Pilgrim's Peak, and another part is the Abandoned Housing Project.",
+    "Community map markers: Blue Gate at Pilgrim's Peak, at Abandoned Housing Project, northeast of Abandoned Housing Project, at Ridgeline."
    ],
    "sources": [
-    "mq-src-quest-groundbreaking"
+    "mq-src-quest-groundbreaking",
+    "mq-src-mf-quests",
+    "mq-src-gg-groundbreaking"
    ]
   },
   {
@@ -4996,7 +6816,7 @@
    "kind": "quest",
    "name": "A Dead End",
    "group": "Shani",
-   "summary": "Quest from Shani on Blue Gate, with 4 steps. Gives 8,000 XP.",
+   "summary": "Quest from Shani on Blue Gate, with 5 steps. Gives 8,000 XP.",
    "facts": [
     {
      "label": "Map",
@@ -5004,7 +6824,7 @@
     },
     {
      "label": "Steps",
-     "value": "1. Find MANTIKOR's underground facilities 2. Search the locked room for any records on Project Heartwood 3. Find the Dusty Film Reel 4. Deliver the Dusty Film Reel to Shani"
+     "value": "1. Find MANTIKOR's underground facilities 2. Find a way into the locked room in the Security Wing 3. Search the locked room for any records on Project Heartwood 4. Find the Dusty Film Reel 5. Deliver the Dusty Film Reel to Shani"
     },
     {
      "label": "Hand in",
@@ -5032,10 +6852,13 @@
     }
    ],
    "tips": [
-    "Carry batteries to the locked door, then check beside the monitors for the recording and the film reel."
+    "Carry batteries to the locked door, then check beside the monitors for the recording and the film reel.",
+    "Community map markers: Blue Gate at Security Wing, at Reinforced Reception."
    ],
    "sources": [
-    "mq-src-quest-a-dead-end"
+    "mq-src-quest-a-dead-end",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-dead-end"
    ]
   },
   {
@@ -5079,10 +6902,13 @@
     }
    ],
    "tips": [
-    "One log goes out from an eastern Field Depot, another from a Raider tower near the Maintenance Hangar."
+    "One log goes out from an eastern Field Depot, another from a Raider tower near the Maintenance Hangar.",
+    "Community map markers: Spaceport northwest of Service Buildings, southwest of East Plains Warehouse, northwest of Maintenance Hangar, at Maintenance Hangar."
    ],
    "sources": [
-    "mq-src-quest-dust-on-the-wires"
+    "mq-src-quest-dust-on-the-wires",
+    "mq-src-mf-quests",
+    "mq-src-gg-dust-on-the-wires"
    ]
   },
   {
@@ -5127,7 +6953,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-safe-passage"
+    "mq-src-quest-safe-passage",
+    "mq-src-mf-quests",
+    "mq-src-gg-safe-passage"
    ]
   },
   {
@@ -5172,7 +7000,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-what-goes-around"
+    "mq-src-quest-what-goes-around",
+    "mq-src-mf-quests",
+    "mq-src-gg-what-goes-around"
    ]
   },
   {
@@ -5219,7 +7049,9 @@
     "Recycle a Snap Hook for a Power Rod if you are stuck, or breach machinery in the Power Generation Complex on Dam."
    ],
    "sources": [
-    "mq-src-quest-tribute-to-toledo"
+    "mq-src-quest-tribute-to-toledo",
+    "mq-src-mf-quests",
+    "mq-src-gg-tribute-to-toledo"
    ]
   },
   {
@@ -5262,9 +7094,13 @@
      "value": "Turnabout, Building A Library"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City at Santa Maria Houses."
+   ],
    "sources": [
-    "mq-src-quest-digging-up-dirt"
+    "mq-src-quest-digging-up-dirt",
+    "mq-src-mf-quests",
+    "mq-src-gg-digging-up-dirt"
    ]
   },
   {
@@ -5309,7 +7145,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-sparks-fly"
+    "mq-src-quest-sparks-fly",
+    "mq-src-mf-quests",
+    "mq-src-gg-sparks-fly"
    ]
   },
   {
@@ -5353,10 +7191,13 @@
     }
    ],
    "tips": [
-    "Go upstairs in the pharmacy. The items are the wall frame, the piano, the potted plant and the one on the table."
+    "Go upstairs in the pharmacy. The items are the wall frame, the piano, the potted plant and the one on the table.",
+    "Community map markers: Buried City at Piazza Arbusto, east of Piazza Arbusto."
    ],
    "sources": [
-    "mq-src-quest-life-of-a-pharmacist"
+    "mq-src-quest-life-of-a-pharmacist",
+    "mq-src-mf-quests",
+    "mq-src-gg-life-of-a-pharmacist"
    ]
   },
   {
@@ -5401,10 +7242,13 @@
    ],
    "tips": [
     "On Dam, boxes beside either goal at the Water Towers hold a football, and a bike near the western goal can hold the pump.",
-    "On Buried City, the magazines are on waist-high stands at the kiosks in Marano Park and by Marano Station."
+    "On Buried City, the magazines are on waist-high stands at the kiosks in Marano Park and by Marano Station.",
+    "Community map markers: Buried City at Marano Park, at Marano Station; Dam at Water Towers, east of Water Towers, at Electrical Substation."
    ],
    "sources": [
-    "mq-src-quest-the-league"
+    "mq-src-quest-the-league",
+    "mq-src-mf-quests",
+    "mq-src-gg-the-league"
    ]
   },
   {
@@ -5449,7 +7293,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-espresso"
+    "mq-src-quest-espresso",
+    "mq-src-mf-quests",
+    "mq-src-gg-espresso"
    ]
   },
   {
@@ -5469,7 +7315,7 @@
     },
     {
      "label": "Hand in",
-     "value": "None listed"
+     "value": "4x Wires"
     },
     {
      "label": "Given at start",
@@ -5477,7 +7323,7 @@
     },
     {
      "label": "Rewards",
-     "value": "4x Wires, Outfit: Radio Renegade Outfit (Helmet Variant), 5x Medium Gun Parts, 3x Advanced Mechanical Components"
+     "value": "Outfit: Radio Renegade Outfit (Helmet Variant), 5x Medium Gun Parts, 3x Advanced Mechanical Components"
     },
     {
      "label": "XP",
@@ -5492,9 +7338,14 @@
      "value": "Bees!"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Bring 4 Wires. They are used up on the generator.",
+    "Community map markers: Dam at Generator Hall, northeast of Power Generation Complex."
+   ],
    "sources": [
-    "mq-src-quest-flickering-threat"
+    "mq-src-quest-flickering-threat",
+    "mq-src-mf-quests",
+    "mq-src-gg-flickering-threat"
    ]
   },
   {
@@ -5537,9 +7388,13 @@
      "value": "A New Type Of Plant"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City at Library."
+   ],
    "sources": [
-    "mq-src-quest-building-a-library"
+    "mq-src-quest-building-a-library",
+    "mq-src-mf-quests",
+    "mq-src-gg-building-a-library"
    ]
   },
   {
@@ -5583,10 +7438,13 @@
     }
    ],
    "tips": [
-    "The observation deck is near Ridgeline, the comms terminal is near Olive Grove, and the dish is on the church roof, reached by scaffolding."
+    "The observation deck is near Ridgeline, the comms terminal is near Olive Grove, and the dish is on the church roof, reached by scaffolding.",
+    "Community map markers: Blue Gate at Ridgeline, west of Olive Grove, at Trapper's Glade, northwest of Data Vault."
    ],
    "sources": [
-    "mq-src-quest-a-first-foothold"
+    "mq-src-quest-a-first-foothold",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-first-foothold"
    ]
   },
   {
@@ -5633,7 +7491,9 @@
     "Highway Collapse is in the southwest of the map."
    ],
    "sources": [
-    "mq-src-quest-reduced-to-rubble"
+    "mq-src-quest-reduced-to-rubble",
+    "mq-src-mf-quests",
+    "mq-src-gg-reduced-to-rubble"
    ]
   },
   {
@@ -5678,7 +7538,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-out-of-the-shadows"
+    "mq-src-quest-out-of-the-shadows",
+    "mq-src-mf-quests",
+    "mq-src-gg-out-of-the-shadows"
    ]
   },
   {
@@ -5721,9 +7583,13 @@
      "value": "Espresso"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Blue Gate at Olive Grove, south of Olive Grove."
+   ],
    "sources": [
-    "mq-src-quest-bees"
+    "mq-src-quest-bees",
+    "mq-src-mf-quests",
+    "mq-src-gg-bees"
    ]
   },
   {
@@ -5767,10 +7633,13 @@
     }
    ],
    "tips": [
-    "The plant grows on the husk at Old Battleground."
+    "The plant grows on the husk at Old Battleground.",
+    "Community map markers: Dam at Old Battleground."
    ],
    "sources": [
-    "mq-src-quest-a-new-type-of-plant"
+    "mq-src-quest-a-new-type-of-plant",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-new-type-of-plant"
    ]
   },
   {
@@ -5798,7 +7667,7 @@
     },
     {
      "label": "Rewards",
-     "value": "2x Looting Mk. 2, 5x Green Light Stick"
+     "value": "Looting Mk. 2, 5x Green Light Stick"
     },
     {
      "label": "XP",
@@ -5815,7 +7684,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-in-my-image"
+    "mq-src-quest-in-my-image",
+    "mq-src-mf-quests",
+    "mq-src-gg-in-my-image"
    ]
   },
   {
@@ -5859,10 +7730,13 @@
     }
    ],
    "tips": [
-    "There are several containers. One quiet choice is in the loading bay, reached by dropping from the second floor."
+    "There are several containers. One quiet choice is in the loading bay, reached by dropping from the second floor.",
+    "Community map markers: Stella Montis at Lobby Metro, south of Cargo Dock B, northwest of Loading Bay, at Loading Bay, southwest of Cargo Dock B, at Control Room."
    ],
    "sources": [
-    "mq-src-quest-cold-storage"
+    "mq-src-quest-cold-storage",
+    "mq-src-mf-quests",
+    "mq-src-gg-cold-storage"
    ]
   },
   {
@@ -5909,7 +7783,9 @@
     "The rover is inside Sandbox A."
    ],
    "sources": [
-    "mq-src-quest-snap-and-salvage"
+    "mq-src-quest-snap-and-salvage",
+    "mq-src-mf-quests",
+    "mq-src-gg-snap-and-salvage"
    ]
   },
   {
@@ -5952,9 +7828,13 @@
      "value": "Armored Transports, The Clean Dream"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Blue Gate at Barren Clearing, at Adorned Wreckage."
+   ],
    "sources": [
-    "mq-src-quest-with-a-trace"
+    "mq-src-quest-with-a-trace",
+    "mq-src-mf-quests",
+    "mq-src-gg-with-a-trace"
    ]
   },
   {
@@ -5962,7 +7842,7 @@
    "kind": "quest",
    "name": "The Clean Dream",
    "group": "Apollo",
-   "summary": "Quest from Apollo on Spaceport and Blue Gate, with 6 steps. Gives 5,000 XP.",
+   "summary": "Quest from Apollo on Spaceport and Blue Gate, with 7 steps. Gives 5,000 XP.",
    "facts": [
     {
      "label": "Map",
@@ -5970,7 +7850,7 @@
     },
     {
      "label": "Steps",
-     "value": "1. On Spaceport, find the underground tunnels 2. On Spaceport, search 2 containers in the underground tunnels 3. On The Blue Gate, visit the Maintenance Bunker 4. Monitor the Purification System in the bunker 5. Find the Purification System Blueprint in the Bunker (in one round) 6. Deliver the Purification System Blueprint to Apollo (in one round)"
+     "value": "1. On Spaceport, find the underground tunnels 2. Monitor any Filtration System in the tunnels 3. On Spaceport, search 2 containers in the underground tunnels 4. On The Blue Gate, visit the Maintenance Bunker 5. Monitor the Purification System in the bunker 6. Find the Purification System Blueprint in the Bunker (in one round) 7. Deliver the Purification System Blueprint to Apollo (in one round)"
     },
     {
      "label": "Hand in",
@@ -5999,7 +7879,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-the-clean-dream"
+    "mq-src-quest-the-clean-dream",
+    "mq-src-mf-quests",
+    "mq-src-gg-the-clean-dream"
    ]
   },
   {
@@ -6042,9 +7924,13 @@
      "value": "The Stench Of Corruption"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Dam north of Water Treatment Control, northeast of Water Treatment Control."
+   ],
    "sources": [
-    "mq-src-quest-a-toxic-trail"
+    "mq-src-quest-a-toxic-trail",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-toxic-trail"
    ]
   },
   {
@@ -6089,7 +7975,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-with-a-view"
+    "mq-src-quest-with-a-view",
+    "mq-src-mf-quests",
+    "mq-src-gg-with-a-view"
    ]
   },
   {
@@ -6134,7 +8022,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-combat-recon"
+    "mq-src-quest-combat-recon",
+    "mq-src-mf-quests",
+    "mq-src-gg-combat-recon"
    ]
   },
   {
@@ -6179,7 +8069,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-on-deaf-ears"
+    "mq-src-quest-on-deaf-ears",
+    "mq-src-mf-quests",
+    "mq-src-gg-on-deaf-ears"
    ]
   },
   {
@@ -6222,9 +8114,13 @@
      "value": "On Deaf Ears"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Spaceport at Rocket Assembly, at Fuel Control."
+   ],
    "sources": [
-    "mq-src-quest-worth-your-salt"
+    "mq-src-quest-worth-your-salt",
+    "mq-src-mf-quests",
+    "mq-src-gg-worth-your-salt"
    ]
   },
   {
@@ -6268,10 +8164,13 @@
     }
    ],
    "tips": [
-    "A Zipline or Snap Hook is the easiest way into Bilguun's shelter."
+    "A Zipline or Snap Hook is the easiest way into Bilguun's shelter.",
+    "Community map markers: Blue Gate southwest of Adorned Wreckage."
    ],
    "sources": [
-    "mq-src-quest-keeping-an-eye-out"
+    "mq-src-quest-keeping-an-eye-out",
+    "mq-src-mf-quests",
+    "mq-src-gg-keeping-an-eye-out"
    ]
   },
   {
@@ -6315,10 +8214,13 @@
     }
    ],
    "tips": [
-    "Dodger's stash is underground."
+    "Dodger's stash is underground.",
+    "Community map markers: Blue Gate northwest of Data Vault, at Pilgrim's Peak."
    ],
    "sources": [
-    "mq-src-quest-outstanding-balance"
+    "mq-src-quest-outstanding-balance",
+    "mq-src-mf-quests",
+    "mq-src-gg-outstanding-balance"
    ]
   },
   {
@@ -6361,9 +8263,13 @@
      "value": "Furtive Meetings"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Stella Montis at Control Room, east of Sandbox, south of Storage Room, southwest of Communications, northwest of Robotic Sandbox A, east of Robotic Sandbox A, at Robotic Sandbox B."
+   ],
    "sources": [
-    "mq-src-quest-fragmented-logs"
+    "mq-src-quest-fragmented-logs",
+    "mq-src-mf-quests",
+    "mq-src-gg-fragmented-logs"
    ]
   },
   {
@@ -6406,9 +8312,13 @@
      "value": "Last Entry"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Stella Montis southeast of Viewing Deck, east of Robotic Sandbox B, southeast of Communications."
+   ],
    "sources": [
-    "mq-src-quest-furtive-meetings"
+    "mq-src-quest-furtive-meetings",
+    "mq-src-mf-quests",
+    "mq-src-gg-furtive-meetings"
    ]
   },
   {
@@ -6451,9 +8361,13 @@
      "value": "Line in the Sand"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Stella Montis south of Eastern Tunnel, at Seed Vault."
+   ],
    "sources": [
-    "mq-src-quest-last-entry"
+    "mq-src-quest-last-entry",
+    "mq-src-mf-quests",
+    "mq-src-gg-last-entry"
    ]
   },
   {
@@ -6498,7 +8412,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-battening-down"
+    "mq-src-quest-battening-down",
+    "mq-src-mf-quests",
+    "mq-src-gg-battening-down"
    ]
   },
   {
@@ -6541,9 +8457,13 @@
      "value": "Safe Harbor"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City southeast of Warehouse, west of Piazza Roma, at Market Ruins, north of Dune's End, at Warehouse."
+   ],
    "sources": [
-    "mq-src-quest-line-in-the-sand"
+    "mq-src-quest-line-in-the-sand",
+    "mq-src-mf-quests",
+    "mq-src-gg-line-in-the-sand"
    ]
   },
   {
@@ -6586,9 +8506,13 @@
      "value": "Celeste's Childhood Drawings"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Riven Tides at Stacking Yard, at Hotel Panorama Azzurro, west of Stacking Yard, east of Hotel Panorama Azzurro, southeast of Wreckage, northwest of Stacking Yard."
+   ],
    "sources": [
-    "mq-src-quest-shoring-up-defenses"
+    "mq-src-quest-shoring-up-defenses",
+    "mq-src-mf-quests",
+    "mq-src-gg-shoring-up-defenses"
    ]
   },
   {
@@ -6631,9 +8555,13 @@
      "value": "A Wrench in the Works"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Riven Tides at Hotel Panorama Azzurro, at Tennis Court."
+   ],
    "sources": [
-    "mq-src-quest-safe-harbor"
+    "mq-src-quest-safe-harbor",
+    "mq-src-mf-quests",
+    "mq-src-gg-safe-harbor"
    ]
   },
   {
@@ -6676,9 +8604,13 @@
      "value": "Home To Roost"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Spaceport northwest of Departure Building, at Water Towers."
+   ],
    "sources": [
-    "mq-src-quest-a-wrench-in-the-works"
+    "mq-src-quest-a-wrench-in-the-works",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-wrench-in-the-works"
    ]
   },
   {
@@ -6721,9 +8653,13 @@
      "value": "Taking Stock"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Pendola Pass at Railyard, at Old Town."
+   ],
    "sources": [
-    "mq-src-quest-clean-hands"
+    "mq-src-quest-clean-hands",
+    "mq-src-mf-quests",
+    "mq-src-gg-clean-hands"
    ]
   },
   {
@@ -6766,9 +8702,13 @@
      "value": "Wires Crossed, Tracks Of The Beast"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Pendola Pass at Cielo Sereno Observatory, at Railyard, at Commissary Supermarket."
+   ],
    "sources": [
-    "mq-src-quest-exploring-pendola-pass"
+    "mq-src-quest-exploring-pendola-pass",
+    "mq-src-mf-quests",
+    "mq-src-gg-exploring-pendola-pass"
    ]
   },
   {
@@ -6813,7 +8753,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-boarding-the-frigate"
+    "mq-src-quest-boarding-the-frigate",
+    "mq-src-mf-quests",
+    "mq-src-gg-boarding-the-frigate"
    ]
   },
   {
@@ -6856,9 +8798,13 @@
      "value": "Celeste's Teenage Rebellion"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Riven Tides east of Stacking Yard, east of Hotel Panorama Azzurro, at Special Handling Tunnel."
+   ],
    "sources": [
-    "mq-src-quest-celestes-childhood-drawings"
+    "mq-src-quest-celestes-childhood-drawings",
+    "mq-src-mf-quests",
+    "mq-src-gg-celestes-childhood-drawings"
    ]
   },
   {
@@ -6901,9 +8847,13 @@
      "value": "Belly Of The Beast"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Pendola Pass at Railroad Junction, west of Transit Tunnel, at Piazza della Rupe, west of Porta Benvenuti."
+   ],
    "sources": [
-    "mq-src-quest-sizing-things-up"
+    "mq-src-quest-sizing-things-up",
+    "mq-src-mf-quests",
+    "mq-src-gg-sizing-things-up"
    ]
   },
   {
@@ -6946,9 +8896,13 @@
      "value": "A Path Not Yours"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Buried City at Town Hall; Dam west of Pale Apartments; Spaceport west of Vehicle Maintenance, east of Fuel Depot, east of Water Towers; Stella Montis at Atrium."
+   ],
    "sources": [
-    "mq-src-quest-taking-stock"
+    "mq-src-quest-taking-stock",
+    "mq-src-mf-quests",
+    "mq-src-gg-taking-stock"
    ]
   },
   {
@@ -6991,9 +8945,13 @@
      "value": "Bait, Fetch, Blast, Belly Of The Beast"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Pendola Pass at Almatera Station, northwest of Deep-Space Telescope, northeast of Frozen River."
+   ],
    "sources": [
-    "mq-src-quest-tracks-of-the-beast"
+    "mq-src-quest-tracks-of-the-beast",
+    "mq-src-mf-quests",
+    "mq-src-gg-tracks-of-the-beast"
    ]
   },
   {
@@ -7036,9 +8994,13 @@
      "value": "Ruins And Reverberations"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Blue Gate at Pilgrim's Peak; Buried City at Grandioso Apartments; Spaceport at Launch Towers."
+   ],
    "sources": [
-    "mq-src-quest-wires-crossed"
+    "mq-src-quest-wires-crossed",
+    "mq-src-mf-quests",
+    "mq-src-gg-wires-crossed"
    ]
   },
   {
@@ -7081,9 +9043,13 @@
      "value": "Divided"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Pendola Pass at Cielo Sereno Observatory."
+   ],
    "sources": [
-    "mq-src-quest-ruins-and-reverberations"
+    "mq-src-quest-ruins-and-reverberations",
+    "mq-src-mf-quests",
+    "mq-src-gg-ruins-and-reverberations"
    ]
   },
   {
@@ -7126,9 +9092,13 @@
      "value": "Divided"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Blue Gate southwest of Adorned Wreckage, at Highway Collapse."
+   ],
    "sources": [
-    "mq-src-quest-a-path-not-yours"
+    "mq-src-quest-a-path-not-yours",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-path-not-yours"
    ]
   },
   {
@@ -7173,7 +9143,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-nothing-ventured"
+    "mq-src-quest-nothing-ventured",
+    "mq-src-mf-quests",
+    "mq-src-gg-nothing-ventured"
    ]
   },
   {
@@ -7218,7 +9190,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-home-to-roost"
+    "mq-src-quest-home-to-roost",
+    "mq-src-mf-quests",
+    "mq-src-gg-home-to-roost"
    ]
   },
   {
@@ -7263,7 +9237,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-someone-elses-shoes"
+    "mq-src-quest-someone-elses-shoes",
+    "mq-src-mf-quests",
+    "mq-src-gg-someone-elses-shoes"
    ]
   },
   {
@@ -7306,9 +9282,13 @@
      "value": "When Everything Falls"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Spaceport at North Trench Tower."
+   ],
    "sources": [
-    "mq-src-quest-empathetic-prototypes"
+    "mq-src-quest-empathetic-prototypes",
+    "mq-src-mf-quests",
+    "mq-src-gg-empathetic-prototypes"
    ]
   },
   {
@@ -7353,7 +9333,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-the-first-nomads"
+    "mq-src-quest-the-first-nomads",
+    "mq-src-mf-quests",
+    "mq-src-gg-the-first-nomads"
    ]
   },
   {
@@ -7396,9 +9378,13 @@
      "value": "None listed"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Stella Montis east of Atrium."
+   ],
    "sources": [
-    "mq-src-quest-movie-night"
+    "mq-src-quest-movie-night",
+    "mq-src-mf-quests",
+    "mq-src-gg-movie-night"
    ]
   },
   {
@@ -7441,9 +9427,13 @@
      "value": "None listed"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Spaceport at North Trench Tower."
+   ],
    "sources": [
-    "mq-src-quest-turnabout"
+    "mq-src-quest-turnabout",
+    "mq-src-mf-quests",
+    "mq-src-gg-turnabout"
    ]
   },
   {
@@ -7488,7 +9478,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-mixed-signals"
+    "mq-src-quest-mixed-signals",
+    "mq-src-mf-quests",
+    "mq-src-gg-mixed-signals"
    ]
   },
   {
@@ -7532,10 +9524,13 @@
     }
    ],
    "tips": [
-    "If you lost the key card, there is a spare in a rations box in the guard shack just inside the right tunnel entrance."
+    "If you lost the key card, there is a spare in a rations box in the guard shack just inside the right tunnel entrance.",
+    "Community map markers: Blue Gate northeast of Outer Gates, at Headhouse, at Checkpoint, at Data Vault, at Outer Gates, north of Highway Collapse, at Security Wing."
    ],
    "sources": [
-    "mq-src-quest-armored-transports"
+    "mq-src-quest-armored-transports",
+    "mq-src-mf-quests",
+    "mq-src-gg-armored-transports"
    ]
   },
   {
@@ -7579,10 +9574,13 @@
     }
    ],
    "tips": [
-    "Find the key in the Staff Locker Room in the Departure Building, then use it in the underground tunnels."
+    "Find the key in the Staff Locker Room in the Departure Building, then use it in the underground tunnels.",
+    "Community map markers: Spaceport at Departure Building, south of Launch Towers, northeast of Departure Building, south of Arrival Building, east of Arrival Building, southwest of Launch Towers, south of Shipping Warehouse."
    ],
    "sources": [
-    "mq-src-quest-the-stench-of-corruption"
+    "mq-src-quest-the-stench-of-corruption",
+    "mq-src-mf-quests",
+    "mq-src-gg-the-stench-of-corruption"
    ]
   },
   {
@@ -7627,7 +9625,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-bombing-run"
+    "mq-src-quest-bombing-run",
+    "mq-src-mf-quests",
+    "mq-src-gg-bombing-run"
    ]
   },
   {
@@ -7670,9 +9670,13 @@
      "value": "None listed"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Blue Gate west of Adorned Wreckage, southwest of Ridgeline, at Adorned Wreckage."
+   ],
    "sources": [
-    "mq-src-quest-a-prime-specimen"
+    "mq-src-quest-a-prime-specimen",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-prime-specimen"
    ]
   },
   {
@@ -7715,9 +9719,13 @@
      "value": "None listed"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Spaceport at Fuel Control, at Container Storage, northeast of Container Storage, at Fuel Lines, at Shipping Warehouse, south of Rocket Assembly, north of Container Storage."
+   ],
    "sources": [
-    "mq-src-quest-on-the-map"
+    "mq-src-quest-on-the-map",
+    "mq-src-mf-quests",
+    "mq-src-gg-on-the-map"
    ]
   },
   {
@@ -7760,9 +9768,13 @@
      "value": "None listed"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Stella Montis at Security Bridge, southeast of Security Bridge, at Lobby Metro."
+   ],
    "sources": [
-    "mq-src-quest-stable-housing"
+    "mq-src-quest-stable-housing",
+    "mq-src-mf-quests",
+    "mq-src-gg-stable-housing"
    ]
   },
   {
@@ -7806,10 +9818,13 @@
     }
    ],
    "tips": [
-    "The logbook is in the building farthest from Piazza Roma. Then carry the fuel cell up the stairs to the generator and photograph the whiteboard."
+    "The logbook is in the building farthest from Piazza Roma. Then carry the fuel cell up the stairs to the generator and photograph the whiteboard.",
+    "Community map markers: Buried City southwest of Piazza Roma, south of Piazza Roma; Dam southwest of Raider Outpost East, at Pipeline Tower."
    ],
    "sources": [
-    "mq-src-quest-a-rising-tide"
+    "mq-src-quest-a-rising-tide",
+    "mq-src-mf-quests",
+    "mq-src-gg-a-rising-tide"
    ]
   },
   {
@@ -7854,7 +9869,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-test-case"
+    "mq-src-quest-test-case",
+    "mq-src-mf-quests",
+    "mq-src-gg-test-case"
    ]
   },
   {
@@ -7899,7 +9916,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-clamoring-for-attention"
+    "mq-src-quest-clamoring-for-attention",
+    "mq-src-mf-quests",
+    "mq-src-gg-clamoring-for-attention"
    ]
   },
   {
@@ -7942,9 +9961,13 @@
      "value": "None listed"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Spaceport at Car Park, southwest of Arrival Building, at Fuel Lines, at Departure Building, north of Staff Parking."
+   ],
    "sources": [
-    "mq-src-quest-waking-the-grid"
+    "mq-src-quest-waking-the-grid",
+    "mq-src-mf-quests",
+    "mq-src-gg-waking-the-grid"
    ]
   },
   {
@@ -7989,7 +10012,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-settled-in-full"
+    "mq-src-quest-settled-in-full",
+    "mq-src-mf-quests",
+    "mq-src-gg-settled-in-full"
    ]
   },
   {
@@ -8034,7 +10059,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-collision-course"
+    "mq-src-quest-collision-course",
+    "mq-src-mf-quests",
+    "mq-src-gg-collision-course"
    ]
   },
   {
@@ -8077,9 +10104,14 @@
      "value": "None listed"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Since 2.2.0 you can finish this on any map. Do the whole installation at one site.",
+    "Community map markers: Blue Gate south of Olive Grove; Dam north of Electrical Tower; Riven Tides south of Dried Riverbed; Spaceport northwest of Communications Tower."
+   ],
    "sources": [
-    "mq-src-quest-to-the-skies"
+    "mq-src-quest-to-the-skies",
+    "mq-src-mf-quests",
+    "mq-src-gg-to-the-skies"
    ]
   },
   {
@@ -8122,9 +10154,13 @@
      "value": "None listed"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Pendola Pass at Piazza della Rupe, at Fallen Emperor."
+   ],
    "sources": [
-    "mq-src-quest-belly-of-the-beast"
+    "mq-src-quest-belly-of-the-beast",
+    "mq-src-mf-quests",
+    "mq-src-gg-belly-of-the-beast"
    ]
   },
   {
@@ -8167,9 +10203,13 @@
      "value": "None listed"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Riven Tides west of Railyard, east of Wavebreaker, at Wharf."
+   ],
    "sources": [
-    "mq-src-quest-celestes-teenage-rebellion"
+    "mq-src-quest-celestes-teenage-rebellion",
+    "mq-src-mf-quests",
+    "mq-src-gg-celestes-teenage-rebellion"
    ]
   },
   {
@@ -8214,7 +10254,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-bait-fetch-blast"
+    "mq-src-quest-bait-fetch-blast",
+    "mq-src-mf-quests",
+    "mq-src-gg-bait-fetch-blast"
    ]
   },
   {
@@ -8257,9 +10299,13 @@
      "value": "None listed"
     }
    ],
-   "tips": [],
+   "tips": [
+    "Community map markers: Pendola Pass at Almatera Station, at Dispatch Tower, at Weather Station, at Loading Platforms."
+   ],
    "sources": [
-    "mq-src-quest-divided"
+    "mq-src-quest-divided",
+    "mq-src-mf-quests",
+    "mq-src-gg-divided"
    ]
   },
   {
@@ -8304,7 +10350,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-nothing-gained"
+    "mq-src-quest-nothing-gained",
+    "mq-src-mf-quests",
+    "mq-src-gg-nothing-gained"
    ]
   },
   {
@@ -8351,7 +10399,9 @@
     "Known issue: the Launch Towers photo may not count."
    ],
    "sources": [
-    "mq-src-quest-when-everything-falls"
+    "mq-src-quest-when-everything-falls",
+    "mq-src-mf-quests",
+    "mq-src-gg-when-everything-falls"
    ]
   },
   {
@@ -8396,7 +10446,9 @@
    ],
    "tips": [],
    "sources": [
-    "mq-src-quest-disrupting-the-frigate"
+    "mq-src-quest-disrupting-the-frigate",
+    "mq-src-mf-quests",
+    "mq-src-gg-disrupting-the-frigate"
    ]
   }
  ],
@@ -8406,7 +10458,7 @@
    "topic": "maps",
    "level": "beginner",
    "title": "Maps open as you play rounds",
-   "text": "Dam is open from the start. Then Practice Range at 4 rounds, Buried City at 8, Spaceport at 12, Blue Gate at 18, Riven Tides at 20, Stella Montis at 24 and Pendola Pass at 25. The Buried City page says 6 instead of 8.",
+   "text": "Dam is open from the start. Then Practice Range at 4 rounds, Spaceport at 12, Blue Gate at 18, Riven Tides at 20, Stella Montis at 24 and Pendola Pass at 25. Sources disagree on Buried City: 8 rounds, 6 rounds, or open from the start. Your map screen shows the real number.",
    "sources": [
     "mq-src-wiki-maps",
     "mq-src-wiki-buried"
@@ -8444,9 +10496,11 @@
    "title": "Pick your exit before you loot",
    "text": "Most exits have a shutdown timer on the map. Check which ones close first when you land, then plan a route that ends near one that stays open.",
    "sources": [
-    "mq-src-wiki-extract"
+    "mq-src-wiki-extract",
+    "mq-src-ath-extract",
+    "mq-src-coe-extract"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-overtime",
@@ -8455,9 +10509,10 @@
    "title": "Start the terminal just before it closes",
    "text": "A terminal used right before it shuts down stays active, so you can still leave in overtime.",
    "sources": [
-    "mq-src-wiki-extract"
+    "mq-src-wiki-extract",
+    "mq-src-coe-extract"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-downed-exit",
@@ -8466,9 +10521,11 @@
    "title": "You can extract while downed",
    "text": "A downed Raider can still use an extraction terminal or gondola transceiver. Crawl to it rather than giving up.",
    "sources": [
-    "mq-src-wiki-extract"
+    "mq-src-wiki-extract",
+    "mq-src-ath-extract",
+    "mq-src-coe-extract"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-hatch-key",
@@ -8478,9 +10535,10 @@
    "text": "Hatches skip the timer and the long wait. Shani sells two keys a day for 9,000 coins each. The hatch stays open for only 10 to 15 seconds and anyone can jump in.",
    "sources": [
     "mq-src-wiki-hatchkey",
-    "mq-src-wiki-extract"
+    "mq-src-wiki-extract",
+    "mq-src-coe-extract"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-hatch-off",
@@ -8493,9 +10551,10 @@
     "mq-src-wiki-emstorm",
     "mq-src-wiki-bunker",
     "mq-src-wiki-gate",
-    "mq-src-wiki-frigate"
+    "mq-src-wiki-frigate",
+    "mq-src-ath-conditions"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-gondola",
@@ -8518,9 +10577,12 @@
    "sources": [
     "mq-src-wiki-night",
     "mq-src-wiki-scrutiny",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-pcg-scrutiny",
+    "mq-src-ath-frigate",
+    "mq-src-ath-conditions"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-keys-pve",
@@ -8540,9 +10602,11 @@
    "title": "Two Testing Annex rooms, two keys",
    "text": "The Dam Testing Annex Key opens only one of the two rooms, so bring two if you want both.",
    "sources": [
-    "mq-src-wiki-keys"
+    "mq-src-wiki-keys",
+    "mq-src-pcg-dam",
+    "mq-src-prima-dam"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-blue-cellar",
@@ -8584,7 +10648,8 @@
    "title": "Start the hotel with room 107",
    "text": "The safe in room 107 can hold the keycard for 208, so one common keycard can become two rooms.",
    "sources": [
-    "mq-src-yt-hotel"
+    "mq-src-yt-hotel",
+    "mq-src-fuze-riven"
    ],
    "checked": "single-source"
   },
@@ -8596,7 +10661,8 @@
    "text": "The Secure Storage door is inside the Classified Records room. Do not risk the epic card until you also have the uncommon one.",
    "sources": [
     "mq-src-dataset",
-    "mq-src-yt-hotel"
+    "mq-src-yt-hotel",
+    "mq-src-fuze-riven"
    ],
    "checked": "confirmed"
   },
@@ -8686,9 +10752,10 @@
    "text": "After about a minute outdoors you start losing health. Any indoor space stops it. Storm Huts open only during a freeze, except in Snowblind, when they need a code.",
    "sources": [
     "mq-src-wiki-pendola",
-    "mq-src-wiki-snowblind"
+    "mq-src-wiki-snowblind",
+    "mq-src-cix-huts"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-ice-doors",
@@ -8706,11 +10773,12 @@
    "topic": "looting",
    "level": "advanced",
    "title": "Storm Huts start early",
-   "text": "One creator says the first Storm Hut can open with about 27 minutes left, and that they open one at a time.",
+   "text": "Outside Snowblind, the first Storm Hut usually opens with about 27 minutes left. Only one opens at a time, for a few minutes.",
    "sources": [
-    "mq-src-yt-ptips"
+    "mq-src-yt-ptips",
+    "mq-src-cix-huts"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-snowblind-kit",
@@ -8720,19 +10788,22 @@
    "text": "Take two or more stacks of Herbal Bandages and several Mountaineer's Detectors. Dig near avalanche poles. Use the Override Code in the same raid, because it expires when you extract.",
    "sources": [
     "mq-src-yt-snow",
-    "mq-src-wiki-snowblind"
+    "mq-src-wiki-snowblind",
+    "mq-src-cix-huts",
+    "mq-src-coe-snow"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-detector",
    "topic": "looting",
    "level": "beginner",
    "title": "Detectors work beyond the beach",
-   "text": "The Dockmaster's Detector works on every map except Pendola Pass. The Mountaineer's Detector works everywhere, and it is the stronger of the two.",
+   "text": "Since 2.6.0 buried items are on every map. Use a Dockmaster's Detector anywhere except Pendola Pass, where you need a Mountaineer's Detector.",
    "sources": [
     "mq-src-wiki-detector",
-    "mq-src-ratwatch"
+    "mq-src-ratwatch",
+    "mq-src-upd-260"
    ],
    "checked": "confirmed"
   },
@@ -8741,7 +10812,7 @@
    "topic": "arc-enemies",
    "level": "advanced",
    "title": "Getting into the Fallen Emperor",
-   "text": "One creator uses a Photoelectric Cloak to pass the first Hydra. Blue lights lead forward and yellow lights lead back to the entrance.",
+   "text": "One creator uses a Photoelectric Cloak to pass the first Hydra. Yellow-lit doors lead back to the entrance. The way forward is described as white lights by two guides and blue by a video.",
    "sources": [
     "mq-src-yt-emperor"
    ],
@@ -8765,9 +10836,11 @@
    "title": "Hidden Bunker is a lobby effort",
    "text": "All four antennas are shared, so you can help with one and let others do the rest. Stay next to your bunker terminal until the download is done.",
    "sources": [
-    "mq-src-wiki-bunker"
+    "mq-src-wiki-bunker",
+    "mq-src-nerd-bunker",
+    "mq-src-ig-bunker"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-frigate-loot",
@@ -8777,21 +10850,23 @@
    "text": "The best loot is in the Cargo that drops at the end, not on the ship. Hatches are off, so plan a walk to a normal exit.",
    "sources": [
     "mq-src-wiki-frigate",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-ath-frigate"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-harvester-sneak",
    "topic": "arc-enemies",
    "level": "advanced",
    "title": "You can do the Harvester without killing the Queen",
-   "text": "Enter through a ground vent when she walks away. Three cores and twelve yellow targets give Equalizer or Jupiter blueprints.",
+   "text": "Get in by a pried door or a vent when she walks away. Three fuel cells and a set of yellow targets give Equalizer or Jupiter blueprints.",
    "sources": [
     "mq-src-wiki-harvester",
-    "mq-src-dataset"
+    "mq-src-dataset",
+    "mq-src-gr-harvester"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-quest-any-map",
@@ -8854,7 +10929,7 @@
    "topic": "getting-started",
    "level": "beginner",
    "title": "Test gear for free",
-   "text": "Ammo and durability used in the Practice Range are not lost. Try each weapon there before you risk it.",
+   "text": "Ammo and durability used in the Practice Range are not lost. Try each weapon there before you risk it. The Dolabra, Hullcracker and Rascal do no damage to the dummies there.",
    "sources": [
     "mq-src-wiki-range"
    ],
@@ -8877,45 +10952,248 @@
    "topic": "maps",
    "level": "advanced",
    "title": "When the ARC Turbine shows up",
-   "text": "Sources disagree. The wiki says it appears with 12 to 16 minutes left, while a patch note archive says 12 to 16 minutes into the match.",
+   "text": "An ARC Turbine usually drops in when 16 to 12 minutes are left. Since 2.2.0 it does not appear in normal raids or in most minor conditions, but it is almost certain in the others.",
    "sources": [
     "mq-src-wiki-turbine",
+    "mq-src-pcg-turbine",
+    "mq-src-upd-220"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-elevator-call",
+   "topic": "extraction",
+   "level": "beginner",
+   "title": "Calling a cargo elevator takes about 45 seconds",
+   "text": "Press the button at the gantry and hold the area for about 45 seconds. Once inside, press the second button to leave. The alarm is loud, so expect ARC and other players.",
+   "sources": [
+    "mq-src-wiki-extract",
+    "mq-src-coe-extract"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-conditions-official",
+   "topic": "maps",
+   "level": "beginner",
+   "title": "See the next day of conditions",
+   "text": "Embark has a live schedule at arcraiders.com/map-conditions. Pick your server region, then a map or a condition. Each one lasts an hour.",
+   "sources": [
+    "mq-src-off-schedule"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-bird-city-hours",
+   "topic": "maps",
+   "level": "beginner",
+   "title": "Bird City runs every second hour",
+   "text": "On the official schedule for December 23 and 24, 2026, Bird City was on Buried City every other hour. Embark can change this.",
+   "sources": [
+    "mq-src-off-schedule"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-husk-list",
+   "topic": "maps",
+   "level": "beginner",
+   "title": "Two conditions may be gone for now",
+   "text": "Husk Graveyard and Uncovered Caches are described on the wiki but were not on the official schedule on December 23, 2026. Do not wait for them.",
+   "sources": [
+    "mq-src-off-schedule",
+    "mq-src-tc-cond"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-major-blueprints",
+   "topic": "looting",
+   "level": "advanced",
+   "title": "Major conditions share a rare blueprint pool",
+   "text": "Since 2.3.0, Dolabra, Bobcat, Equalizer, Jupiter, Tempest and Vulcano blueprints can drop in any major condition.",
+   "sources": [
+    "mq-src-upd-230",
     "mq-src-ratwatch"
    ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-emperor-deeper",
+   "topic": "looting",
+   "level": "advanced",
+   "title": "Go deep in the Fallen Emperor",
+   "text": "Since 2.3.0, containers near the entrance hold lower-tier loot and better loot sits further in.",
+   "sources": [
+    "mq-src-upd-230",
+    "mq-src-ratwatch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-frigate-crew",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "The Frigate is built for three",
+   "text": "Three pedestals must be held together to raise the lower core tower, and four latches near the end need two people each. Team up before you board.",
+   "sources": [
+    "mq-src-ath-frigate",
+    "mq-src-ig-frigate"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-frigate-board",
+   "topic": "arc-enemies",
+   "level": "advanced",
+   "title": "How to board the Frigate",
+   "text": "After the ship settles, small ARC Reclaimers drop to the ground. Climb on one and disrupt it, and it carries you up. The hull guns shoot at you on the way.",
+   "sources": [
+    "mq-src-wiki-frigate",
+    "mq-src-ig-frigate",
+    "mq-src-ath-frigate"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-frigate-exit",
+   "topic": "extraction",
+   "level": "advanced",
+   "title": "Know when to leave the Frigate",
+   "text": "Ride a Reclaimer back down if you run low on ammo or lose teammates. Hatches are off, so keep enough time to reach a normal exit.",
+   "sources": [
+    "mq-src-ig-frigate",
+    "mq-src-ath-frigate"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-assessor-room",
+   "topic": "looting",
+   "level": "beginner",
+   "title": "Close Scrutiny is for ARC parts",
+   "text": "General loot is lower and ARC loot is higher. Assessors can hold the Dolabra blueprint. The breach alarm calls in ARC, so use smoke or bring friends.",
+   "sources": [
+    "mq-src-pcg-scrutiny",
+    "mq-src-wiki-scrutiny"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-augment-room",
+   "topic": "looting",
+   "level": "advanced",
+   "title": "Two rooms worth repeating for augment blueprints",
+   "text": "Creators point to the Stella Montis Security Checkpoint and the Riven Tides Secure Storage room for augment blueprints. One run often gives nothing, so think in tens of runs.",
+   "sources": [
+    "mq-src-yt-hotel",
+    "mq-src-yt-allkeys"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "mq-tip-control-tower-block",
+   "topic": "looting",
+   "level": "advanced",
+   "title": "Block the Dam Control Tower twice",
+   "text": "One creator puts a Door Blocker and a Barricade Kit at the top of the zipline and again at the key room door, because other players follow you up.",
+   "sources": [
+    "mq-src-yt-allkeys"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "mq-tip-stella-loading",
+   "topic": "maps",
+   "level": "advanced",
+   "title": "Stella Montis medium zones are unclear",
+   "text": "Two maps outline the Loading Bay as medium loot. The older wiki map outlines the Sandbox instead, so treat the Sandbox as a maybe.",
+   "sources": [
+    "mq-src-wiki-stella",
+    "mq-src-mf-maps"
+   ],
    "checked": "disputed"
+  },
+  {
+   "id": "mq-tip-detector-poles",
+   "topic": "looting",
+   "level": "advanced",
+   "title": "Where to dig on Pendola Pass",
+   "text": "Dig spots sit in small groups around tall avalanche poles, and there is a large group outside the Fallen Emperor. Walk slowly, because the beeps speed up as you get close.",
+   "sources": [
+    "mq-src-cix-huts",
+    "mq-src-hub-snow",
+    "mq-src-yt-snow"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-hut-loot",
+   "topic": "looting",
+   "level": "advanced",
+   "title": "What a Storm Hut gives",
+   "text": "Expect research materials, crafting parts and a chance of blueprints. Guides disagree on the number of containers, so do not plan around a count.",
+   "sources": [
+    "mq-src-cix-huts",
+    "mq-src-hub-snow"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "mq-tip-emperor-snowblind",
+   "topic": "maps",
+   "level": "beginner",
+   "title": "The Emperor is closed in Snowblind",
+   "text": "The Fallen Emperor door stays shut during Snowblind and a Queen guards it. Save your Emperor Gateway Conduit for another hour.",
+   "sources": [
+    "mq-src-wiki-snowblind",
+    "mq-src-cix-huts"
+   ],
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-keys-dam",
    "topic": "looting",
    "level": "advanced",
    "title": "Where Dam keys fit",
-   "text": "Dam Surveillance Key (Uncommon): Room on the first floor, south side of Water Treatment. Dam Staff Room Key (Uncommon): Door on the ground floor, east side of Research & Administration. Dam Testing Annex Key (Rare): Two rooms on the first floor of the Testing Annex, one on the south side and one on the east. One key opens one room. Dam Controlled Access Zone Key (Rare): Door in the Controlled Access Zone, in the room where a damaged Rocketeer hangs from the ceiling. Dam Control Tower Key (Epic): Top of the Control Tower.",
+   "text": "Dam Surveillance Key (Uncommon): Room on the first floor, south side of Water Treatment. From the main entrance, keep turning right. Dam Staff Room Key (Uncommon): Door on the ground floor, east side of Research & Administration. Dam Testing Annex Key (Rare): Two rooms on the first floor of the Testing Annex, one on the south side and one on the east. One key opens one room. Dam Controlled Access Zone Key (Rare): Door in the Controlled Access Zone, in the room where a damaged Rocketeer hangs from the ceiling. Go down the ladder and then the stairs twice. Dam Control Tower Key (Epic): Top of the Control Tower. Breach the side door to the lift shaft, ride the ziplines to the top floor, and turn right.",
    "sources": [
+    "mq-src-pcg-dam",
+    "mq-src-prima-dam",
     "mq-src-wiki-keys"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-keys-buried-city",
    "topic": "looting",
    "level": "advanced",
    "title": "Where Buried City keys fit",
-   "text": "Buried City JKV Employee Access Card (Uncommon): Fourth floor, north side of the J Kozma Ventures (Space Travel) building. Floor numbers are painted by the stairs. Buried City Residential Master Key (Uncommon): Any one of three doors: a house on Main Street, the bottom floor of Grandioso Apartments, or Mutiny Block. Buried City Hospital Key (Rare): Third floor, northwest corner of the Hospital. Buried City Town Hall Key (Epic): Ground-level door on the north side of Town Hall. It opens the building.",
+   "text": "Buried City JKV Employee Access Card (Uncommon): Fourth floor, north side of the J Kozma Ventures (Space Travel) building. Floor numbers are painted by the stairs. Buried City Residential Master Key (Uncommon): Any one of three doors: a house on Main Street, the bottom floor of Grandioso Apartments, or Mutiny Block. For the Grandioso room, drop down the lift shaft to the lower level and follow the corridor. Buried City Hospital Key (Rare): Third floor, northwest corner of the Hospital. Buried City Town Hall Key (Epic): Ground-level door on the north side of Town Hall. It opens the building.",
    "sources": [
+    "mq-src-ath-reskey",
+    "mq-src-gfin",
+    "mq-src-mein-buried",
+    "mq-src-mf-maps",
+    "mq-src-skeeda",
     "mq-src-wiki-keys"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-keys-spaceport",
    "topic": "looting",
    "level": "advanced",
    "title": "Where Spaceport keys fit",
-   "text": "Spaceport Warehouse Key (Uncommon): Doors on the second floor, north side of the Shipping Warehouse. Spaceport Trench Tower Key (Uncommon): One of eight doors in the two Trench Towers: two on each of the first and second floors. Spaceport Container Storage Key (Rare): One of three doors on the top floor, east side of Container Storage. Spaceport Control Tower Key (Rare): Ground-level doors inside the Control Tower that lead to the top floor.",
+   "text": "Spaceport Warehouse Key (Uncommon): Doors on the second floor, north side of the Shipping Warehouse. Spaceport Trench Tower Key (Uncommon): One of eight doors in the two Trench Towers: two on each of the first and second floors. Spaceport Container Storage Key (Rare): One of three doors on the top floor, east side of Container Storage. It does not open the shipping containers outside. Spaceport Control Tower Key (Rare): Ground-level doors inside the Control Tower that lead to the top floor.",
    "sources": [
+    "mq-src-gfin",
+    "mq-src-mein-space",
+    "mq-src-skeeda",
+    "mq-src-tc-space",
     "mq-src-wiki-keys"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-keys-blue-gate",
@@ -8924,21 +11202,26 @@
    "title": "Where Blue Gate keys fit",
    "text": "Blue Gate Village Key (Uncommon): A house in the Village. Blue Gate Cellar Key (Rare): One of two cellars: southwest of Olive Grove and the Ruined Homestead, or in Trapper's Glade. Blue Gate Communication Tower Key (Rare): Room in the basement of Pilgrim's Peak. Blue Gate Confiscation Room Key (Epic): Ground floor of the underground Security Wing, next to the Traffic Tunnel. Patrol Car Key (Uncommon): Any locked Patrol Car: two in the Blue Gate tunnels and two on Riven Tides near the Customs House.",
    "sources": [
+    "mq-src-gfin",
+    "mq-src-mein-blue",
+    "mq-src-mf-maps",
+    "mq-src-skeeda",
     "mq-src-wiki-keys"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-keys-riven-tides",
    "topic": "looting",
    "level": "advanced",
    "title": "Where Riven Tides keys fit",
-   "text": "Each hotel keycard opens the room with the same number. Riven Tides Crane House Keycard (Uncommon): The middle Crane House. Riven Tides Classified Records Keycard (Uncommon): Classified Records room in the Port Authority Building. Riven Tides Secure Storage Keycard (Epic): Secure Storage, reached through the Classified Records room in the Port Authority Building.",
+   "text": "Each hotel keycard opens the room with the same number. Riven Tides Crane House Keycard (Uncommon): The middle Crane House. It is in the Stacking Yard. Get up by zipline or ladder and look for the locked door. Riven Tides Classified Records Keycard (Uncommon): Classified Records room in the Port Authority Building. Top floor, at the west end. Riven Tides Secure Storage Keycard (Epic): Secure Storage, reached through the Classified Records room in the Port Authority Building.",
    "sources": [
     "mq-src-dataset",
+    "mq-src-fuze-riven",
     "mq-src-wiki-keys"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-keys-stella-montis",
@@ -8948,9 +11231,11 @@
    "text": "Stella Montis Medical Storage Key (Uncommon): Northwest part of Medical Research. Stella Montis Assembly Admin Key (Uncommon): Admin rooms by Assembly and the central corridor. Stella Montis Security Checkpoint Key (Rare): Security Checkpoint on the second floor, behind a door you must breach near the Lobby Metro. Stella Montis Archives Key (Epic): Storage Room on the top floor, northeast of the Cultural Archives.",
    "sources": [
     "mq-src-dataset",
+    "mq-src-mf-maps",
+    "mq-src-skeeda",
     "mq-src-wiki-keys"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-keys-pendola-pass",
@@ -8959,6 +11244,10 @@
    "title": "Where Pendola Pass keys fit",
    "text": "Pendola Pass Old Town Key (Uncommon): A basement apartment in Old Town. Pendola Pass Railyard Key (Rare): Second floor of the Controlled Receiving Facility at the Railyard, in the centre connecting hallway. Pendola Pass Train Station Key (Rare): A door in Almatera Station. Pendola Pass Observatory Key (Epic): West wing of the Cielo Sereno Observatory, down the hallway past the command consoles. Emperor Gateway Conduit (Legendary): The Fallen Emperor dungeon. Storm Hut Override Code (Rare): A locked Storm Hut during Snowblind.",
    "sources": [
+    "mq-src-cix-huts",
+    "mq-src-coe-snow",
+    "mq-src-mf-maps",
+    "mq-src-mf-redirection",
     "mq-src-off-290",
     "mq-src-wiki-conduit",
     "mq-src-wiki-keys",
