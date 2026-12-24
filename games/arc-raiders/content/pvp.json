@@ -2725,16 +2725,16 @@
    "id": "pvp-breach-side",
    "topic": "stealth",
    "level": "beginner",
-   "title": "Open doors and crates from the side",
-   "text": "Stand to the side while you breach or loot. The camera can then watch behind you while your body is busy.",
+   "title": "Breach doors from the side",
+   "text": "Stand at the far left or right of a door while you breach it, not in the middle. The camera can then turn far enough to watch behind you.",
    "sources": [
     "pvp-src-markp",
     "pvp-src-epitomy"
    ],
    "checked": "confirmed",
    "times": {
-    "pvp-src-markp": 298,
-    "pvp-src-epitomy": 259
+    "pvp-src-markp": 330,
+    "pvp-src-epitomy": 272
    }
   },
   {
@@ -3034,12 +3034,12 @@
    "topic": "skills",
    "level": "beginner",
    "title": "Put your first points in Mobility",
-   "text": "lyr1c fills the Mobility branch before the others for fighting. Fallout Plays says Youthful Lungs, one point for more stamina, belongs in every build.",
+   "text": "lyr1c planned a fighting build around the Mobility branch, but that was a first look on 10 October, not tested in the game. Fallout Plays tested the skills and says Youthful Lungs, one point for more stamina, belongs in every build.",
    "sources": [
     "pvp-src-lyrskill",
     "pvp-src-fallskill"
    ],
-   "checked": "confirmed",
+   "checked": "single-source",
    "times": {
     "pvp-src-lyrskill": 264,
     "pvp-src-fallskill": 696
@@ -3050,7 +3050,7 @@
    "topic": "skills",
    "level": "advanced",
    "title": "Bull Rush knocks people over",
-   "text": "Put your gun away and sprint into someone. It knocks them back and stuns them briefly. lyr1c likes it in trios, where a teammate can shoot.",
+   "text": "Put your gun away and sprint into someone. It knocks them back and stuns them briefly. It sits deep in its branch, so you need 30 to 40 points there first (sources differ). lyr1c expected it to suit trios, where a teammate can shoot, but had not tested it yet.",
    "sources": [
     "pvp-src-fallskill",
     "pvp-src-lyrskill"
