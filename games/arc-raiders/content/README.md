@@ -5,7 +5,7 @@ Research for the ARC Raiders hub, one file per area, in the shape of `ArcContent
 
 ## Credits and license
 
-This folder is not under ShotCaller's MIT license. `data.json` is adapted from community data and shared under
+This folder is not under ShotCaller's MIT license. `data.json` and `maps-quests.json` are adapted from community data and shared under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Keep these credits visible in the app (Options → Credits):
 
 - [djuvinall/arc-raiders-data](https://github.com/djuvinall/arc-raiders-data), CC BY-SA 4.0, built from

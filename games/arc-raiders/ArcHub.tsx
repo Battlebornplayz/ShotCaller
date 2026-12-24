@@ -103,7 +103,7 @@ export function ArcHub() {
       )}
 
       <div className="muted" style={{ fontSize: 12 }}>
-        {arcContent.gameVersion ? `Checked against ${arcContent.gameVersion}` : 'Written from the sources on each card'}
+        {arcContent.gameVersion ? `Written for ${arcContent.gameVersion}` : 'Written from the sources on each card'}
         {arcContent.checkedOn ? ` on ${arcContent.checkedOn}` : ''}
         {factCheckedOn ? `, fact-checked ${factCheckedOn}` : ''}. The game changes often, so trust the game over this page.
       </div>
@@ -540,7 +540,7 @@ function OptionsTab({ live }: { live: ArcLiveState | null }) {
 
       <Card title="Credits">
         <p>
-          Item, weapon and recipe data comes from the ARC Raiders Wiki, MetaForge, djuvinall’s arc-raiders-data (CC BY-SA 4.0), RaidTheory
+          Item, weapon, recipe, map and quest data comes from the ARC Raiders Wiki, MetaForge, djuvinall’s arc-raiders-data (CC BY-SA 4.0), RaidTheory
           and arctracker.io (MIT), and Billypl’s ARC Crafting Atlas. Tier opinions are from ratwatch.gg. Every card links its own sources.
         </p>
       </Card>
