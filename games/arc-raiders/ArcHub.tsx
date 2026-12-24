@@ -11,24 +11,26 @@ import {
   type ArcLevel,
   type ArcLiveState,
   type ArcLoadout,
+  type ArcQuestion,
   type ArcTip,
   type ArcTopic,
 } from '../../shared/arcRaiders';
 import { AiChatPanel } from '../../src/components/AiChat';
 import { useArcLive, useSettings } from '../../src/hooks/useLive';
 import { Card, CheckedTag, comparedToAverage, EntryName, Sources, TooHigh, WeaponBars } from './arcShared';
-import { arcContent, arcEntry, ARC_RULES_URL } from './content';
+import { arcContent, arcEntry, ARC_RULES_URL, factCheckedOn } from './content';
 import './arc.css';
 
 /** ARC Raiders section of the game page: guides to follow, a searchable encyclopedia, tips, and the screen reader. */
 
-type Tab = 'start' | 'browse' | 'tips' | 'loadouts' | 'ask' | 'options';
+type Tab = 'start' | 'browse' | 'tips' | 'questions' | 'loadouts' | 'ask' | 'options';
 
 const KINDS = (Object.keys(ARC_KINDS) as ArcKind[]).filter((k) => arcContent.entries.some((e) => e.kind === k));
 const TABS: [Tab, string][] = [
   ['start', 'Start here'],
   ...(KINDS.length ? [['browse', 'Look up'] as [Tab, string]] : []),
   ['tips', 'Tips'],
+  ...(arcContent.faq.length ? [['questions', 'Questions'] as [Tab, string]] : []),
   ...(arcContent.loadouts.length ? [['loadouts', 'Loadouts'] as [Tab, string]] : []),
   ['ask', 'Ask AI'],
   ['options', 'Options'],
@@ -82,6 +84,12 @@ export function ArcHub() {
         <BrowseTab level={level} onOpen={setOpen} />
       ) : tab === 'tips' ? (
         <TipsTab />
+      ) : tab === 'questions' ? (
+        <div className="arc-grid">
+          {arcContent.faq.map((q) => (
+            <QuestionTile key={q.id} question={q} />
+          ))}
+        </div>
       ) : tab === 'loadouts' ? (
         <div className="arc-grid">
           {arcContent.loadouts.map((l) => (
@@ -96,7 +104,8 @@ export function ArcHub() {
 
       <div className="muted" style={{ fontSize: 12 }}>
         {arcContent.gameVersion ? `Checked against ${arcContent.gameVersion}` : 'Written from the sources on each card'}
-        {arcContent.checkedOn ? ` on ${arcContent.checkedOn}` : ''}. The game changes often, so trust the game over this page.
+        {arcContent.checkedOn ? ` on ${arcContent.checkedOn}` : ''}
+        {factCheckedOn ? `, fact-checked ${factCheckedOn}` : ''}. The game changes often, so trust the game over this page.
       </div>
     </div>
   );
@@ -204,6 +213,7 @@ function GuideCard({ guide, done, onToggle }: { guide: ArcGuide; done?: string[]
           </label>
         );
       })}
+      <CheckedTag id={guide.id} />
       <Sources ids={guide.sources} />
     </Card>
   );
@@ -280,6 +290,7 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
       }
     >
       <EntryName entry={entry} size={22} />
+      <CheckedTag id={entry.id} />
       <TooHigh entry={entry} level={level} />
       {!!entry.plainUse?.length && (
         <ul className="arc-list">
@@ -313,7 +324,9 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
           {entry.facts.map((f, i) => (
             <div key={i} className={prose ? 'wide' : undefined}>
               <dt>{f.label}</dt>
-              <dd>{f.value}</dd>
+              <dd>
+                {f.value} <CheckedTag id={entry.id} field={f.label} />
+              </dd>
             </div>
           ))}
         </dl>
@@ -352,9 +365,20 @@ function TipTile({ tip }: { tip: ArcTip }) {
         <span className="muted" style={{ fontSize: 12 }}>
           {ARC_TOPICS[tip.topic]}
         </span>
-        <CheckedTag checked={tip.checked} />
+        <CheckedTag id={tip.id} own={tip.checked} />
       </span>
       <Sources ids={tip.sources} times={tip.times} />
+    </div>
+  );
+}
+
+function QuestionTile({ question: q }: { question: ArcQuestion }) {
+  return (
+    <div className="tile arc-tile">
+      <b style={{ fontSize: 14 }}>{q.question}</b>
+      <span style={{ fontSize: 13, lineHeight: 1.45 }}>{q.answer}</span>
+      <CheckedTag id={q.id} own={q.checked} />
+      <Sources ids={q.sources} />
     </div>
   );
 }
@@ -372,6 +396,7 @@ function LoadoutTile({ loadout }: { loadout: ArcLoadout }) {
         ))}
       </ul>
       {loadout.notes && <span style={{ fontSize: 13 }}>{loadout.notes}</span>}
+      <CheckedTag id={loadout.id} />
       <Sources ids={loadout.sources} />
     </div>
   );
@@ -436,6 +461,8 @@ function Results({ query, level, onOpen }: { query: string; level: number | null
         return <TipTile key={h.item.id} tip={h.item} />;
       case 'loadout':
         return <LoadoutTile key={h.item.id} loadout={h.item} />;
+      case 'question':
+        return <QuestionTile key={h.item.id} question={h.item} />;
       case 'guide':
         return <GuideCard key={h.item.id} guide={h.item} />;
       case 'term':

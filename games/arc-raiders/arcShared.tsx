@@ -1,19 +1,25 @@
 import type { ReactNode } from 'react';
-import { compareSentence, compareWeapon, type ArcChecked, type ArcEntry } from '../../shared/arcRaiders';
-import { arcContent, arcSources } from './content';
+import { compareSentence, compareWeapon, type ArcChecked, type ArcEntry, type ArcStatus } from '../../shared/arcRaiders';
+import { arcContent, arcSources, statusOf, verdictFor } from './content';
 
 /** Pieces shared by the ARC Raiders hub and overlay. */
 
-const CHECKED: Record<Exclude<ArcChecked, 'confirmed'>, [string, string]> = {
-  'single-source': ['One source', 'Only one source says this, so take it as a hint.'],
-  disputed: ['Sources disagree', 'Good sources say different things about this.'],
+const STATUS: Record<ArcStatus, [label: string, tone: string, title: string]> = {
+  confirmed: ['Confirmed', 'green', 'Checked against an official source, or two sources that don’t copy each other.'],
+  'single-source': ['One source', 'muted', 'Only one source says this, so take it as a hint.'],
+  disputed: ['Sources disagree', 'gold', 'Good sources say different things about this.'],
+  unverified: ['Couldn’t confirm', 'gold', 'The fact-check couldn’t find enough to back this up.'],
+  unchecked: ['Not fact-checked yet', 'muted', 'It has a source, but nobody has double-checked it.'],
 };
 
-export function CheckedTag({ checked }: { checked?: ArcChecked }) {
-  if (!checked || checked === 'confirmed') return null;
-  const [label, title] = CHECKED[checked];
+/** How sure the guide is of a tip, entry or (with `field`) one fact on it. */
+export function CheckedTag({ id, own, field = null }: { id: string; own?: ArcChecked; field?: string | null }) {
+  const v = verdictFor(id, field);
+  const status = field === null ? statusOf(id, own) : v && v.verdict !== 'wrong' && v.verdict !== 'outdated' ? v.verdict : null;
+  if (!status) return null;
+  const [label, tone, title] = STATUS[status];
   return (
-    <span className={`pill ${checked === 'disputed' ? 'gold' : 'muted'}`} style={{ fontSize: 11 }} title={title}>
+    <span className={`pill ${tone}`} style={{ fontSize: 11, justifySelf: 'start' }} title={v?.note || title}>
       {label}
     </span>
   );

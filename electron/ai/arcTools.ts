@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { arcContent, arcEntry, arcSources } from '../../games/arc-raiders/content';
+import { arcContent, arcEntry, arcSources, statusOf } from '../../games/arc-raiders/content';
 import { ARC_KINDS, ARC_TOPICS, compareSentence, compareWeapon, searchArc, type ArcEntry, type ArcKind, type ArcTopic } from '../../shared/arcRaiders';
 import { getArcLive } from '../arc/screenReader';
 import { getSettings } from '../settings';
@@ -10,7 +10,7 @@ import { fail, json, type ToolSet } from './tools';
 const INSTRUCTIONS = `ARC Raiders (tools start with arc_): a guide built from sourced research, and what the player is looking at in game.
 - The player is new to the game. Say what a thing is in everyday words first ("submachine gun"), then its in-game name.
 - Look things up rather than trusting memory: the game is patched often. If the guide doesn't have it, say so.
-- Tips marked "single-source" or "disputed" aren't settled: say so when you use one.`;
+- Each result has "status". Only "confirmed" is settled; for the others, say in a few words that it isn't confirmed.`;
 
 const KINDS = Object.keys(ARC_KINDS) as [ArcKind, ...ArcKind[]];
 const TOPICS = Object.keys(ARC_TOPICS) as [ArcTopic, ...ArcTopic[]];
@@ -20,6 +20,7 @@ function card(e: ArcEntry) {
   const compared = compareWeapon(arcContent.entries, e);
   return {
     ...e,
+    status: statusOf(e.id),
     sources: cite(e.sources),
     rank: e.rank ? { tier: e.rank.tier, sources: cite(e.rank.sources) } : null,
     againstAverageWeapon: compareSentence(compared),
@@ -46,6 +47,7 @@ export const arcTools: ToolSet = {
           searchArc(arcContent, query, limit ?? 15).map((h) => ({
             type: h.type,
             ...h.item,
+            ...('id' in h.item ? { status: statusOf(h.item.id, 'checked' in h.item ? h.item.checked : undefined) } : {}),
             sources: cite(h.item.sources),
           })),
         ),
@@ -90,7 +92,7 @@ export const arcTools: ToolSet = {
         json(
           arcContent.tips
             .filter((t) => (!topic || t.topic === topic) && (!level || t.level === level))
-            .map((t) => ({ ...t, sources: cite(t.sources) })),
+            .map((t) => ({ ...t, status: statusOf(t.id, t.checked), sources: cite(t.sources) })),
         ),
     );
 

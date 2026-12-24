@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { arcContent } from '../../games/arc-raiders/content';
-import { checkArcContent, compareSentence, compareWeapon, findOnScreen, mergeArcContent, searchArc, type ArcEntry } from '../../shared/arcRaiders';
+import { applyVerdicts, arcStatus, checkArcContent, compareSentence, compareWeapon, findOnScreen, mergeArcContent, searchArc, type ArcEntry } from '../../shared/arcRaiders';
 
 /** ARC Raiders guide (npm run test:arc): the shipped content, search, weapon comparison and screen matching. */
 
@@ -98,6 +98,27 @@ test('the first file wins when two describe the same thing', () => {
     c.entries.map((e) => e.plainType),
     ['First'],
   );
+});
+
+test('the fact-check removes what is wrong and marks the rest', () => {
+  const c = mergeArcContent([{ entries: guns }]);
+  const out = applyVerdicts(c, [
+    { id: 'kettle', field: null, verdict: 'wrong' },
+    { id: 'ferro', field: 'Range', verdict: 'outdated' },
+    { id: 'stitcher', field: null, verdict: 'confirmed' },
+  ]);
+  assert.deepEqual(
+    out.entries.map((e) => e.id),
+    ['stitcher', 'ferro', 'il-toro'],
+  );
+  assert.equal(out.entries[1].stats?.Range, undefined);
+  assert.equal(out.entries[1].stats?.Damage, 40);
+});
+test('only the fact-check can call something confirmed', () => {
+  assert.equal(arcStatus([], 'a', 'confirmed'), 'unchecked');
+  assert.equal(arcStatus([], 'a', 'disputed'), 'disputed');
+  assert.equal(arcStatus([{ id: 'a', field: null, verdict: 'confirmed' }], 'a', 'disputed'), 'confirmed');
+  assert.equal(arcStatus([{ id: 'a', field: 'Range', verdict: 'confirmed' }], 'a'), 'unchecked');
 });
 
 console.log(`${passed} passed; ${arcContent.guides.length} guides, ${arcContent.tips.length} tips, ${arcContent.entries.length} entries`);

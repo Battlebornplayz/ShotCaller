@@ -72,6 +72,35 @@ export type ArcLevel = 'beginner' | 'advanced';
 /** Confirmed by several sources, only one source, or sources that disagree. */
 export type ArcChecked = 'confirmed' | 'single-source' | 'disputed';
 
+/** What the fact-check found: these replace the researcher's own label. */
+export type ArcVerdictKind = ArcChecked | 'unverified' | 'outdated' | 'wrong';
+
+export interface ArcVerdict {
+  /** The tip, guide, question, loadout or entry it's about. */
+  id: string;
+  /** One fact label, stat name, "summary" or "plainUse"; null for the whole thing. */
+  field: string | null;
+  verdict: ArcVerdictKind;
+  note?: string | null;
+  sources?: { title: string; url: string; date?: string | null }[];
+}
+
+export interface ArcQuestion {
+  id: string;
+  topic: ArcTopic;
+  question: string;
+  answer: string;
+  sources: string[];
+  checked?: ArcChecked;
+}
+
+/** What opens at a player level. */
+export interface ArcUnlock {
+  level: number;
+  what: string;
+  sources: string[];
+}
+
 export interface ArcSource {
   id: string;
   title: string;
@@ -158,6 +187,8 @@ export interface ArcContent {
   glossary: ArcTerm[];
   entries: ArcEntry[];
   patches: ArcPatch[];
+  faq: ArcQuestion[];
+  unlocks: ArcUnlock[];
 }
 
 const entryKey = (e: ArcEntry) => `${e.kind}:${e.name.toLowerCase().replace(/[^a-z0-9]/g, '')}`;
@@ -188,9 +219,54 @@ export function mergeArcContent(parts: Partial<ArcContent>[]): ArcContent {
     tips: byId((p) => p.tips),
     loadouts: byId((p) => p.loadouts),
     entries: mergeEntries(parts),
+    faq: byId((p) => p.faq),
+    unlocks: parts.flatMap((p) => p.unlocks ?? []).sort((a, b) => a.level - b.level),
     glossary: parts.flatMap((p) => p.glossary ?? []),
     patches: parts.flatMap((p) => p.patches ?? []).sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')),
   };
+}
+
+/**
+ * Drops everything the fact-check found wrong or out of date: whole tips and entries, or single facts and numbers.
+ * Better a gap than a mistake.
+ */
+export function applyVerdicts(c: ArcContent, verdicts: ArcVerdict[]): ArcContent {
+  const bad = verdicts.filter((v) => v.verdict === 'wrong' || v.verdict === 'outdated');
+  const gone = new Set(bad.filter((v) => v.field === null).map((v) => v.id));
+  const badFields = new Map<string, Set<string>>();
+  for (const v of bad) if (v.field !== null) badFields.set(v.id, (badFields.get(v.id) ?? new Set()).add(v.field));
+  const keep = <T extends { id: string }>(list: T[]) => list.filter((x) => !gone.has(x.id));
+  return {
+    ...c,
+    guides: keep(c.guides),
+    tips: keep(c.tips),
+    loadouts: keep(c.loadouts),
+    faq: keep(c.faq),
+    entries: keep(c.entries).map((e) => {
+      const drop = badFields.get(e.id);
+      if (!drop) return e;
+      return {
+        ...e,
+        summary: drop.has('summary') ? '' : e.summary,
+        plainUse: drop.has('plainUse') ? undefined : e.plainUse,
+        rank: drop.has('rank') ? undefined : e.rank,
+        facts: e.facts?.filter((f) => !drop.has(f.label)),
+        stats: e.stats && Object.fromEntries(Object.entries(e.stats).filter(([k]) => !drop.has(k))),
+      };
+    }),
+  };
+}
+
+export type ArcStatus = ArcChecked | 'unverified' | 'unchecked';
+
+/**
+ * How sure the guide is of something. Only the fact-check can call it confirmed; the researcher's own warnings
+ * still show before it has been checked.
+ */
+export function arcStatus(verdicts: ArcVerdict[], id: string, own?: ArcChecked): ArcStatus {
+  const v = verdicts.find((x) => x.id === id && x.field === null)?.verdict;
+  if (v && v !== 'wrong' && v !== 'outdated') return v;
+  return own && own !== 'confirmed' ? own : 'unchecked';
 }
 
 /** Mistakes in the content, in plain words. Run by the tests, so a bad import never ships. */
@@ -215,6 +291,11 @@ export function checkArcContent(c: ArcContent): string[] {
     sourced(`tip ${t.id}`, t.sources);
     if (!ARC_TOPICS[t.topic]) out.push(`tip ${t.id}: unknown topic "${t.topic}"`);
   }
+  for (const q of c.faq) {
+    sourced(`question ${q.id}`, q.sources);
+    if (!ARC_TOPICS[q.topic]) out.push(`question ${q.id}: unknown topic "${q.topic}"`);
+  }
+  for (const u of c.unlocks) sourced(`unlock at level ${u.level}`, u.sources);
   for (const l of c.loadouts) sourced(`loadout ${l.id}`, l.sources);
   for (const g of c.glossary) sourced(`term ${g.term}`, g.sources);
   for (const p of c.patches) sourced(`patch ${p.version}`, p.sources);
@@ -242,6 +323,7 @@ export type ArcHit =
   | { type: 'guide'; item: ArcGuide; score: number }
   | { type: 'tip'; item: ArcTip; score: number }
   | { type: 'loadout'; item: ArcLoadout; score: number }
+  | { type: 'question'; item: ArcQuestion; score: number }
   | { type: 'term'; item: ArcTerm; score: number };
 
 /** Every word has to appear somewhere; words in the name count most, then the plain type, then the text. */
@@ -281,6 +363,7 @@ export function searchArc(c: ArcContent, query: string, limit = 40): ArcHit[] {
       item,
       score: score(item.name, item.purpose, [...item.items, item.notes ?? ''].join(' ')),
     })),
+    ...c.faq.map((item) => ({ type: 'question' as const, item, score: score(item.question, ARC_TOPICS[item.topic] ?? '', item.answer) })),
     ...c.glossary.map((item) => ({ type: 'term' as const, item, score: score(item.term, '', item.meaning) })),
   ];
   return hits
