@@ -321,6 +321,14 @@
    "date": null
   },
   {
+   "id": "pvp-src-coe",
+   "title": "Best for PvP",
+   "url": "https://coe.gg/best-for-pvp/",
+   "kind": "community",
+   "author": "coe.gg",
+   "date": "2026-12-23"
+  },
+  {
    "id": "pvp-src-yankguide",
    "title": "Yank Grenade guide",
    "url": "https://gamingpromax.com/arc-raiders-yank-grenade-guide/",
@@ -1159,7 +1167,7 @@
    "topic": "pvp",
    "level": "advanced",
    "title": "Showstopper opens the push",
-   "text": "Hold one ready at a corner. It detonates near a player and stuns them, stopping return fire while you cross.",
+   "text": "Hold one ready at a corner. It detonates near a player and stops them returning fire while you cross.",
    "sources": [
     "pvp-src-tribiteam",
     "pvp-src-brad",
@@ -1305,11 +1313,11 @@
    "topic": "pvp",
    "level": "beginner",
    "title": "Health or shield first?",
-   "text": "Three players start with health because it heals slowly. lyr1c and others only say get both full before peeking. The written guide coe.gg prefers a recharger mid-fight. If your shield is at zero and they are on you, charge first; if you have a gap, start the health.",
+   "text": "TacticalNed and Crazymrpipz start with health because it heals slowly. The written guide coe.gg prefers a recharger mid-fight. If your shield is at zero and they are on you, charge first; if you have a gap, start the health.",
    "sources": [
     "pvp-src-ned",
     "pvp-src-crazy1v3",
-    "pvp-src-brad"
+    "pvp-src-coe"
    ],
    "checked": "disputed"
   },

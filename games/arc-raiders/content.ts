@@ -8,9 +8,9 @@ import pvp from './content/pvp.json';
 
 /**
  * Everything the ARC Raiders guide knows, checked by `npm run test:arc`. No React here: the main process uses it too.
- * The focused files come before the general game data, so their version of an enemy, map or quest wins.
+ * The focused files come before the general game data, so their version of an enemy, map or quest wins, and player-fight tips come before the general pro ones.
  */
-export const arcContent: ArcContent = mergeArcContent([enemies, mapsQuests, data, beginner, pro, pvp] as unknown as Partial<ArcContent>[]);
+export const arcContent: ArcContent = mergeArcContent([enemies, mapsQuests, data, beginner, pvp, pro] as unknown as Partial<ArcContent>[]);
 
 /** Embark's own answer on overlays and game assistants. */
 export const ARC_RULES_URL = 'https://id.embark.games/arc-raiders/support/faq/167-common-anti-cheat-questions';
