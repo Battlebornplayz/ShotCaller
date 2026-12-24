@@ -3,8 +3,10 @@ import type { Settings } from '../../shared/types';
 import { cardAnswers, cardSpeech } from '../../shared/arcCard';
 import { useArcLive, useSettings } from '../../src/hooks/useLive';
 import { useOverlayActions } from '../overlayActions';
+import { raidMinutes } from '../../shared/arcRaid';
 import { ArcLook, LookCard } from './arcShared';
-import { CeasefireLine, useCeasefireOnMap } from './conditions';
+import { RaidLine } from './raid';
+import { CeasefireLine, useCeasefireOnMap, useNamesOnMap } from './conditions';
 import { arcContent, arcEntry, hitsToKnock } from './content';
 import { reducedMotion, Smooth } from './Smooth';
 import { speak } from './speak';
@@ -21,6 +23,7 @@ export function ArcLookPanel({ wide, hotkeys }: { wide: boolean; hotkeys: Settin
   /** The key flips whichever size the player starts with. */
   const [flipped, setFlipped] = useState(false);
   const ceasefire = useCeasefireOnMap(settings?.arc.region ?? null, settings?.arc.map ?? null);
+  const conditions = useNamesOnMap(settings?.arc.region ?? null, settings?.arc.map ?? null);
   useEffect(() => {
     const t = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(t);
@@ -36,6 +39,10 @@ export function ArcLookPanel({ wide, hotkeys }: { wide: boolean; hotkeys: Settin
   if (!seen && last && reducedMotion()) setLast(null);
   useOverlayActions((action) => {
     if (action === 'arcCard') setFlipped((f) => !f);
+    if (action === 'arcRaid')
+      void window.shotcaller.updateSettings({
+        arc: { raid: { endsAt: Date.now() + raidMinutes(conditions) * 60_000, bag: 0 } },
+      });
     if (action === 'arcSay' && arc?.voice)
       speak(
         entry
@@ -49,6 +56,7 @@ export function ArcLookPanel({ wide, hotkeys }: { wide: boolean; hotkeys: Settin
   return (
     <ArcLook value={arc}>
       <Smooth>
+        <RaidLine arc={arc} />
         {card && cardEntry ? (
           <LookCard
             entry={cardEntry}

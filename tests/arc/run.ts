@@ -17,6 +17,7 @@ import {
   questsDoneBy,
   questsOpen,
 } from '../../shared/arcCard';
+import { approaches, nextBuilds, raidMinutes, raidNow, termsIn } from '../../shared/arcRaid';
 import { ceasefire, conditionsNow, kitAdvice, readConditions } from '../../shared/arcConditions';
 import {
   applyVerdicts,
@@ -134,6 +135,34 @@ test('machines are only placed where the guide puts them', () => {
   assert.ok(!names('Stella Montis').includes('Leaper'));
   assert.ok(!names('Dam Battlegrounds').includes('Skulker'));
   assert.ok(on('Dam Battlegrounds').find((m) => m.machine.name === 'Bombardier')?.sometimes);
+});
+test('a free kit is only suggested where it is allowed', () => {
+  const careful = (freeBanned: boolean) =>
+    approaches({ ceasefire: false, freeBanned, squad: false })[0].bring;
+  assert.match(careful(false), /^A free kit/);
+  assert.match(careful(true), /aren’t allowed/);
+});
+test('the reminder to leave goes by the clock or the bag', () => {
+  const at = (minutes: number, bag = 0, leaveAt = 10, bagWorth = 10_000) =>
+    raidNow({ endsAt: minutes * 60_000, bag }, { leaveAt, bagWorth }, 0);
+  assert.deepEqual(at(12), { left: '12:00', leave: null });
+  assert.match(at(10)!.leave!, /Time to head/);
+  assert.match(at(12, 10_000)!.leave!, /bag is worth it/);
+  assert.equal(at(1, 99_999, 0, 0)!.leave, null);
+  assert.equal(at(0), null);
+  assert.equal(raidMinutes([]), 30);
+  assert.equal(raidMinutes(['Night Raid', 'Locked Gate']), 40);
+});
+test('every bench reaches level 1 before any reaches 2', () => {
+  const names = (built = {}) =>
+    nextBuilds(arcContent.entries, 'workshop-gear-bench', built).map((b) => `${b.bench.name} ${b.level}`);
+  assert.deepEqual(names(), ['Gear Bench 1', 'Medical Lab 1', 'Gunsmith 1']);
+  assert.deepEqual(names({ 'workshop-gear-bench': 1 }), ['Medical Lab 1', 'Gunsmith 1', 'Gear Bench 2']);
+});
+test('game words are found once, plurals too', () => {
+  const found = (text: string) => termsIn(arcContent.glossary, text).map((t) => t.term);
+  assert.deepEqual(found('Safe Pockets and a safe pocket in ARC Raiders'), ['Safe Pocket']);
+  assert.deepEqual(found('Defeat it'), []);
 });
 test('a few letters find the name that starts with them', () => {
   const hit = searchArc(arcContent, 'sti').find((h) => h.type === 'entry');

@@ -15,8 +15,10 @@ import { useArcLive, useSettings } from '../../src/hooks/useLive';
 import { ArcLook, Card, EntryName, LookCard } from './arcShared';
 import { freeLoadout, useCeasefireOnMap, useConditions } from './conditions';
 import { arcContent, arcEntry, hitsToKnock } from './content';
+import { Terms } from './terms';
 import { EscapesCard } from './learn';
 import { Smooth } from './Smooth';
+import { ApproachCard, BuildCard, RaidCard } from './raid';
 import { speak } from './speak';
 import './arc.css';
 
@@ -101,6 +103,11 @@ function MonitorPage({ arc }: { arc: ArcSettings }) {
       <div className="arc-monitor-scroll">
         <div className="arc-monitor-columns">
           <LookUp arc={arc} ceasefire={ceasefire} />
+          <RaidCard conditions={here.map((s) => s.name)} />
+          <ApproachCard
+            ceasefire={ceasefire}
+            freeBanned={here.some((s) => freeLoadout(s.name) === 'Not allowed')}
+          />
           {here.map((s) => (
             <Card key={s.name} title={`${s.name} now`}>
               <p>{kitAdvice(s.name, freeLoadout(s.name)).text}</p>
@@ -111,6 +118,7 @@ function MonitorPage({ arc }: { arc: ArcSettings }) {
           <MachinesCard map={map.name} />
           <TipsCard squad={arc.squad} fight={arc.trip === 'fight' && !ceasefire} />
           <SellCard />
+          <BuildCard />
           <EscapesCard />
         </div>
       </div>
@@ -163,6 +171,18 @@ function LookUp({ arc, ceasefire }: { arc: ArcSettings; ceasefire: boolean }) {
                     onClick={() => void window.shotcaller.updateSettings({ arc: { myGun: entry.id } })}
                   >
                     I use this gun
+                  </button>
+                )}
+                {arc.raid && sellValue(entry) > 0 && (
+                  <button
+                    className="btn"
+                    onClick={() =>
+                      void window.shotcaller.updateSettings({
+                        arc: { raid: { ...arc.raid!, bag: arc.raid!.bag + sellValue(entry) } },
+                      })
+                    }
+                  >
+                    Put in my bag
                   </button>
                 )}
                 {arc.voice && (
@@ -320,6 +340,7 @@ function TipsCard({ squad, fight }: { squad: boolean; fight: boolean }) {
           </li>
         ))}
       </ul>
+      <Terms text={tips.map((t) => t.text).join(' ')} />
     </Card>
   );
 }

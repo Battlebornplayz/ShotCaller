@@ -13,6 +13,7 @@ import {
 } from '../shared/types';
 import { DEFAULT_FORTNITE_SETTINGS } from '../shared/fortnite';
 import { ARC_REGIONS, type ArcRegion } from '../shared/arcConditions';
+import { ARC_BENCHES, ARC_LEAVE, ARC_RISKS } from '../shared/arcRaid';
 import { ARC_CARD_PARTS, ARC_COMPARE, ARC_CORNERS, ARC_GUN_TYPES, ARC_TOP_LINES, DEFAULT_ARC_SETTINGS } from '../shared/arcRaiders';
 import type { AiProvider } from '../shared/ai';
 
@@ -177,6 +178,22 @@ function sanitize(input: unknown): Settings {
         displayId: finite(obj(arc.monitor).displayId) ? (obj(arc.monitor).displayId as number) : null,
       },
       voice: bool(arc.voice, DEFAULTS.arc.voice),
+      approaches: oneOf(arc.approaches, ['all', 'mine'], DEFAULTS.arc.approaches),
+      risk: oneOf(arc.risk, ARC_RISKS, DEFAULTS.arc.risk),
+      leaveAt: ARC_LEAVE.find((m) => m === arc.leaveAt) ?? DEFAULTS.arc.leaveAt,
+      bagWorth: finite(arc.bagWorth) ? Math.min(9_999_999, Math.max(0, Math.round(arc.bagWorth))) : DEFAULTS.arc.bagWorth,
+      raid:
+        finite(obj(arc.raid).endsAt) && finite(obj(arc.raid).bag)
+          ? { endsAt: obj(arc.raid).endsAt as number, bag: Math.max(0, obj(arc.raid).bag as number) }
+          : null,
+      buildFirst: oneOf(arc.buildFirst, ARC_BENCHES, DEFAULTS.arc.buildFirst),
+      built: Object.fromEntries(
+        ARC_BENCHES.flatMap((b) => {
+          const level = obj(arc.built)[b];
+          return finite(level) && level >= 1 ? [[b, Math.min(5, Math.round(level))]] : [];
+        }),
+      ),
+      explainTerms: bool(arc.explainTerms, DEFAULTS.arc.explainTerms),
       escapes: finite(arc.escapes) ? Math.min(99_999, Math.max(0, Math.round(arc.escapes))) : 0,
       setupDone: bool(arc.setupDone, DEFAULTS.arc.setupDone),
       screenReader: bool(arc.screenReader, DEFAULTS.arc.screenReader),

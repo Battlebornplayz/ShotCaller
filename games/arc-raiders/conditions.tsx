@@ -57,6 +57,17 @@ export function useCeasefireOnMap(region: ArcRegion | null, map: string | null):
   );
 }
 
+const NONE: string[] = [];
+/** What's running now on the map you're going to. */
+export function useNamesOnMap(region: ArcRegion | null, map: string | null): string[] {
+  const { conditions, now } = useConditions(region);
+  const name = map && arcEntry(map)?.name;
+  if (!conditions || !name) return NONE;
+  return conditionsNow(conditions, now)
+    .filter((s) => shortMap(s.map) === shortMap(name))
+    .map((s) => s.name);
+}
+
 const at = (t: number) => new Date(t).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
 
 /** One line for the overlay: where Ceasefire is on now. */

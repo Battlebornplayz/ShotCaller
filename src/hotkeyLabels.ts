@@ -10,6 +10,7 @@ export const HOTKEY_LABELS: Record<HotkeyAction, { title: string; description: s
   fnChest: { title: 'Fortnite: +1 chest', description: 'Adds a chest to this match, for ones you break open (they show no XP popup).' },
   arcCard: { title: 'ARC Raiders: full card', description: 'Opens everything on the gun card, or makes it small again.' },
   arcSay: { title: 'ARC Raiders: say it out loud', description: 'Reads the card for what you’re looking at out loud.' },
+  arcRaid: { title: 'ARC Raiders: raid started', description: 'Starts the raid timer from the top, for the reminder to leave.' },
 };
 
 /** "Alt+S" → ["Alt", "S"] for keycap rendering. */

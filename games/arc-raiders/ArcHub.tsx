@@ -37,6 +37,8 @@ import {
 } from './arcShared';
 import { ConditionsCard } from './conditions';
 import { EscapesCard, LearnGunCard } from './learn';
+import { AdviceFields, BuildCard } from './raid';
+import { Terms } from './terms';
 import { SetupFields } from './setup';
 import { ARC_CREDIT_LINKS, arcContent, arcEntry, ARC_RULES_URL, factCheckedOn, shotsFor } from './content';
 import './arc.css';
@@ -212,6 +214,7 @@ function StartTab({
       <ConditionsCard region={arc.region} />
       <EscapesCard />
       <LearnGunCard onOpen={onOpen} />
+      <BuildCard />
       <LevelCard />
       {hasAdvanced && (
         <div className="segmented" style={{ justifySelf: 'start' }}>
@@ -345,6 +348,7 @@ function GuideCard({
           </label>
         );
       })}
+      <Terms text={guide.steps.map((s) => `${s.title} ${s.text}`).join(' ')} />
       <CheckedTag id={guide.id} />
       <Sources ids={guide.sources} />
     </Card>
@@ -488,6 +492,10 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
         </ul>
       )}
       {entry.summary && <p>{entry.summary}</p>}
+      <Terms
+        text={[entry.summary, ...(entry.plainUse ?? []), ...(entry.tips ?? [])].join(' ')}
+        except={entry.name}
+      />
       {isGun && (
         <>
           <ScoreParts entry={entry} />
@@ -738,6 +746,10 @@ function OptionsTab({ live }: { live: ArcLiveState | null }) {
 
       <Card title="How it looks">
         <SetupFields arc={arc} />
+      </Card>
+
+      <Card title="Advice">
+        <AdviceFields />
       </Card>
 
       <Card title="Second screen">

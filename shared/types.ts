@@ -34,9 +34,9 @@ export type Channel = 'stable' | 'beta';
 /** always = shown whenever a game runs; popup = hidden until the popup hotkey; monitor = normal window on another display. */
 export type OverlayMode = 'always' | 'popup' | 'monitor';
 
-export type HotkeyAction = 'popup' | 'pick1' | 'pick2' | 'nextRound' | 'endMatch' | 'huntList' | 'fnChest' | 'arcCard' | 'arcSay';
+export type HotkeyAction = 'popup' | 'pick1' | 'pick2' | 'nextRound' | 'endMatch' | 'huntList' | 'fnChest' | 'arcCard' | 'arcSay' | 'arcRaid';
 
-export const HOTKEY_ACTIONS: HotkeyAction[] = ['popup', 'pick1', 'pick2', 'nextRound', 'endMatch', 'huntList', 'fnChest', 'arcCard', 'arcSay'];
+export const HOTKEY_ACTIONS: HotkeyAction[] = ['popup', 'pick1', 'pick2', 'nextRound', 'endMatch', 'huntList', 'fnChest', 'arcCard', 'arcSay', 'arcRaid'];
 
 /** Default bindings. Next round is Alt+N, not Alt+R: the NVIDIA overlay owns Alt+R on many PCs. */
 export const DEFAULT_HOTKEYS: Record<HotkeyAction, string> = {
@@ -49,6 +49,7 @@ export const DEFAULT_HOTKEYS: Record<HotkeyAction, string> = {
   fnChest: 'Alt+C',
   arcCard: 'Alt+X',
   arcSay: 'Alt+V',
+  arcRaid: 'Alt+T',
 };
 
 export type GameLaunchAction = 'overlay' | 'window' | 'nothing';

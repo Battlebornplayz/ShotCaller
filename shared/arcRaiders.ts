@@ -1,4 +1,5 @@
 import type { ArcRegion } from './arcConditions';
+import type { ArcBench, ArcRaid, ArcRisk } from './arcRaid';
 
 /**
  * ARC Raiders guide: the content format, search, weapon comparison and matching text read off the screen. Plain data
@@ -722,6 +723,20 @@ export interface ArcSettings {
   monitor: { on: boolean; displayId: number | null };
   /** Say the card out loud when you press the key. */
   voice: boolean;
+  /** Show careful, balanced and bold side by side, or only the one that matches your settings. */
+  approaches: 'all' | 'mine';
+  /** What you're ready to lose in a raid. */
+  risk: ArcRisk;
+  /** Minutes left when it says to leave (0: never), and the Coins your bag has to be worth (0: never). */
+  leaveAt: number;
+  bagWorth: number;
+  /** The raid you're in, when you've started its timer. */
+  raid: ArcRaid | null;
+  /** Which bench to build up first, and the levels you have. */
+  buildFirst: ArcBench;
+  built: Partial<Record<ArcBench, number>>;
+  /** Explain game words where they first come up. */
+  explainTerms: boolean;
   /** Raids you got out of alive, counted by you. */
   escapes: number;
   /** The first-run choices have been made. */
@@ -750,6 +765,14 @@ export const DEFAULT_ARC_SETTINGS: ArcSettings = {
   squad: false,
   monitor: { on: true, displayId: null },
   voice: true,
+  approaches: 'all',
+  risk: 'free',
+  leaveAt: 10,
+  bagWorth: 10_000,
+  raid: null,
+  buildFirst: 'workshop-gear-bench',
+  built: {},
+  explainTerms: true,
   escapes: 0,
   setupDone: false,
   screenReader: false,
