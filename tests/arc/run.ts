@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { arcContent, arcShop } from '../../games/arc-raiders/content';
+import { arcContent, arcShop, arcShots, shotsFor } from '../../games/arc-raiders/content';
 import { ceasefire, conditionsNow, kitAdvice, readConditions } from '../../shared/arcConditions';
 import {
   applyVerdicts,
@@ -258,6 +258,17 @@ test('a schedule for another region, or a broken one, is not used', () => {
 test('no free kit is suggested where the game refuses one', () => {
   assert.equal(kitAdvice('Night Raid', 'Not allowed').free, false);
   assert.equal(kitAdvice('Ceasefire', 'No limit listed').free, true);
+});
+
+test('every row of hits-to-knock belongs to a gun in the guide', () => {
+  const named = new Set(arcContent.entries.filter(shotsFor).map((e) => e.name));
+  assert.deepEqual(
+    arcShots.filter((r) => !named.has(r.gun)).map((r) => r.gun),
+    [],
+  );
+  for (const r of arcShots)
+    for (const s of [r.noShield, r.light, r.medium, r.heavy])
+      assert.ok(s.head <= s.body && s.head > 0, r.gun);
 });
 
 console.log(

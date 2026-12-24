@@ -1,4 +1,15 @@
-import { applyVerdicts, arcStatus, entryFields, fieldStatus, mergeArcContent, type ArcChecked, type ArcContent, type ArcEntry, type ArcShopItem, type ArcVerdict } from '../../shared/arcRaiders';
+import {
+  applyVerdicts,
+  arcStatus,
+  entryFields,
+  fieldStatus,
+  mergeArcContent,
+  type ArcChecked,
+  type ArcContent,
+  type ArcEntry,
+  type ArcShopItem,
+  type ArcVerdict,
+} from '../../shared/arcRaiders';
 import beginner from './content/beginner.json';
 import data from './content/data.json';
 import enemies from './content/enemies.json';
@@ -8,6 +19,7 @@ import mapsQuests from './content/maps-quests.json';
 import pro from './content/pro.json';
 import progression from './content/progression.json';
 import pvp from './content/pvp.json';
+import shots from './content/shots.json';
 import verdicts from './content/verdicts.json';
 
 /**
@@ -40,12 +52,23 @@ const about = (id: string) => verdictsById.get(id) ?? [];
 export const statusOf = (id: string, own?: ArcChecked) => arcStatus(about(id), own);
 export const entryStatus = (e: ArcEntry) => arcStatus(about(e.id), undefined, entryFields(e));
 export const factStatus = (e: ArcEntry, field: string) => fieldStatus(about(e.id), field);
-export const verdictNote = (id: string, field: string | null = null) => about(id).find((v) => v.field === field)?.note ?? null;
+export const verdictNote = (id: string, field: string | null = null) =>
+  about(id).find((v) => v.field === field)?.note ?? null;
+
+/** Hits to knock a full-health player, by shield. Worked out from wiki numbers for tier I guns. */
+export const arcShots = shots.rows;
+export const shotsFor = (e: ArcEntry) =>
+  e.kind === 'weapon' ? (arcShots.find((r) => r.gun === e.name) ?? null) : null;
 
 /** Embark's own answer on overlays and game assistants. */
-export const ARC_RULES_URL = 'https://id.embark.games/arc-raiders/support/faq/167-common-anti-cheat-questions';
+export const ARC_RULES_URL =
+  'https://id.embark.games/arc-raiders/support/faq/167-common-anti-cheat-questions';
 
-export const ARC_CREDIT_LINKS = { metaforge: 'https://metaforge.app/arc-raiders', wiki: 'https://arcraiders.wiki/' };
+export const ARC_CREDIT_LINKS = {
+  metaforge: 'https://metaforge.app/arc-raiders',
+  wiki: 'https://arcraiders.wiki/',
+};
 
 export const arcEntry = (id: string) => arcContent.entries.find((e) => e.id === id) ?? null;
-export const arcSources = (ids: string[]) => ids.flatMap((id) => arcContent.sources.find((s) => s.id === id) ?? []);
+export const arcSources = (ids: string[]) =>
+  ids.flatMap((id) => arcContent.sources.find((s) => s.id === id) ?? []);

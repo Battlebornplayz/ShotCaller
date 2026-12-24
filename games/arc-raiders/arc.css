@@ -237,3 +237,21 @@ button.arc-tile:focus-visible {
 .arc-versus .worse {
   color: var(--gold);
 }
+
+.arc-shots {
+  justify-self: start;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.arc-shots th,
+.arc-shots td {
+  padding: 4px 18px 4px 0;
+  text-align: left;
+}
+.arc-shots tbody th {
+  color: var(--muted);
+  font-weight: 400;
+}
+.arc-shots td {
+  font-weight: 700;
+}

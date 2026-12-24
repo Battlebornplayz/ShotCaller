@@ -1,0 +1,463 @@
+{
+ "checkedOn": "2026-12-24",
+ "gameVersion": "2.11.0",
+ "method": "Calculated from wiki damage, headshot and shield numbers. Level 1 guns, not amplified, full health and shield. Shotguns assume every pellet hits.",
+ "rows": [
+  {
+   "gun": "Anvil",
+   "noShield": {
+    "body": 3,
+    "head": 1
+   },
+   "light": {
+    "body": 3,
+    "head": 2
+   },
+   "medium": {
+    "body": 4,
+    "head": 2
+   },
+   "heavy": {
+    "body": 5,
+    "head": 3
+   }
+  },
+  {
+   "gun": "Ferro",
+   "noShield": {
+    "body": 3,
+    "head": 1
+   },
+   "light": {
+    "body": 3,
+    "head": 2
+   },
+   "medium": {
+    "body": 4,
+    "head": 2
+   },
+   "heavy": {
+    "body": 5,
+    "head": 3
+   }
+  },
+  {
+   "gun": "Renegade",
+   "noShield": {
+    "body": 3,
+    "head": 2
+   },
+   "light": {
+    "body": 4,
+    "head": 3
+   },
+   "medium": {
+    "body": 4,
+    "head": 3
+   },
+   "heavy": {
+    "body": 5,
+    "head": 3
+   }
+  },
+  {
+   "gun": "Osprey",
+   "noShield": {
+    "body": 3,
+    "head": 2
+   },
+   "light": {
+    "body": 3,
+    "head": 2
+   },
+   "medium": {
+    "body": 4,
+    "head": 2
+   },
+   "heavy": {
+    "body": 4,
+    "head": 3
+   }
+  },
+  {
+   "gun": "Stiletto",
+   "noShield": {
+    "body": 6,
+    "head": 3
+   },
+   "light": {
+    "body": 7,
+    "head": 5
+   },
+   "medium": {
+    "body": 7,
+    "head": 5
+   },
+   "heavy": {
+    "body": 8,
+    "head": 6
+   }
+  },
+  {
+   "gun": "Bantam",
+   "noShield": {
+    "body": 5,
+    "head": 3
+   },
+   "light": {
+    "body": 5,
+    "head": 4
+   },
+   "medium": {
+    "body": 6,
+    "head": 5
+   },
+   "heavy": {
+    "body": 7,
+    "head": 5
+   }
+  },
+  {
+   "gun": "Venator",
+   "noShield": {
+    "body": 7,
+    "head": 4
+   },
+   "light": {
+    "body": 8,
+    "head": 5
+   },
+   "medium": {
+    "body": 9,
+    "head": 6
+   },
+   "heavy": {
+    "body": 10,
+    "head": 7
+   }
+  },
+  {
+   "gun": "Burletta",
+   "noShield": {
+    "body": 10,
+    "head": 4
+   },
+   "light": {
+    "body": 12,
+    "head": 6
+   },
+   "medium": {
+    "body": 13,
+    "head": 7
+   },
+   "heavy": {
+    "body": 15,
+    "head": 9
+   }
+  },
+  {
+   "gun": "Hairpin",
+   "noShield": {
+    "body": 5,
+    "head": 2
+   },
+   "light": {
+    "body": 6,
+    "head": 3
+   },
+   "medium": {
+    "body": 7,
+    "head": 4
+   },
+   "heavy": {
+    "body": 8,
+    "head": 5
+   }
+  },
+  {
+   "gun": "Kettle",
+   "noShield": {
+    "body": 12,
+    "head": 5
+   },
+   "light": {
+    "body": 14,
+    "head": 7
+   },
+   "medium": {
+    "body": 16,
+    "head": 9
+   },
+   "heavy": {
+    "body": 18,
+    "head": 10
+   }
+  },
+  {
+   "gun": "Rattler",
+   "noShield": {
+    "body": 12,
+    "head": 6
+   },
+   "light": {
+    "body": 14,
+    "head": 8
+   },
+   "medium": {
+    "body": 15,
+    "head": 9
+   },
+   "heavy": {
+    "body": 17,
+    "head": 11
+   }
+  },
+  {
+   "gun": "Arpeggio",
+   "noShield": {
+    "body": 11,
+    "head": 6
+   },
+   "light": {
+    "body": 13,
+    "head": 8
+   },
+   "medium": {
+    "body": 14,
+    "head": 9
+   },
+   "heavy": {
+    "body": 16,
+    "head": 11
+   }
+  },
+  {
+   "gun": "Tempest",
+   "noShield": {
+    "body": 10,
+    "head": 7
+   },
+   "light": {
+    "body": 12,
+    "head": 9
+   },
+   "medium": {
+    "body": 13,
+    "head": 10
+   },
+   "heavy": {
+    "body": 15,
+    "head": 12
+   }
+  },
+  {
+   "gun": "Bettina",
+   "noShield": {
+    "body": 7,
+    "head": 4
+   },
+   "light": {
+    "body": 8,
+    "head": 5
+   },
+   "medium": {
+    "body": 9,
+    "head": 6
+   },
+   "heavy": {
+    "body": 10,
+    "head": 7
+   }
+  },
+  {
+   "gun": "Torrente",
+   "noShield": {
+    "body": 13,
+    "head": 7
+   },
+   "light": {
+    "body": 15,
+    "head": 9
+   },
+   "medium": {
+    "body": 17,
+    "head": 11
+   },
+   "heavy": {
+    "body": 19,
+    "head": 13
+   }
+  },
+  {
+   "gun": "Stitcher",
+   "noShield": {
+    "body": 16,
+    "head": 9
+   },
+   "light": {
+    "body": 19,
+    "head": 12
+   },
+   "medium": {
+    "body": 21,
+    "head": 14
+   },
+   "heavy": {
+    "body": 23,
+    "head": 17
+   }
+  },
+  {
+   "gun": "Canto",
+   "noShield": {
+    "body": 16,
+    "head": 9
+   },
+   "light": {
+    "body": 19,
+    "head": 12
+   },
+   "medium": {
+    "body": 21,
+    "head": 14
+   },
+   "heavy": {
+    "body": 23,
+    "head": 17
+   }
+  },
+  {
+   "gun": "Bobcat",
+   "noShield": {
+    "body": 17,
+    "head": 9
+   },
+   "light": {
+    "body": 20,
+    "head": 12
+   },
+   "medium": {
+    "body": 22,
+    "head": 14
+   },
+   "heavy": {
+    "body": 25,
+    "head": 17
+   }
+  },
+  {
+   "gun": "Il Toro",
+   "noShield": {
+    "body": 2,
+    "head": 2
+   },
+   "light": {
+    "body": 2,
+    "head": 2
+   },
+   "medium": {
+    "body": 3,
+    "head": 3
+   },
+   "heavy": {
+    "body": 3,
+    "head": 3
+   }
+  },
+  {
+   "gun": "Vulcano",
+   "noShield": {
+    "body": 3,
+    "head": 3
+   },
+   "light": {
+    "body": 3,
+    "head": 3
+   },
+   "medium": {
+    "body": 3,
+    "head": 3
+   },
+   "heavy": {
+    "body": 4,
+    "head": 4
+   }
+  },
+  {
+   "gun": "Il Toro with Slug Rounds",
+   "noShield": {
+    "body": 2,
+    "head": 2
+   },
+   "light": {
+    "body": 2,
+    "head": 2
+   },
+   "medium": {
+    "body": 2,
+    "head": 2
+   },
+   "heavy": {
+    "body": 3,
+    "head": 3
+   }
+  },
+  {
+   "gun": "Jupiter",
+   "noShield": {
+    "body": 2,
+    "head": 1
+   },
+   "light": {
+    "body": 3,
+    "head": 2
+   },
+   "medium": {
+    "body": 3,
+    "head": 2
+   },
+   "heavy": {
+    "body": 3,
+    "head": 2
+   }
+  },
+  {
+   "gun": "Aphelion",
+   "noShield": {
+    "body": 4,
+    "head": 2
+   },
+   "light": {
+    "body": 5,
+    "head": 3
+   },
+   "medium": {
+    "body": 6,
+    "head": 4
+   },
+   "heavy": {
+    "body": 7,
+    "head": 5
+   }
+  },
+  {
+   "gun": "Equalizer",
+   "noShield": {
+    "body": 13,
+    "head": 7
+   },
+   "light": {
+    "body": 15,
+    "head": 9
+   },
+   "medium": {
+    "body": 17,
+    "head": 11
+   },
+   "heavy": {
+    "body": 19,
+    "head": 13
+   }
+  }
+ ]
+}

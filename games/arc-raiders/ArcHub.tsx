@@ -34,7 +34,7 @@ import {
 } from './arcShared';
 import { ConditionsCard } from './conditions';
 import { SetupFields } from './setup';
-import { ARC_CREDIT_LINKS, arcContent, arcEntry, ARC_RULES_URL, factCheckedOn } from './content';
+import { ARC_CREDIT_LINKS, arcContent, arcEntry, ARC_RULES_URL, factCheckedOn, shotsFor } from './content';
 import './arc.css';
 
 /** ARC Raiders section of the game page: guides to follow, a searchable encyclopedia, tips, and the screen reader. */
@@ -411,6 +411,43 @@ function BrowseTab({ level, onOpen }: { level: number | null; onOpen: (id: strin
   );
 }
 
+function ShotsTable({ entry }: { entry: ArcEntry }) {
+  const shots = shotsFor(entry);
+  if (!shots) return null;
+  const rows = [
+    ['No shield', shots.noShield],
+    ['Light shield', shots.light],
+    ['Medium shield', shots.medium],
+    ['Heavy shield', shots.heavy],
+  ] as const;
+  return (
+    <div style={{ display: 'grid', gap: 6 }}>
+      <table className="arc-shots">
+        <thead>
+          <tr>
+            <th scope="col">Hits to knock a player</th>
+            <th scope="col">Body</th>
+            <th scope="col">Head</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(([label, hits]) => (
+            <tr key={label}>
+              <th scope="row">{label}</th>
+              <td>{hits.body}</td>
+              <td>{hits.head}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="muted" style={{ fontSize: 12 }}>
+        Worked out from wiki numbers, not tested in game: tier I gun, not amplified, full health and shield.
+        {entry.group === 'Shotgun' ? ' Assumes every pellet hits.' : ''}
+      </p>
+    </div>
+  );
+}
+
 function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | null; onBack: () => void }) {
   const arc = useContext(ArcLook);
   const isGun = entry.kind === 'weapon';
@@ -453,6 +490,7 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
           </div>
         </>
       )}
+      <ShotsTable entry={entry} />
       {entry.rank && (
         <div style={{ display: 'grid', gap: 4 }}>
           <span>

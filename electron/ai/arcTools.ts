@@ -6,6 +6,7 @@ import {
   arcSources,
   entryStatus,
   factStatus,
+  shotsFor,
   statusOf,
 } from '../../games/arc-raiders/content';
 import { ceasefire, conditionsNow } from '../../shared/arcConditions';
@@ -57,6 +58,10 @@ function card(e: ArcEntry) {
       compareSentence(c.stats, c.than),
     ),
     comparedNumbers: compared,
+    hitsToKnockAPlayer: shotsFor(e) && {
+      ...shotsFor(e),
+      note: 'Worked out from wiki numbers for a tier I gun, not amplified. Not tested in game.',
+    },
     soldBy: shopFor(arcShop, e),
   };
 }
