@@ -249,6 +249,22 @@
    "date": "2026-11-15"
   },
   {
+   "id": "prog-src-wiki-quests",
+   "title": "Quests (XP is on each quest page)",
+   "url": "https://arcraiders.wiki/wiki/Quests",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-11-02"
+  },
+  {
+   "id": "prog-src-mf-skills",
+   "title": "Skill tree builder",
+   "url": "https://metaforge.app/arc-raiders/skill-builder",
+   "kind": "community",
+   "author": "MetaForge",
+   "date": null
+  },
+  {
    "id": "prog-src-skycoach",
    "title": "Leveling guide (site sells game services)",
    "url": "https://skycoach.gg/blog/arc-raiders/articles/arc-raiders-leveling-guide",
@@ -747,8 +763,9 @@
    "topic": "quests",
    "level": "beginner",
    "title": "Quests alone can carry your early levels",
-   "text": "The 122 quests with listed XP add up to about 651,500 XP. That is as much as reaching level 28 from zero. This sum is my own, from the November dataset, and it leaves out any extra XP for single steps.",
+   "text": "The 123 quests on the wiki add up to about 656,500 XP. That is as much as reaching level 28 from zero. This sum is our own, from the XP on each quest page, and it leaves out any extra XP for single steps.",
    "sources": [
+    "prog-src-wiki-quests",
     "prog-src-dataset",
     "prog-src-wiki-xp"
    ],
@@ -954,11 +971,12 @@
    "topic": "skills",
    "level": "advanced",
    "title": "Loaded Arms is a cheap way to carry more",
-   "text": "In one test, this one-point skill cut the weight of equipped guns from 18.5 to 9.2. Broad Shoulders adds up to 10 more weight for five points.",
+   "text": "This one-point skill halves the weight of equipped guns. In one test it went from 18.5 to 9.2. Broad Shoulders adds up to 10 more weight for five points.",
    "sources": [
-    "prog-src-v-perks"
+    "prog-src-v-perks",
+    "prog-src-mf-skills"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "prog-skip-skills",
