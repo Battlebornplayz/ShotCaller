@@ -35,6 +35,14 @@
       "date": "2026-08-18"
     },
     {
+      "id": "arctracker",
+      "title": "ARC Tracker trader pages (levels each trader item unlocks at)",
+      "url": "https://arctracker.io/traders",
+      "kind": "community",
+      "author": "ARC Tracker",
+      "date": "2026-12-24"
+    },
+    {
       "id": "official-news",
       "title": "Official ARC Raiders news and patch notes",
       "url": "https://arcraiders.com/news",
@@ -160,7 +168,8 @@
       ],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Assault rifle",
       "plainUse": [
@@ -385,7 +394,8 @@
       ],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Burst assault rifle",
       "plainUse": [
@@ -718,7 +728,8 @@
       ],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Single-shot rifle",
       "plainUse": [
@@ -944,7 +955,7 @@
       "sources": [
         "wiki",
         "companion-data",
-        "raidtheory"
+        "arctracker"
       ],
       "plainType": "Lever-action rifle",
       "plainUse": [
@@ -1170,7 +1181,8 @@
       ],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Submachine gun",
       "plainUse": [
@@ -1506,7 +1518,7 @@
       "sources": [
         "wiki",
         "companion-data",
-        "raidtheory"
+        "arctracker"
       ],
       "plainType": "Pump shotgun",
       "plainUse": [
@@ -1953,7 +1965,7 @@
       "sources": [
         "wiki",
         "companion-data",
-        "raidtheory"
+        "arctracker"
       ],
       "plainType": "Pistol",
       "plainUse": [
@@ -2173,7 +2185,8 @@
       ],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Heavy revolver",
       "plainUse": [
@@ -2397,7 +2410,8 @@
       ],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Light machine gun",
       "plainUse": [
@@ -2516,7 +2530,8 @@
       ],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Bolt-action sniper",
       "plainUse": [
@@ -2725,7 +2740,8 @@
       ],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Grenade launcher",
       "plainUse": [
@@ -3772,7 +3788,8 @@
       ],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Shield",
       "plainUse": [
@@ -3829,7 +3846,8 @@
       ],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Shield",
       "plainUse": [
@@ -3886,7 +3904,8 @@
       ],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Shield",
       "plainUse": [
@@ -3941,7 +3960,8 @@
       "tips": [],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Backpack and perk set",
       "plainUse": [
@@ -3996,7 +4016,8 @@
       "tips": [],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Backpack and perk set",
       "plainUse": [
@@ -4106,7 +4127,8 @@
       "tips": [],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Backpack and perk set",
       "plainUse": [
@@ -4208,7 +4230,8 @@
       "tips": [],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Backpack and perk set",
       "plainUse": [
@@ -4263,7 +4286,8 @@
       "tips": [],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Backpack and perk set",
       "plainUse": [
@@ -4318,7 +4342,8 @@
       "tips": [],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Backpack and perk set",
       "plainUse": [
@@ -4483,7 +4508,8 @@
       "tips": [],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Backpack and perk set",
       "plainUse": [
@@ -4538,7 +4564,8 @@
       "tips": [],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Backpack and perk set",
       "plainUse": [
@@ -4648,7 +4675,8 @@
       "tips": [],
       "sources": [
         "wiki",
-        "companion-data"
+        "companion-data",
+        "arctracker"
       ],
       "plainType": "Backpack and perk set",
       "plainUse": [
@@ -4865,7 +4893,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Stamina item",
       "plainUse": [
@@ -5141,11 +5170,11 @@
         },
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep some"
         },
         {
           "label": "Why",
-          "value": "parts are worth 300, selling whole gives 1000"
+          "value": "used to make Agave Juice"
         },
         {
           "label": "Sell value",
@@ -5176,7 +5205,7 @@
       ],
       "plainType": "Healing item",
       "plainUse": [
-        "Sell it for coins."
+        "Keep a small stack. It has crafting uses."
       ]
     },
     {
@@ -5245,11 +5274,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep some"
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "used to make Flame Spray"
         },
         {
           "label": "Sell value",
@@ -5275,7 +5304,7 @@
       ],
       "plainType": "Valuable to sell",
       "plainUse": [
-        "Sell it for coins."
+        "Keep a small stack. It has crafting uses."
       ]
     },
     {
@@ -5374,11 +5403,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "parts are worth 3500, selling whole gives 7000"
+          "value": "it upgrades a common gun to level V at Gunsmith 4"
         },
         {
           "label": "Sell value",
@@ -5408,7 +5437,7 @@
       ],
       "plainType": "Crafting material",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: it upgrades a common gun to level V at Gunsmith 4."
       ]
     },
     {
@@ -5421,11 +5450,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "parts are worth 3500, selling whole gives 7000"
+          "value": "it upgrades an uncommon gun to level V at Gunsmith 4"
         },
         {
           "label": "Sell value",
@@ -5455,7 +5484,7 @@
       ],
       "plainType": "Crafting material",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: it upgrades an uncommon gun to level V at Gunsmith 4."
       ]
     },
     {
@@ -5468,11 +5497,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "parts are worth 3500, selling whole gives 7000"
+          "value": "it upgrades a rare gun to level V at Gunsmith 4"
         },
         {
           "label": "Sell value",
@@ -5502,7 +5531,7 @@
       ],
       "plainType": "Crafting material",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: it upgrades a rare gun to level V at Gunsmith 4."
       ]
     },
     {
@@ -5515,11 +5544,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "parts are worth 3500, selling whole gives 7000"
+          "value": "it upgrades an epic gun to level V at Gunsmith 4"
         },
         {
           "label": "Sell value",
@@ -5549,7 +5578,7 @@
       ],
       "plainType": "Crafting material",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: it upgrades an epic gun to level V at Gunsmith 4."
       ]
     },
     {
@@ -5562,11 +5591,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "parts are worth 3500, selling whole gives 7000"
+          "value": "it upgrades a legendary gun to level V at Gunsmith 4"
         },
         {
           "label": "Sell value",
@@ -5596,7 +5625,7 @@
       ],
       "plainType": "Crafting material",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: it upgrades a legendary gun to level V at Gunsmith 4."
       ]
     },
     {
@@ -5609,11 +5638,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "they repair amplified guns"
         },
         {
           "label": "Sell value",
@@ -5639,7 +5668,7 @@
       ],
       "plainType": "Crafting material",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: they repair amplified guns."
       ]
     },
     {
@@ -6201,7 +6230,7 @@
         },
         {
           "label": "Why",
-          "value": "you need 3 for Research Station 4"
+          "value": "you need 3 for Research Station 4. It also gives 200 research points if you have spares"
         },
         {
           "label": "Sell value",
@@ -6227,7 +6256,7 @@
       ],
       "plainType": "Research item",
       "plainUse": [
-        "Keep it: you need 3 for Research Station 4."
+        "Keep it: you need 3 for Research Station 4. It also gives 200 research points if you have spares."
       ]
     },
     {
@@ -6244,7 +6273,7 @@
         },
         {
           "label": "Why",
-          "value": "parts are worth 800, selling whole gives 1000"
+          "value": "parts are worth 800, selling whole gives 1000. The Research Station also takes it for Angled Grip II Blueprint, Stable Stock II Blueprint, Vertical Grip II Blueprint"
         },
         {
           "label": "Sell value",
@@ -6750,11 +6779,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "Celeste takes them as payment, and 7 make a Shaker"
         },
         {
           "label": "Sell value",
@@ -6780,7 +6809,7 @@
       ],
       "plainType": "Plant or food",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: Celeste takes them as payment, and 7 make a Shaker."
       ]
     },
     {
@@ -6840,7 +6869,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Healing item",
       "plainUse": [
@@ -7021,7 +7051,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Gadget",
       "plainUse": [
@@ -7191,7 +7222,7 @@
         },
         {
           "label": "Why",
-          "value": "you need 5 for Research Station 1"
+          "value": "you need 5 for Research Station 1. It also gives 50 research points if you have spares"
         },
         {
           "label": "Sell value",
@@ -7213,7 +7244,7 @@
       ],
       "plainType": "Research item",
       "plainUse": [
-        "Keep it: you need 5 for Research Station 1."
+        "Keep it: you need 5 for Research Station 1. It also gives 50 research points if you have spares."
       ]
     },
     {
@@ -7260,7 +7291,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -7485,7 +7517,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Grenade",
       "plainUse": [
@@ -8093,7 +8126,7 @@
         },
         {
           "label": "Why",
-          "value": "parts are worth 2000, selling whole gives 2000"
+          "value": "parts are worth 2000, selling whole gives 2000. The Research Station also takes it for Tagging Grenade Blueprint"
         },
         {
           "label": "Sell value",
@@ -8746,11 +8779,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep some"
         },
         {
           "label": "Why",
-          "value": "parts are worth 480, selling whole gives 640"
+          "value": "used to make Advanced Camera"
         },
         {
           "label": "Sell value",
@@ -8780,7 +8813,7 @@
       ],
       "plainType": "Scrap",
       "plainUse": [
-        "Sell it for coins."
+        "Keep a small stack. It has crafting uses."
       ]
     },
     {
@@ -8921,7 +8954,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -9093,7 +9127,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -9527,7 +9562,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -9642,7 +9678,7 @@
         },
         {
           "label": "Why",
-          "value": "parts are worth 900, selling whole gives 1000"
+          "value": "parts are worth 900, selling whole gives 1000. The Research Station also takes it for Compensator II Blueprint, Silencer I Blueprint"
         },
         {
           "label": "Sell value",
@@ -9689,7 +9725,7 @@
         },
         {
           "label": "Why",
-          "value": "parts are worth 1640, selling whole gives 2000"
+          "value": "parts are worth 1640, selling whole gives 2000. The Research Station also takes it for Powered Descender Blueprint, Torrente Blueprint"
         },
         {
           "label": "Sell value",
@@ -10704,7 +10740,7 @@
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "mostly just coins. One source also lists it for the Offering Display Table for the Outpost, which is not confirmed"
         },
         {
           "label": "Sell value",
@@ -10905,7 +10941,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Revive kit",
       "plainUse": [
@@ -11226,7 +11263,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Gadget",
       "plainUse": [
@@ -11441,7 +11479,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Gadget",
       "plainUse": [
@@ -11462,7 +11501,7 @@
         },
         {
           "label": "Why",
-          "value": "parts are worth 540, selling whole gives 640"
+          "value": "parts are worth 540, selling whole gives 640. The Research Station also takes it for Extended Light Mag II Blueprint, Extended Medium Mag II Blueprint, Extended Shotgun Mag II Blueprint"
         },
         {
           "label": "Sell value",
@@ -11539,7 +11578,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -11916,11 +11956,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep some"
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "used to make Agave Juice"
         },
         {
           "label": "Sell value",
@@ -11946,7 +11986,7 @@
       ],
       "plainType": "Valuable to sell",
       "plainUse": [
-        "Sell it for coins."
+        "Keep a small stack. It has crafting uses."
       ]
     },
     {
@@ -11997,7 +12037,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Ammo",
       "plainUse": [
@@ -12239,7 +12280,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -12260,7 +12302,7 @@
         },
         {
           "label": "Why",
-          "value": "you need 3 for Research Station 3"
+          "value": "you need 3 for Research Station 3. It also gives 150 research points if you have spares"
         },
         {
           "label": "Sell value",
@@ -12286,7 +12328,7 @@
       ],
       "plainType": "Research item",
       "plainUse": [
-        "Keep it: you need 3 for Research Station 3."
+        "Keep it: you need 3 for Research Station 3. It also gives 150 research points if you have spares."
       ]
     },
     {
@@ -13000,7 +13042,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -13142,11 +13185,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Keep"
+          "value": "Sell"
         },
         {
           "label": "Why",
-          "value": "you need 1 for quest Unexpected Initiative"
+          "value": "parts are worth 200, selling whole gives 1000"
         },
         {
           "label": "Sell value",
@@ -13176,7 +13219,7 @@
       ],
       "plainType": "Plant or food",
       "plainUse": [
-        "Keep it: you need 1 for quest Unexpected Initiative."
+        "Sell it for coins."
       ]
     },
     {
@@ -13980,11 +14023,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "it gives 1,000 research points, the most of any item"
         },
         {
           "label": "Sell value",
@@ -14010,7 +14053,7 @@
       ],
       "plainType": "Research item",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: it gives 1,000 research points, the most of any item."
       ]
     },
     {
@@ -14314,7 +14357,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Grenade",
       "plainUse": [
@@ -14959,7 +15003,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -15241,7 +15286,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Ammo",
       "plainUse": [
@@ -15313,7 +15359,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Grenade",
       "plainUse": [
@@ -15376,7 +15423,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -15487,7 +15535,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Healing item",
       "plainUse": [
@@ -15568,7 +15617,7 @@
         },
         {
           "label": "Why",
-          "value": "parts are worth 550, selling whole gives 640"
+          "value": "parts are worth 550, selling whole gives 640. The Research Station also takes it for Gas Mine Blueprint, Smoke Grenade Blueprint"
         },
         {
           "label": "Sell value",
@@ -16123,11 +16172,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "parts are worth 4750, selling whole gives 6000"
+          "value": "you need 1 for quest With a View"
         },
         {
           "label": "Sell value",
@@ -16157,7 +16206,7 @@
       ],
       "plainType": "Scrap",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: you need 1 for quest With a View."
       ]
     },
     {
@@ -16495,7 +16544,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Ammo",
       "plainUse": [
@@ -16723,7 +16773,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Ammo",
       "plainUse": [
@@ -16744,7 +16795,7 @@
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "mostly just coins. One source also lists it for Outpost lamps, which is not confirmed"
         },
         {
           "label": "Sell value",
@@ -16829,7 +16880,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -16948,7 +17000,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Grenade",
       "plainUse": [
@@ -17342,7 +17395,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -17761,7 +17815,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Ammo",
       "plainUse": [
@@ -17824,7 +17879,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -17965,7 +18021,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -17986,7 +18043,7 @@
         },
         {
           "label": "Why",
-          "value": "parts are worth 2650, selling whole gives 3000"
+          "value": "parts are worth 2650, selling whole gives 3000. The Research Station also takes it for Vita Shot Blueprint"
         },
         {
           "label": "Sell value",
@@ -18182,11 +18239,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "you need 1 for quest Unexpected Initiative"
         },
         {
           "label": "Weight",
@@ -18204,7 +18261,7 @@
       ],
       "plainType": "Valuable to sell",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: you need 1 for quest Unexpected Initiative."
       ]
     },
     {
@@ -18256,7 +18313,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Healing item",
       "plainUse": [
@@ -18665,7 +18723,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Gadget",
       "plainUse": [
@@ -18729,11 +18788,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "you need 1 for quest Unexpected Initiative"
         },
         {
           "label": "Weight",
@@ -18751,7 +18810,7 @@
       ],
       "plainType": "Valuable to sell",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: you need 1 for quest Unexpected Initiative."
       ]
     },
     {
@@ -18833,7 +18892,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -19378,7 +19438,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -19425,7 +19486,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -20252,7 +20314,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -20480,7 +20543,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Mine",
       "plainUse": [
@@ -20642,7 +20706,7 @@
         },
         {
           "label": "Why",
-          "value": "parts are worth 1000, selling whole gives 1000"
+          "value": "parts are worth 1000, selling whole gives 1000. The Research Station also takes it for Trigger Nade Blueprint"
         },
         {
           "label": "Sell value",
@@ -20822,7 +20886,7 @@
         },
         {
           "label": "Why",
-          "value": "you need 3 for Research Station 2"
+          "value": "you need 3 for Research Station 2. It also gives 100 research points if you have spares"
         },
         {
           "label": "Sell value",
@@ -20848,7 +20912,7 @@
       ],
       "plainType": "Research item",
       "plainUse": [
-        "Keep it: you need 3 for Research Station 2."
+        "Keep it: you need 3 for Research Station 2. It also gives 100 research points if you have spares."
       ]
     },
     {
@@ -21016,7 +21080,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Musical instrument",
       "plainUse": [
@@ -22049,7 +22114,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -22199,7 +22265,7 @@
         },
         {
           "label": "Why",
-          "value": "parts are worth 900, selling whole gives 1000"
+          "value": "parts are worth 900, selling whole gives 1000. The Research Station also takes it for Stable Stock II Blueprint"
         },
         {
           "label": "Sell value",
@@ -22272,7 +22338,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -22845,7 +22912,7 @@
         },
         {
           "label": "Why",
-          "value": "parts are worth 600, selling whole gives 640"
+          "value": "parts are worth 600, selling whole gives 640. The Research Station also takes it for Barricade Kit Blueprint, Compensator II Blueprint, Extended Barrel II Blueprint, Muzzle Brake II Blueprint, Shotgun Choke II Blueprint, Silencer I Blueprint"
         },
         {
           "label": "Sell value",
@@ -23091,7 +23158,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Homing grenade for robots",
       "plainUse": [
@@ -23189,7 +23257,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -23377,7 +23446,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -23441,7 +23511,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Shield refill",
       "plainUse": [
@@ -23496,7 +23567,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Ammo",
       "plainUse": [
@@ -23800,7 +23872,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Grenade",
       "plainUse": [
@@ -24082,7 +24155,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -24236,7 +24310,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Smoke grenade",
       "plainUse": [
@@ -24406,7 +24481,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Grenade",
       "plainUse": [
@@ -24794,7 +24870,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -25081,11 +25158,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "you need 1 for quest Movie Night"
         },
         {
           "label": "Weight",
@@ -25103,7 +25180,7 @@
       ],
       "plainType": "Valuable to sell",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: you need 1 for quest Movie Night."
       ]
     },
     {
@@ -25120,7 +25197,7 @@
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "mostly just coins. One source also lists it for researching the Diner Table design, which is not confirmed"
         },
         {
           "label": "Sell value",
@@ -25189,7 +25266,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Scrap",
       "plainUse": [
@@ -25240,7 +25318,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -25413,11 +25492,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Sell"
+          "value": "Keep"
         },
         {
           "label": "Why",
-          "value": "no known use except coins"
+          "value": "you spend 2 to 15 to put a stencil on a gun"
         },
         {
           "label": "Sell value",
@@ -25443,7 +25522,7 @@
       ],
       "plainType": "Crafting material",
       "plainUse": [
-        "Sell it for coins."
+        "Keep it: you spend 2 to 15 to put a stencil on a gun."
       ]
     },
     {
@@ -25503,7 +25582,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Healing item",
       "plainUse": [
@@ -25630,7 +25710,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Gadget",
       "plainUse": [
@@ -25741,7 +25822,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Shield refill",
       "plainUse": [
@@ -25839,7 +25921,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -25890,7 +25973,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -26122,7 +26206,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Grenade",
       "plainUse": [
@@ -27046,7 +27131,8 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Grenade",
       "plainUse": [
@@ -27286,7 +27372,7 @@
         },
         {
           "label": "Why",
-          "value": "parts are worth 1950, selling whole gives 2000"
+          "value": "parts are worth 1950, selling whole gives 2000. The Research Station also takes it for Heavy Gun Parts Blueprint, Light Gun Parts Blueprint, Medium Gun Parts Blueprint, Tether Launcher Blueprint"
         },
         {
           "label": "Sell value",
@@ -27972,7 +28058,8 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
@@ -28118,11 +28205,11 @@
       "facts": [
         {
           "label": "Keep or recycle",
-          "value": "Keep"
+          "value": "Recycle"
         },
         {
           "label": "Why",
-          "value": "you need 1 for quest Unexpected Initiative"
+          "value": "parts are worth 900, selling whole gives 1000"
         },
         {
           "label": "Sell value",
@@ -28152,7 +28239,7 @@
       ],
       "plainType": "Scrap",
       "plainUse": [
-        "Keep it: you need 1 for quest Unexpected Initiative."
+        "Recycle it for parts."
       ]
     },
     {
@@ -28310,7 +28397,7 @@
         },
         {
           "label": "Why",
-          "value": "you need 5 for quest After Rain Comes, 3 for quest Clamoring for Attention, 3 for quest Eyes on the Prize, 4 for quest Flickering Threat, 6 for quest Trash Into Treasure"
+          "value": "you need 1 for quest Exploring Pendola Pass, 5 for quest After Rain Comes, 3 for quest Clamoring for Attention, 3 for quest Eyes on the Prize, 4 for quest Flickering Threat, 6 for quest Trash Into Treasure"
         },
         {
           "label": "Sell value",
@@ -28340,11 +28427,12 @@
       "tips": [],
       "sources": [
         "companion-data",
-        "wiki-crafting"
+        "wiki-crafting",
+        "arctracker"
       ],
       "plainType": "Crafting material",
       "plainUse": [
-        "Keep it: you need 5 for quest After Rain Comes, 3 for quest Clamoring for Attention, 3 for quest Eyes on the Prize, 4 for quest Flickering Threat, 6 for quest Trash Into Treasure."
+        "Keep it: you need 1 for quest Exploring Pendola Pass, 5 for quest After Rain Comes, 3 for quest Clamoring for Attention, 3 for quest Eyes on the Prize, 4 for quest Flickering Threat, 6 for quest Trash Into Treasure."
       ]
     },
     {
@@ -28661,11 +28749,11 @@
         },
         {
           "label": "Keep or recycle",
-          "value": "Keep"
+          "value": "Use"
         },
         {
           "label": "Why",
-          "value": "you need 3 for quest Exploring Pendola Pass"
+          "value": "carry it or stash it"
         },
         {
           "label": "Sell value",
@@ -28704,11 +28792,12 @@
       "sources": [
         "companion-data",
         "wiki-crafting",
-        "wiki"
+        "wiki",
+        "arctracker"
       ],
       "plainType": "Gadget",
       "plainUse": [
-        "Keep it: you need 3 for quest Exploring Pendola Pass."
+        "A deployable zipline that allows you to quickly move between two locations."
       ]
     },
     {
@@ -29443,10 +29532,6 @@
           "value": "+2 carry weight per point, up to +10"
         },
         {
-          "label": "Numbers by points spent (one source, MetaForge)",
-          "value": "Carry limit +2/4/6/8/10"
-        },
-        {
           "label": "Needs one of",
           "value": "Mule's Gallop or Back On Your Feet"
         }
@@ -29505,8 +29590,8 @@
           "value": "1"
         },
         {
-          "label": "Numbers by points spent (one source, MetaForge)",
-          "value": "Equipped weapon weight -50%"
+          "label": "Known numbers",
+          "value": "Your equipped weapon weighs 50% less"
         },
         {
           "label": "Needs one of",
@@ -30767,7 +30852,7 @@
         },
         {
           "label": "Stock",
-          "value": "Barricade Kit 1920 (limit 6); Blaze Grenade 4800 (limit 3); Dockmaster's Detector 1920 (limit 2); Door Blocker 810 (limit 6); Gas Grenade 810 (limit 6); Heavy Fuze Grenade 4800 (limit 3); Light Impact Grenade 810 (limit 6); Noisemaker 1920 (limit 6); Pulse Mine 1410 (limit 3); Recorder 3000 (limit 6); Seeker Grenade 1920 (limit 6); Shrapnel Grenade 2400 (limit 3); Smoke Grenade 3000 (limit 6); Snap Blast Grenade 2400 (limit 3); Surge Coil 6300 (limit 3); Tagging Grenade 3000 (limit 3); Trigger 'Nade 3000 (limit 3); Zipline 3000 (limit 2)"
+          "value": "Barricade Kit 1920 (limit 6); Blaze Grenade 4800 (limit 3); Dockmaster's Detector 1920 (limit 2); Door Blocker 810 (limit 6); Gas Grenade 810 (limit 6); Heavy Fuze Grenade 4800 (limit 3); Light Impact Grenade 810; Noisemaker 1920 (limit 6); Pulse Mine 1410 (limit 3); Recorder 3000 (limit 6); Seeker Grenade 1920 (limit 6); Shrapnel Grenade 2400 (limit 3); Smoke Grenade 3000 (limit 6); Snap Blast Grenade 2400 (limit 3); Surge Coil 6300 (limit 3); Tagging Grenade 3000 (limit 3); Trigger 'Nade 3000 (limit 3); Zipline 3000 (limit 2)"
         }
       ],
       "tips": [
