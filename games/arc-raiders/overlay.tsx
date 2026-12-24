@@ -6,6 +6,7 @@ import { useOverlayActions } from '../overlayActions';
 import { ArcLook, LookCard } from './arcShared';
 import { CeasefireLine, useCeasefireOnMap } from './conditions';
 import { arcContent, arcEntry, hitsToKnock } from './content';
+import { reducedMotion, Smooth } from './Smooth';
 import { speak } from './speak';
 import './arc.css';
 
@@ -27,6 +28,12 @@ export function ArcLookPanel({ wide, hotkeys }: { wide: boolean; hotkeys: Settin
   const arc = settings?.arc;
   const seen = live && live.mode !== 'off' && live.seen && now - live.seen.at < KEEP_MS ? live.seen : null;
   const entry = seen ? arcEntry(seen.id) : null;
+  // The last card stays until it has glided out.
+  const [last, setLast] = useState<{ id: string; tier: string | null } | null>(null);
+  if (seen && (last?.id !== seen.id || last.tier !== seen.tier)) setLast({ id: seen.id, tier: seen.tier });
+  const card = seen ?? last;
+  const cardEntry = card ? arcEntry(card.id) : null;
+  if (!seen && last && reducedMotion()) setLast(null);
   useOverlayActions((action) => {
     if (action === 'arcCard') setFlipped((f) => !f);
     if (action === 'arcSay' && arc?.voice)
@@ -41,17 +48,20 @@ export function ArcLookPanel({ wide, hotkeys }: { wide: boolean; hotkeys: Settin
   const key = hotkeys?.arcCard;
   return (
     <ArcLook value={arc}>
-      <div style={{ display: 'grid', gap: 8 }}>
-        {seen && entry ? (
+      <Smooth>
+        {card && cardEntry ? (
           <LookCard
-            entry={entry}
-            tier={seen.tier}
+            entry={cardEntry}
+            tier={card.tier}
+            leaving={!seen}
+            onLeft={() => setLast(null)}
             full={full}
             ceasefire={ceasefire}
+            choose={wide}
             hint={!wide && key ? `${key} for ${full ? 'less' : 'everything'}` : null}
           />
         ) : (
-          <>
+          <div className="arc-rise" style={{ display: 'grid', gap: 8 }}>
             <CeasefireLine region={arc.region} />
             <div className="muted" style={{ fontSize: 12 }}>
               {live.mode === 'off'
@@ -60,9 +70,9 @@ export function ArcLookPanel({ wide, hotkeys }: { wide: boolean; hotkeys: Settin
                   ? 'Windows’ text reader isn’t working on this PC.'
                   : 'Look at a weapon or item.'}
             </div>
-          </>
+          </div>
         )}
-      </div>
+      </Smooth>
     </ArcLook>
   );
 }

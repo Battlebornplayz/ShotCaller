@@ -180,17 +180,91 @@ button.arc-tile:focus-visible {
   min-width: 0;
   border: 2px solid var(--rarity, var(--border));
   border-radius: 12px;
-  animation: arc-slide 0.22s ease-out;
+  animation: arc-in 0.42s var(--arc-ease) both;
 }
-@keyframes arc-slide {
+/* Pop-ups glide in from the side of the screen they sit on, their lines follow one by one, and they glide out. */
+:root {
+  --arc-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+.arc-look.right,
+.arc-pop.right {
+  --arc-from: 32px;
+}
+.arc-look.leaving {
+  animation: arc-out 0.22s ease-in both;
+}
+.arc-look-body > *,
+.arc-answers > div,
+.arc-rise {
+  animation: arc-rise 0.36s var(--arc-ease) both;
+}
+.arc-look-body > :nth-child(n + 2) {
+  animation-delay: 0.12s;
+}
+.arc-answers > :nth-child(1) {
+  animation-delay: 0.06s;
+}
+.arc-answers > :nth-child(2) {
+  animation-delay: 0.09s;
+}
+.arc-answers > :nth-child(3) {
+  animation-delay: 0.12s;
+}
+.arc-answers > :nth-child(4) {
+  animation-delay: 0.15s;
+}
+.arc-answers > :nth-child(5) {
+  animation-delay: 0.18s;
+}
+.arc-answers > :nth-child(6) {
+  animation-delay: 0.21s;
+}
+/* Only what's in view: hundreds at once would stutter. */
+.arc-grid > :nth-child(-n + 12),
+.arc-monitor .arc-tile,
+.arc details[open] > :not(summary),
+.arc-monitor details[open] > :not(summary) {
+  animation: arc-rise 0.36s var(--arc-ease) both;
+}
+.overlay-panel.arc-pop {
+  transition:
+    opacity 0.22s var(--arc-ease),
+    transform 0.32s var(--arc-ease);
+}
+.overlay-panel.arc-pop.away {
+  transform: translateX(var(--arc-from, -32px));
+}
+@keyframes arc-in {
   from {
-    transform: translateX(-24px);
+    transform: translateX(var(--arc-from, -32px)) scale(0.97);
+    opacity: 0;
+  }
+}
+@keyframes arc-out {
+  to {
+    transform: translateX(var(--arc-from, -32px));
+    opacity: 0;
+  }
+}
+@keyframes arc-rise {
+  from {
+    transform: translateY(8px);
     opacity: 0;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .arc-look {
-    animation: none;
+  .arc-look,
+  .arc-look-body > *,
+  .arc-answers > div,
+  .arc-rise,
+  .arc-grid > *,
+  .arc-monitor .arc-tile,
+  .arc details[open] > *,
+  .arc-monitor details[open] > * {
+    animation: none !important;
+  }
+  .arc-pop {
+    transition: none;
   }
 }
 .arc-look-name,

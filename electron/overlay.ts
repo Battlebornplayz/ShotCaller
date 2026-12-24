@@ -24,6 +24,9 @@ let game: RunningGame | null = null;
 let preview = false;
 /** User-facing visibility, toggled by the popup hotkey. */
 let shown = false;
+/** The ARC Raiders card glides out before its window hides. */
+let leaving: NodeJS.Timeout | null = null;
+const LEAVE_MS = 240;
 let altHeld = false;
 let altHookOk = false;
 let size = { ...OVERLAY_DEFAULT_SIZE };
@@ -41,7 +44,7 @@ export function overlaysShown(): boolean {
 
 export function getOverlayState(): OverlayState {
   const s = getSettings().overlay;
-  const visible = !!win && !win.isDestroyed() && win.isVisible();
+  const visible = !!win && !win.isDestroyed() && win.isVisible() && !leaving;
   return {
     visible,
     // Without the Alt hook the corner overlay can't toggle click-through, so it stays interactive.
@@ -150,7 +153,13 @@ function ensureWindow(): BrowserWindow {
   return win;
 }
 
+function stopLeaving(): void {
+  if (leaving) clearTimeout(leaving);
+  leaving = null;
+}
+
 function destroyWindow(): void {
+  stopLeaving();
   if (win && !win.isDestroyed()) win.destroy();
   win = null;
   winMode = null;
@@ -174,12 +183,19 @@ function sync(): void {
   // Fortnite set to "second monitor only": no overlay card.
   const fnMonitorOnly = game?.moduleId === 'fortnite' && !preview && getSettings().fortnite.display === 'monitor';
   if (shown && !fnMonitorOnly) {
+    stopLeaving();
     if (!w.isVisible()) {
       if (isCorner()) w.showInactive(); // never steal focus from the game
       else w.show();
     }
-  } else if (w.isVisible()) {
-    w.hide();
+  } else if (w.isVisible() && !leaving) {
+    if (game?.moduleId === 'arc-raiders' && isCorner())
+      leaving = setTimeout(() => {
+        leaving = null;
+        if (!w.isDestroyed()) w.hide();
+        broadcast();
+      }, LEAVE_MS);
+    else w.hide();
   }
   broadcast();
 }

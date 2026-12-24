@@ -16,6 +16,7 @@ import { ArcLook, Card, EntryName, LookCard } from './arcShared';
 import { freeLoadout, useCeasefireOnMap, useConditions } from './conditions';
 import { arcContent, arcEntry, hitsToKnock } from './content';
 import { EscapesCard } from './learn';
+import { Smooth } from './Smooth';
 import { speak } from './speak';
 import './arc.css';
 
@@ -144,39 +145,46 @@ function LookUp({ arc, ceasefire }: { arc: ArcSettings; ceasefire: boolean }) {
         placeholder="Two or three letters, then Enter"
         aria-label="Look something up"
       />
-      {hits.map((e) => (
-        <button key={e.id} className="tile arc-tile" onClick={() => pick(e)}>
-          <EntryName entry={e} />
-        </button>
-      ))}
-      {!hits.length && query.trim() && <p className="muted">Nothing matches that.</p>}
-      {!query.trim() && entry && (
-        <>
-          <LookCard entry={entry} tier={newest === seen ? seen?.tier : null} full ceasefire={ceasefire} />
-          <div style={{ display: 'flex', gap: 8 }}>
-            {entry.kind === 'weapon' && arc.myGun !== entry.id && (
-              <button
-                className="btn"
-                onClick={() => void window.shotcaller.updateSettings({ arc: { myGun: entry.id } })}
-              >
-                I use this gun
-              </button>
-            )}
-            {arc.voice && (
-              <button
-                className="btn"
-                onClick={() =>
-                  speak(
-                    cardSpeech(entry, cardAnswers(arcContent.entries, entry, arc, hitsToKnock, ceasefire)),
-                  )
-                }
-              >
-                Say it
-              </button>
-            )}
-          </div>
-        </>
-      )}
+      <Smooth>
+        <div style={{ display: 'grid', gap: 10 }}>
+          {hits.map((e) => (
+            <button key={e.id} className="tile arc-tile" onClick={() => pick(e)}>
+              <EntryName entry={e} />
+            </button>
+          ))}
+          {!hits.length && query.trim() && <p className="muted">Nothing matches that.</p>}
+          {!query.trim() && entry && (
+            <>
+              <LookCard entry={entry} tier={newest === seen ? seen?.tier : null} full ceasefire={ceasefire} />
+              <div style={{ display: 'flex', gap: 8 }}>
+                {entry.kind === 'weapon' && arc.myGun !== entry.id && (
+                  <button
+                    className="btn"
+                    onClick={() => void window.shotcaller.updateSettings({ arc: { myGun: entry.id } })}
+                  >
+                    I use this gun
+                  </button>
+                )}
+                {arc.voice && (
+                  <button
+                    className="btn"
+                    onClick={() =>
+                      speak(
+                        cardSpeech(
+                          entry,
+                          cardAnswers(arcContent.entries, entry, arc, hitsToKnock, ceasefire),
+                        ),
+                      )
+                    }
+                  >
+                    Say it
+                  </button>
+                )}
+              </div>
+            </>
+          )}
+        </div>
+      </Smooth>
     </Card>
   );
 }

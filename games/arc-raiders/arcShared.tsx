@@ -234,10 +234,12 @@ export function Compared({
   entry,
   sentences,
   bars,
+  choose = true,
 }: {
   entry: ArcEntry;
   sentences: 'full' | 'short' | null;
   bars: boolean;
+  choose?: boolean;
 }) {
   const arc = useContext(ArcLook);
   const [picked, setPicked] = useState<ArcCompareTo | null>(null);
@@ -269,7 +271,7 @@ export function Compared({
           })}
         </div>
       )}
-      {bars && all.length > 1 && (
+      {bars && choose && all.length > 1 && (
         <div className="segmented" style={{ justifySelf: 'start' }}>
           {all.map((c) => (
             <button key={c.key} aria-pressed={c === shown} onClick={() => setPicked(c.key)}>
@@ -322,12 +324,20 @@ export function LookCard({
   full,
   ceasefire = false,
   hint,
+  choose = true,
+  leaving = false,
+  onLeft,
 }: {
   entry: ArcEntry;
   tier?: string | null;
   full: boolean;
   ceasefire?: boolean;
   hint?: ReactNode;
+  /** Buttons to switch the bars. Off in the game, where the card lets clicks through. */
+  choose?: boolean;
+  /** Glides out, then calls `onLeft`. */
+  leaving?: boolean;
+  onLeft?: () => void;
 }) {
   const arc = useContext(ArcLook);
   const has = (part: ArcCardPart) => full && arc.parts.includes(part);
@@ -335,7 +345,8 @@ export function LookCard({
   return (
     <div
       key={entry.id}
-      className={`arc-look${arc.look === 'sunset' ? ' sunset' : ''}`}
+      className={`arc-look${arc.look === 'sunset' ? ' sunset' : ''}${leaving ? ' leaving' : ''}${arc.corner.endsWith('right') ? ' right' : ''}`}
+      onAnimationEnd={(e) => leaving && e.target === e.currentTarget && onLeft?.()}
       style={{ '--rarity': rarityColor(entry) } as CSSProperties}
     >
       <div className="arc-look-name">
@@ -357,7 +368,12 @@ export function LookCard({
           <Answers list={cardAnswers(arcContent.entries, entry, arc, hitsToKnock, ceasefire)} />
         )}
         {has('shop') && <ShopTag entry={entry} level={arc.level} />}
-        <Compared entry={entry} sentences={has('sentence') ? 'short' : null} bars={has('bars')} />
+        <Compared
+          entry={entry}
+          sentences={has('sentence') ? 'short' : null}
+          bars={has('bars')}
+          choose={choose}
+        />
         {!machine && (has('use') || (full && entry.kind !== 'weapon')) && (
           <div className="arc-line">{entry.plainUse?.[0] ?? entry.summary}</div>
         )}

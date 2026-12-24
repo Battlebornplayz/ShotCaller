@@ -15,6 +15,7 @@ import { useState } from 'react';
 import { ArcLook, GUN_COLORS, LookCard } from './arcShared';
 import { RegionPicker } from './conditions';
 import { arcContent, arcEntry } from './content';
+import { Smooth } from './Smooth';
 
 /** The choices for the gun card, with the card itself next to them. Shown on the first visit and in Options. */
 
@@ -232,7 +233,9 @@ export function SetupFields({ arc }: { arc: ArcSettings }) {
           Preview
         </span>
         <ArcLook value={arc}>
-          <LookCard entry={sample} full={full || arc.cardSize === 'full'} />
+          <Smooth>
+            <LookCard entry={sample} full={full || arc.cardSize === 'full'} />
+          </Smooth>
         </ArcLook>
         {arc.cardSize === 'small' && (
           <button className="btn" style={{ justifySelf: 'start' }} onClick={() => setFull(!full)}>
