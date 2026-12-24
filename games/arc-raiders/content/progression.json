@@ -41,6 +41,30 @@
    "date": null
   },
   {
+   "id": "prog-src-off-139",
+   "title": "Live Update 1.39.0 patch notes",
+   "url": "https://id.embark.games/arc-raiders/support/faq/269-live-update-1-39-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-07-30"
+  },
+  {
+   "id": "prog-src-off-290",
+   "title": "Live Update 2.9.0",
+   "url": "https://arcraiders.com/news/live-update-2-9-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "prog-src-xbox",
+   "title": "ARC Raiders on Game Pass (post by the executive producer at Embark)",
+   "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/",
+   "kind": "official",
+   "author": "Aleksander Grøndal, Embark Studios",
+   "date": "2026-12-03"
+  },
+  {
    "id": "prog-src-off-210",
    "title": "Store Update 2.1.0",
    "url": "https://arcraiders.com/news/store-update-2-1-0",
@@ -533,7 +557,7 @@
     },
     {
      "title": "Level 20",
-     "text": "Projects open, and the shops add Heavy Shield and Complex Gun Parts."
+     "text": "The shops add Heavy Shield and Complex Gun Parts. The wiki says projects open here, but Embark said after 5 rounds in July, so look at the Projects tab earlier."
     },
     {
      "title": "Level 25",
@@ -549,7 +573,8 @@
     "prog-src-wiki-trials",
     "prog-src-ath-outpost",
     "prog-src-wiki-projects",
-    "prog-src-wiki-envoy"
+    "prog-src-wiki-envoy",
+    "prog-src-off-139"
    ]
   },
   {
@@ -1148,11 +1173,13 @@
    "topic": "crafting",
    "level": "beginner",
    "title": "The Outpost opens at level 18",
-   "text": "The Sheltered Retreat project appears in the Outpost tab at level 18. It is separate from other projects, which the wiki lists at level 20.",
+   "text": "The Sheltered Retreat project appears in the Outpost tab at level 18. It is separate from other projects, which open after 5 rounds or at level 20, depending on the source.",
    "sources": [
     "prog-src-ath-outpost",
     "prog-src-v-arekkz",
-    "prog-src-keen"
+    "prog-src-keen",
+    "prog-src-off-139",
+    "prog-src-wiki-projects"
    ],
    "checked": "confirmed"
   },
@@ -1276,7 +1303,7 @@
    "topic": "getting-started",
    "level": "beginner",
    "title": "The free pass gives real gear",
-   "text": "The free Frozen Trail track includes a Bantam at level 4, a Grappling Hook at 6, a Stiletto at 8 and the Grappling Hook blueprint at 12. The paid track has cosmetics only.",
+   "text": "The free Frozen Trail track includes a Bantam at level 4, a Grappling Hook at 6, a Stiletto at 8 and the Grappling Hook blueprint at 12. The paid track has no guns or gear, only cosmetics and about 1,100 Raider Tokens.",
    "sources": [
     "prog-src-ggpass",
     "prog-src-off-pass"
@@ -1327,7 +1354,7 @@
    "topic": "getting-started",
    "level": "beginner",
    "title": "The free Flickering Flames pass ends December 28",
-   "text": "This small holiday pass gives the base Ragno outfit for free until December 28, 2026. It does not replace the Frozen Trail pass. Points go to one pass at a time, so choose the outfit or the gear.",
+   "text": "This small holiday pass gives the base Ragno outfit for free until December 28, 2026. Embark gives no hour, so finish by December 27. It does not replace the Frozen Trail pass. Points go to one pass at a time, so choose the outfit or the gear.",
    "sources": [
     "prog-src-off-29pass",
     "prog-src-off-20"
@@ -1338,13 +1365,16 @@
    "id": "prog-flames-project",
    "topic": "quests",
    "level": "beginner",
-   "title": "The holiday project ends on December 27",
-   "text": "Flickering Flames gives guns and attachments for hand-ins such as Durable Cloth, Batteries and Candleberries. The wiki lists projects at level 20, so a new player will probably not reach it in time.",
+   "title": "The holiday project ends on December 28",
+   "text": "Flickering Flames gives guns and attachments for hand-ins such as Durable Cloth, Batteries and Candleberries. Embark says it runs until December 28, 2026 and gives no hour. The wiki says December 27, so finish before then. Part 2 needs Part 1 done first. Sources disagree on when projects open: Embark said after 5 rounds in July, and the wiki said level 20 in November. Look at your Projects tab after five raids.",
    "sources": [
+    "prog-src-xbox",
     "prog-src-wiki-flames",
-    "prog-src-wiki-projects"
+    "prog-src-off-290",
+    "prog-src-wiki-projects",
+    "prog-src-off-139"
    ],
-   "checked": "single-source"
+   "checked": "disputed"
   },
   {
    "id": "prog-trials-15",
@@ -1532,9 +1562,10 @@
   },
   {
    "level": 20,
-   "what": "Projects: hand in items for guns, gear and Raider Tokens",
+   "what": "Projects: hand in items for guns, gear and Raider Tokens. Disputed: the wiki says level 20, but Embark said after 5 rounds in July 2026",
    "sources": [
-    "prog-src-wiki-projects"
+    "prog-src-wiki-projects",
+    "prog-src-off-139"
    ]
   },
   {

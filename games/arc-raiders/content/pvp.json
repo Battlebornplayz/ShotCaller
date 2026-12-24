@@ -137,14 +137,6 @@
    "date": "2025-11-26"
   },
   {
-   "id": "pvp-src-sinister",
-   "title": "Stop Playing Solo vs Squads UNTIL You Learn This",
-   "url": "https://www.youtube.com/watch?v=q_05ahUq17M",
-   "kind": "video",
-   "author": "SiNisterPlaysGames",
-   "date": "2026-01-29"
-  },
-  {
    "id": "pvp-src-geck0",
    "title": "Why Saying I'm Friendly Gets You Killed",
    "url": "https://www.youtube.com/watch?v=BvFECDkyKns",
@@ -281,14 +273,6 @@
    "date": "2026-12-08"
   },
   {
-   "id": "pvp-src-ratwatch",
-   "title": "Patch notes tracker",
-   "url": "https://ratwatch.gg/patch-notes",
-   "kind": "community",
-   "author": "ratwatch.gg",
-   "date": null
-  },
-  {
    "id": "pvp-src-myths",
    "title": "Embark busts 9 myths about aggression-based matchmaking",
    "url": "https://pcgamer.com/games/third-person-shooter/embark-busts-9-myths-about-arc-raiders-aggression-based-matchmaking-and-says-defending-yourself-is-no-longer-a-hostile-action",
@@ -313,14 +297,6 @@
    "date": "2026-11-11"
   },
   {
-   "id": "pvp-src-mp1st",
-   "title": "Patch 2.1 notes",
-   "url": "https://mp1st.com/title-updates-and-patches/arc-raiders-patch-2-1-starts-pve-toggle-beta-update-1-000-064",
-   "kind": "article",
-   "author": "MP1st",
-   "date": null
-  },
-  {
    "id": "pvp-src-coe",
    "title": "Best for PvP",
    "url": "https://coe.gg/best-for-pvp/",
@@ -343,6 +319,446 @@
    "kind": "article",
    "author": "Bloxodes",
    "date": null
+  },
+  {
+   "id": "pvp-src-ronin",
+   "title": "The Complete PRACTICAL Movement Guide for Arc Raiders",
+   "url": "https://www.youtube.com/watch?v=DM_38UZDIgE",
+   "kind": "video",
+   "author": "Ronin!",
+   "date": "2025-11-22"
+  },
+  {
+   "id": "pvp-src-mental",
+   "title": "Mental tips to actually get better at PvP (1000h+)",
+   "url": "https://www.youtube.com/watch?v=4PwRmvo4haU",
+   "kind": "video",
+   "author": "Crazymrpipz",
+   "date": "2026-02-04"
+  },
+  {
+   "id": "pvp-src-crazyduel",
+   "title": "How to improve fast in solo PvP (450+ hours)",
+   "url": "https://www.youtube.com/watch?v=1t-vzh5-J5Y",
+   "kind": "video",
+   "author": "Crazymrpipz",
+   "date": "2025-12-13"
+  },
+  {
+   "id": "pvp-src-crazy350",
+   "title": "How to get better at PvP (350+ hours)",
+   "url": "https://www.youtube.com/watch?v=hRa04m01Uz0",
+   "kind": "video",
+   "author": "Crazymrpipz",
+   "date": "2025-11-19"
+  },
+  {
+   "id": "pvp-src-crazyheavy",
+   "title": "Stop using Medium Shields: there is a new meta",
+   "url": "https://www.youtube.com/watch?v=yn5iVdzFTGg",
+   "kind": "video",
+   "author": "Crazymrpipz",
+   "date": "2026-10-18"
+  },
+  {
+   "id": "pvp-src-crazyamp",
+   "title": "I amplified every weapon: the 7 best",
+   "url": "https://www.youtube.com/watch?v=w5qFgygQYG8",
+   "kind": "video",
+   "author": "Crazymrpipz",
+   "date": "2026-10-14"
+  },
+  {
+   "id": "pvp-src-shady",
+   "title": "They Just Killed the Medium Shield in ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=ggRNn7fRB_4",
+   "kind": "video",
+   "author": "Shady",
+   "date": "2026-11-02"
+  },
+  {
+   "id": "pvp-src-millheavy",
+   "title": "The Heavy Shield Just Got Buffed Again: is it worth using?",
+   "url": "https://www.youtube.com/watch?v=VFJ2z4OrYXI",
+   "kind": "video",
+   "author": "Millzaa",
+   "date": "2026-10-30"
+  },
+  {
+   "id": "pvp-src-monkey",
+   "title": "The Heavy Shield Is FINALLY META in ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=Q0oJAOQGNa8",
+   "kind": "video",
+   "author": "MonkeyJet",
+   "date": "2026-10-29"
+  },
+  {
+   "id": "pvp-src-lyrskill",
+   "title": "The ULTIMATE Skill Tree in Arc Raiders: Frozen Trail",
+   "url": "https://www.youtube.com/watch?v=JOf-Ei6iBRs",
+   "kind": "video",
+   "author": "lyr1c",
+   "date": "2026-10-10"
+  },
+  {
+   "id": "pvp-src-fallskill",
+   "title": "The Actual BEST Arc Raiders Skill Tree Perks (Frozen Trail)",
+   "url": "https://www.youtube.com/watch?v=aYGkbPccis0",
+   "kind": "video",
+   "author": "Fallout Plays",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "pvp-src-fallamp",
+   "title": "I Tested EVERY Amplified Weapon in Arc Raiders",
+   "url": "https://www.youtube.com/watch?v=KKf7GfSarI8",
+   "kind": "video",
+   "author": "Fallout Plays",
+   "date": "2026-11-13"
+  },
+  {
+   "id": "pvp-src-zlanburl",
+   "title": "The Burletta is the BEST PvP weapon in ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=m4vdv6FHAoc",
+   "kind": "video",
+   "author": "ZLANER",
+   "date": "2026-10-11"
+  },
+  {
+   "id": "pvp-src-fadeleg",
+   "title": "Are Legendary Guns Even GOOD at PvP in ARC Raiders?",
+   "url": "https://www.youtube.com/watch?v=0onOGuBCkEQ",
+   "kind": "video",
+   "author": "FadeClippedYou",
+   "date": "2026-11-13"
+  },
+  {
+   "id": "pvp-src-eloc",
+   "title": "Bantam, the Best Worst Weapon",
+   "url": "https://www.youtube.com/watch?v=6ityrb-PTyo",
+   "kind": "video",
+   "author": "Sir Eloc",
+   "date": "2026-11-01"
+  },
+  {
+   "id": "pvp-src-millbant",
+   "title": "The Bantam Is INCREDIBLE When You Use It Like THIS",
+   "url": "https://www.youtube.com/watch?v=GKeOZuWKckQ",
+   "kind": "video",
+   "author": "Millzaa",
+   "date": "2026-11-05"
+  },
+  {
+   "id": "pvp-src-millstil",
+   "title": "The NEW Stiletto Is BETTER Than the Renegade",
+   "url": "https://www.youtube.com/watch?v=fdCxwDRLSo8",
+   "kind": "video",
+   "author": "Millzaa",
+   "date": "2026-11-03"
+  },
+  {
+   "id": "pvp-src-shinstil",
+   "title": "Is the Stiletto Worth Using in Arc Raiders? (PvP Test)",
+   "url": "https://www.youtube.com/watch?v=uHep1z4kWm8",
+   "kind": "video",
+   "author": "ShinyaTheNinja",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "pvp-src-shintorr",
+   "title": "Is the Torrente Secretly Better Than the Bobcat?",
+   "url": "https://www.youtube.com/watch?v=RvMgyQooaTI",
+   "kind": "video",
+   "author": "ShinyaTheNinja",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "pvp-src-jonny",
+   "title": "Quickly Master the Snap Hook: Tricks You'll Use",
+   "url": "https://www.youtube.com/watch?v=cLPjlna_3gk",
+   "kind": "video",
+   "author": "Jonny Raider",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "pvp-src-diggrap",
+   "title": "You're Using The Grapple Hook Wrong In ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=B3_C7p6Irc4",
+   "kind": "video",
+   "author": "Diggy",
+   "date": "2026-11-05"
+  },
+  {
+   "id": "pvp-src-timesaus",
+   "title": "Which Is Best: The Snap Hook Or The Grapple Hook?",
+   "url": "https://www.youtube.com/watch?v=_EH5ClWluKI",
+   "kind": "video",
+   "author": "Time Sausages",
+   "date": "2026-11-01"
+  },
+  {
+   "id": "pvp-src-digmech",
+   "title": "12 Advanced Hidden Mechanics (Frozen Trail)",
+   "url": "https://www.youtube.com/watch?v=PuOJMTqCab0",
+   "kind": "video",
+   "author": "Diggy",
+   "date": "2026-10-29"
+  },
+  {
+   "id": "pvp-src-digsoon",
+   "title": "12 Things I Wish I Knew Sooner With Frozen Trail",
+   "url": "https://www.youtube.com/watch?v=6LqNInSDYKc",
+   "kind": "video",
+   "author": "Diggy",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "pvp-src-char",
+   "title": "10 ARC Raiders Tricks Most Players Never Learn",
+   "url": "https://www.youtube.com/watch?v=dGcDs3AKB8w",
+   "kind": "video",
+   "author": "Char",
+   "date": "2026-10-02"
+  },
+  {
+   "id": "pvp-src-klerify",
+   "title": "I Tried SOLO PVP for the FIRST TIME: here's what I learned",
+   "url": "https://www.youtube.com/watch?v=HeoTvii3k8M",
+   "kind": "video",
+   "author": "Klerify Plays",
+   "date": "2026-11-22"
+  },
+  {
+   "id": "pvp-src-identity",
+   "title": "Is THIS The BEST Augment For Frozen Trail?",
+   "url": "https://www.youtube.com/watch?v=hsmjT2KcCYs",
+   "kind": "video",
+   "author": "iDentity",
+   "date": "2026-10-17"
+  },
+  {
+   "id": "pvp-src-raiderl",
+   "title": "ARC Raiders Ceasefire Isn't What You Think",
+   "url": "https://www.youtube.com/watch?v=_z0ELDlREp4",
+   "kind": "video",
+   "author": "Raider Logic",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "pvp-src-gamerch",
+   "title": "They Secretly Changed It, I Investigated The Difference",
+   "url": "https://www.youtube.com/watch?v=MRWEZwe98-c",
+   "kind": "video",
+   "author": "The Gaming Merchant",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "pvp-src-pytho",
+   "title": "Stella Montis PVP Guide",
+   "url": "https://www.youtube.com/watch?v=c89CzJcjNiU",
+   "kind": "video",
+   "author": "PythoPlays",
+   "date": "2026-01-11"
+  },
+  {
+   "id": "pvp-src-soul20",
+   "title": "20 ADVANCED Arc Raiders Tips Nobody's Shown You",
+   "url": "https://www.youtube.com/watch?v=mEVepiRWn8E",
+   "kind": "video",
+   "author": "Soul Kings",
+   "date": "2025-12-20"
+  },
+  {
+   "id": "pvp-src-markp",
+   "title": "25+ ADVANCED Tips in Arc Raiders 2026",
+   "url": "https://www.youtube.com/watch?v=4pfmnPm4Dw8",
+   "kind": "video",
+   "author": "MarkPoint",
+   "date": "2026-01-19"
+  },
+  {
+   "id": "pvp-src-epitomy",
+   "title": "Arc Raiders Advanced Tips You Need To Know",
+   "url": "https://www.youtube.com/watch?v=9kSjrpv7pq4",
+   "kind": "video",
+   "author": "Epitomy",
+   "date": "2025-10-19"
+  },
+  {
+   "id": "pvp-src-saucy",
+   "title": "Expert Tips for PvP, Movement, & Survival",
+   "url": "https://www.youtube.com/watch?v=jtxs5YbALqA",
+   "kind": "video",
+   "author": "SaucySurg",
+   "date": "2025-11-20"
+  },
+  {
+   "id": "pvp-src-off23",
+   "title": "Live Update 2.3.0",
+   "url": "https://arcraiders.com/news/live-update-2-3-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-10-27"
+  },
+  {
+   "id": "pvp-src-off21",
+   "title": "Store Update 2.1.0",
+   "url": "https://arcraiders.com/news/store-update-2-1-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "pvp-src-off139",
+   "title": "Live Update 1.39.0",
+   "url": "https://arcraiders.com/news/live-update-1-39-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-07-28"
+  },
+  {
+   "id": "pvp-src-off136",
+   "title": "Live Update 1.36.0",
+   "url": "https://arcraiders.com/news/live-update-1-36-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": null
+  },
+  {
+   "id": "pvp-src-off111",
+   "title": "Patch Notes 1.11.0",
+   "url": "https://arcraiders.com/news/patch-notes-1-11-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": null
+  },
+  {
+   "id": "pvp-src-off26",
+   "title": "Live Update 2.6.0",
+   "url": "https://arcraiders.com/news/live-update-2-6-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-11-17"
+  },
+  {
+   "id": "pvp-src-offmm",
+   "title": "Notes on the matchmaking system",
+   "url": "https://arcraiders.com/news/notes-on-the-matchmaking-system",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-05-20"
+  },
+  {
+   "id": "pvp-src-wweap",
+   "title": "Weapons (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Weapons",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-waug",
+   "title": "Augments (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Augments",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wheal",
+   "title": "Healing (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Healing",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wtoro",
+   "title": "Il Toro (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Il_Toro",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wvulc",
+   "title": "Vulcano (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Vulcano",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wsnapb",
+   "title": "Snap Blast Grenade (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Snap_Blast_Grenade",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wgas",
+   "title": "Gas Grenade (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Gas_Grenade",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wshow",
+   "title": "Showstopper (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Showstopper",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wtrig",
+   "title": "Trigger 'Nade (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Trigger_%27Nade",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wjolt",
+   "title": "Jolt Mine (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Jolt_Mine",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wsnap",
+   "title": "Snap Hook (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Snap_Hook",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wgrap",
+   "title": "Grappling Hook (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Grappling_Hook",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wsurge",
+   "title": "Surge Shield Recharger (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Surge_Shield_Recharger",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pvp-src-wheavyf",
+   "title": "Heavy Fuze Grenade (ARC Raiders Wiki)",
+   "url": "https://arcraiders.wiki/wiki/Heavy_Fuze_Grenade",
+   "kind": "community",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-24"
   }
  ],
  "guides": [
@@ -544,6 +960,108 @@
     "pvp-src-lyric",
     "pvp-src-soul"
    ]
+  },
+  {
+   "id": "pvp-guide-loot-a-knock",
+   "title": "Loot a knocked player and live",
+   "level": "beginner",
+   "summary": "Most of these players say looting is when they get killed.",
+   "steps": [
+    {
+     "title": "Get behind cover",
+     "text": "Do not run to the body."
+    },
+    {
+     "title": "Refill",
+     "text": "Health, shield, reload."
+    },
+    {
+     "title": "Listen",
+     "text": "A flare just told everyone where you are."
+    },
+    {
+     "title": "Close the open sides",
+     "text": "Smoke the body or place barricades. Use a mine or Door Blocker on the way in."
+    },
+    {
+     "title": "Take the best and go",
+     "text": "Ammo, healing and one or two good items, then move."
+    }
+   ],
+   "sources": [
+    "pvp-src-mark",
+    "pvp-src-derinov",
+    "pvp-src-crazy1700",
+    "pvp-src-potenza",
+    "pvp-src-klerify"
+   ]
+  },
+  {
+   "id": "pvp-guide-leave-with-loot",
+   "title": "Extract when you carry something good",
+   "level": "beginner",
+   "summary": "Treat the extraction as the last fight of the raid.",
+   "steps": [
+    {
+     "title": "Stop earlier",
+     "text": "Leave when the bag is good, not when it is full."
+    },
+    {
+     "title": "Fill up first",
+     "text": "Full health, shield and stamina before you get close."
+    },
+    {
+     "title": "Watch from a distance",
+     "text": "Look for open doors, broken cameras and people waiting."
+    },
+    {
+     "title": "Use smoke",
+     "text": "One where you are going, one somewhere else as a decoy."
+    },
+    {
+     "title": "Have a second way out",
+     "text": "A Raider Hatch Key or another extraction."
+    }
+   ],
+   "sources": [
+    "pvp-src-derinov",
+    "pvp-src-deridec",
+    "pvp-src-char",
+    "pvp-src-crazy1700"
+   ]
+  },
+  {
+   "id": "pvp-guide-get-better",
+   "title": "Get better at fighting players",
+   "level": "beginner",
+   "summary": "A simple practice plan for a new player.",
+   "steps": [
+    {
+     "title": "Use cheap kits",
+     "text": "So that losing does not hurt."
+    },
+    {
+     "title": "Look for fights",
+     "text": "You learn little by hiding for the whole session."
+    },
+    {
+     "title": "Work on one thing",
+     "text": "For example, never peeking twice from the same place."
+    },
+    {
+     "title": "Review the loss",
+     "text": "Ask what you could have done better."
+    },
+    {
+     "title": "Add movement last",
+     "text": "Position, awareness and aim matter more."
+    }
+   ],
+   "sources": [
+    "pvp-src-mental",
+    "pvp-src-crazy350",
+    "pvp-src-ronin"
+   ]
   }
  ],
  "tips": [
@@ -558,7 +1076,12 @@
     "pvp-src-tribisolo",
     "pvp-src-soul"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-mark": 0,
+    "pvp-src-tribisolo": 1296,
+    "pvp-src-soul": 578
+   }
   },
   {
    "id": "pvp-push-on-crack",
@@ -571,7 +1094,12 @@
     "pvp-src-brad",
     "pvp-src-crazy1700"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-takibo": 357,
+    "pvp-src-brad": 450,
+    "pvp-src-crazy1700": 269
+   }
   },
   {
    "id": "pvp-fight-or-leave",
@@ -583,7 +1111,11 @@
     "pvp-src-takibo",
     "pvp-src-cdthree"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-takibo": 395,
+    "pvp-src-cdthree": 164
+   }
   },
   {
    "id": "pvp-change-spot",
@@ -596,7 +1128,12 @@
     "pvp-src-cdthree",
     "pvp-src-lyric"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-jesse": 701,
+    "pvp-src-cdthree": 197,
+    "pvp-src-lyric": 229
+   }
   },
   {
    "id": "pvp-high-ground",
@@ -609,7 +1146,12 @@
     "pvp-src-ned",
     "pvp-src-tribiteam"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-lyric": 822,
+    "pvp-src-ned": 259,
+    "pvp-src-tribiteam": 579
+   }
   },
   {
    "id": "pvp-leave-the-sandwich",
@@ -621,7 +1163,11 @@
     "pvp-src-crazyteam",
     "pvp-src-lyric"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-crazyteam": 94,
+    "pvp-src-lyric": 197
+   }
   },
   {
    "id": "pvp-third-party-timing",
@@ -633,9 +1179,14 @@
     "pvp-src-tribisolo",
     "pvp-src-soul",
     "pvp-src-lyric",
-    "pvp-src-ratwatch"
+    "pvp-src-off139"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-tribisolo": 183,
+    "pvp-src-soul": 613,
+    "pvp-src-lyric": 1664
+   }
   },
   {
    "id": "pvp-no-long-trades",
@@ -647,7 +1198,11 @@
     "pvp-src-takibo",
     "pvp-src-ned"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-takibo": 962,
+    "pvp-src-ned": 652
+   }
   },
   {
    "id": "pvp-range-fit",
@@ -660,7 +1215,12 @@
     "pvp-src-jesse",
     "pvp-src-jfritts"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-ned": 422,
+    "pvp-src-jesse": 384,
+    "pvp-src-jfritts": 196
+   }
   },
   {
    "id": "pvp-know-exit",
@@ -672,7 +1232,11 @@
     "pvp-src-ned",
     "pvp-src-jesse"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-ned": 358,
+    "pvp-src-jesse": 809
+   }
   },
   {
    "id": "pvp-wall-gap",
@@ -683,7 +1247,10 @@
    "sources": [
     "pvp-src-ned"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-ned": 652
+   }
   },
   {
    "id": "pvp-patient-or-aggressive",
@@ -696,7 +1263,12 @@
     "pvp-src-jesse",
     "pvp-src-lyric"
    ],
-   "checked": "disputed"
+   "checked": "disputed",
+   "times": {
+    "pvp-src-takibo": 326,
+    "pvp-src-jesse": 417,
+    "pvp-src-lyric": 301
+   }
   },
   {
    "id": "pvp-camera-first",
@@ -708,7 +1280,11 @@
     "pvp-src-cdthree",
     "pvp-src-ned"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-cdthree": 304,
+    "pvp-src-ned": 323
+   }
   },
   {
    "id": "pvp-left-shoulder",
@@ -719,35 +1295,53 @@
    "sources": [
     "pvp-src-cdthree",
     "pvp-src-jussy",
-    "pvp-src-mp1st"
+    "pvp-src-off21"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-cdthree": 407,
+    "pvp-src-jussy": 211
+   }
   },
   {
    "id": "pvp-slide-peek",
    "topic": "pvp",
    "level": "advanced",
    "title": "Slide out, shoot, roll back",
-   "text": "Slide round the corner, fire, then dodge roll back the way you came. Best with shotguns and SMGs. Avoid it with the Anvil or Ferro, whose spread is poor while sliding.",
+   "text": "Slide round the corner, fire, then dodge roll back the way you came. Players agree on this for shotguns and SMGs. For single-shot guns they do not: exZact does it with the Anvil too, takibo says the Anvil and Ferro are too inaccurate while sliding.",
    "sources": [
     "pvp-src-takibo",
-    "pvp-src-brad",
-    "pvp-src-exzact"
+    "pvp-src-exzact",
+    "pvp-src-ronin",
+    "pvp-src-brad"
    ],
-   "checked": "confirmed"
+   "checked": "disputed",
+   "times": {
+    "pvp-src-takibo": 97,
+    "pvp-src-exzact": 28,
+    "pvp-src-ronin": 750,
+    "pvp-src-brad": 340
+   }
   },
   {
    "id": "pvp-jump-peek",
    "topic": "pvp",
    "level": "advanced",
    "title": "Jump peeks: useful but risky",
-   "text": "A jump makes your head hard to hit and shots stay accurate early in the jump. But you cannot take it back, and auto-climb can grab a ledge.",
+   "text": "A jump makes your head hard to hit. Shots are accurate early in the jump and spread most at the top. But you cannot take it back, auto-climb can grab a ledge, and Ronin does not find it practical.",
    "sources": [
     "pvp-src-takibo",
     "pvp-src-jfritts",
-    "pvp-src-exzact"
+    "pvp-src-exzact",
+    "pvp-src-ronin"
    ],
-   "checked": "confirmed"
+   "checked": "disputed",
+   "times": {
+    "pvp-src-takibo": 229,
+    "pvp-src-jfritts": 562,
+    "pvp-src-exzact": 135,
+    "pvp-src-ronin": 396
+   }
   },
   {
    "id": "pvp-slow-peek",
@@ -758,7 +1352,10 @@
    "sources": [
     "pvp-src-takibo"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-takibo": 63
+   }
   },
   {
    "id": "pvp-bait-shots",
@@ -771,7 +1368,12 @@
     "pvp-src-jfritts",
     "pvp-src-cdthree"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-jussy": 176,
+    "pvp-src-jfritts": 525,
+    "pvp-src-cdthree": 98
+   }
   },
   {
    "id": "pvp-swap-then-roll",
@@ -784,7 +1386,12 @@
     "pvp-src-mark",
     "pvp-src-exzact"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-jussy": 136,
+    "pvp-src-mark": 498,
+    "pvp-src-exzact": 199
+   }
   },
   {
    "id": "pvp-slide-ready",
@@ -796,19 +1403,29 @@
     "pvp-src-mark",
     "pvp-src-crazy1700"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-mark": 535,
+    "pvp-src-crazy1700": 63
+   }
   },
   {
    "id": "pvp-hipfire",
    "topic": "pvp",
    "level": "beginner",
    "title": "Hip-fire inside about 10 metres",
-   "text": "Hip-fire is more accurate than in most shooters and easier to track with up close. takibo landed 11 of 14 jumping hip shots at 14 metres in a November 2025 test.",
+   "text": "Hip-fire is more accurate than in most shooters and easier to track with up close. It depends on the gun: one November 2026 test found the Bantam good from the hip at 3 m but better aimed at about 10 m.",
    "sources": [
     "pvp-src-mark",
-    "pvp-src-takibo"
+    "pvp-src-takibo",
+    "pvp-src-eloc"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-mark": 601,
+    "pvp-src-takibo": 897,
+    "pvp-src-eloc": 130
+   }
   },
   {
    "id": "pvp-roll-to-close",
@@ -820,19 +1437,28 @@
     "pvp-src-mark",
     "pvp-src-crazy1700"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-mark": 198,
+    "pvp-src-crazy1700": 482
+   }
   },
   {
    "id": "pvp-roll-off-ledge",
    "topic": "pvp",
    "level": "advanced",
    "title": "Roll off the top of a ledge, not at the bottom",
-   "text": "Rolling off the edge lets you shoot as soon as you land. exZact puts the limit at about 10 metres in January 2026, before landing rolls were changed, so test it first.",
+   "text": "Rolling as you leave the edge can let you shoot as soon as you land. It is for small drops only: since update 2.3.0 a roll no longer cancels fall damage. These clips are older than that, so test it in the Practice Range.",
    "sources": [
     "pvp-src-jfritts",
-    "pvp-src-exzact"
+    "pvp-src-exzact",
+    "pvp-src-off23"
    ],
-   "checked": "confirmed"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-jfritts": 429,
+    "pvp-src-exzact": 199
+   }
   },
   {
    "id": "pvp-adrenaline-before",
@@ -843,9 +1469,13 @@
    "sources": [
     "pvp-src-jfritts",
     "pvp-src-bent",
-    "pvp-src-ratwatch"
+    "pvp-src-off23"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-jfritts": 134,
+    "pvp-src-bent": 67
+   }
   },
   {
    "id": "pvp-listen-first",
@@ -858,7 +1488,12 @@
     "pvp-src-crazy1700",
     "pvp-src-lyric"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-tribisolo": 716,
+    "pvp-src-crazy1700": 517,
+    "pvp-src-lyric": 1770
+   }
   },
   {
    "id": "pvp-audio-ranges",
@@ -869,7 +1504,10 @@
    "sources": [
     "pvp-src-giga"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-giga": 31
+   }
   },
   {
    "id": "pvp-jumping-noise",
@@ -882,7 +1520,12 @@
     "pvp-src-jfritts",
     "pvp-src-giga"
    ],
-   "checked": "disputed"
+   "checked": "disputed",
+   "times": {
+    "pvp-src-mark": 333,
+    "pvp-src-jfritts": 70,
+    "pvp-src-giga": 202
+   }
   },
   {
    "id": "pvp-inventory-silent",
@@ -893,7 +1536,10 @@
    "sources": [
     "pvp-src-giga"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-giga": 273
+   }
   },
   {
    "id": "pvp-door-clues",
@@ -905,7 +1551,11 @@
     "pvp-src-crazy1700",
     "pvp-src-soul"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-crazy1700": 32,
+    "pvp-src-soul": 320
+   }
   },
   {
    "id": "pvp-white-smoke",
@@ -917,7 +1567,11 @@
     "pvp-src-mark",
     "pvp-src-crazy1700"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-mark": 436,
+    "pvp-src-crazy1700": 302
+   }
   },
   {
    "id": "pvp-flares",
@@ -929,7 +1583,11 @@
     "pvp-src-ned",
     "pvp-src-jesse"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-ned": 67,
+    "pvp-src-jesse": 318
+   }
   },
   {
    "id": "pvp-read-kit",
@@ -939,9 +1597,15 @@
    "text": "Panels on the back show the shield: one green, two blue, three purple. The second gun is visible on their back. If they carry close-range guns, keep away from them.",
    "sources": [
     "pvp-src-ned",
-    "pvp-src-legacy"
+    "pvp-src-legacy",
+    "pvp-src-markp"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-ned": 134,
+    "pvp-src-legacy": 67,
+    "pvp-src-markp": 362
+   }
   },
   {
    "id": "pvp-mic-off",
@@ -952,7 +1616,10 @@
    "sources": [
     "pvp-src-ned"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-ned": 622
+   }
   },
   {
    "id": "pvp-silencer-solo",
@@ -964,7 +1631,11 @@
     "pvp-src-derinov",
     "pvp-src-bent"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-derinov": 559,
+    "pvp-src-bent": 31
+   }
   },
   {
    "id": "pvp-no-rush-loot",
@@ -975,9 +1646,18 @@
    "sources": [
     "pvp-src-tribisolo",
     "pvp-src-mark",
-    "pvp-src-crazy1700"
+    "pvp-src-crazy1700",
+    "pvp-src-crazy350",
+    "pvp-src-klerify"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-tribisolo": 1262,
+    "pvp-src-mark": 635,
+    "pvp-src-crazy1700": 269,
+    "pvp-src-crazy350": 292,
+    "pvp-src-klerify": 710
+   }
   },
   {
    "id": "pvp-smoke-the-body",
@@ -990,7 +1670,12 @@
     "pvp-src-tribisolo",
     "pvp-src-deridec"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-derinov": 147,
+    "pvp-src-tribisolo": 453,
+    "pvp-src-deridec": 572
+   }
   },
   {
    "id": "pvp-barricade-loot",
@@ -1003,7 +1688,12 @@
     "pvp-src-lyric",
     "pvp-src-potenza"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-mark": 730,
+    "pvp-src-lyric": 2236,
+    "pvp-src-potenza": 33
+   }
   },
   {
    "id": "pvp-corners-slowly",
@@ -1015,19 +1705,27 @@
     "pvp-src-legacy",
     "pvp-src-crazyteam"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-legacy": 510,
+    "pvp-src-crazyteam": 230
+   }
   },
   {
    "id": "pvp-campers-are-patient",
    "topic": "stealth",
    "level": "advanced",
    "title": "Silence does not mean empty",
-   "text": "One squad sat still in a bunker corner for about eight minutes and let checks pass. If you were shot from somewhere, treat it as occupied until you have seen every corner.",
+   "text": "Soul Kings shows a squad that sat in a bunker corner for about eight minutes and let checks pass. If you were shot from somewhere, treat it as occupied until you have seen every corner.",
    "sources": [
     "pvp-src-soul",
     "pvp-src-deridec"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-soul": 838,
+    "pvp-src-deridec": 501
+   }
   },
   {
    "id": "pvp-tagging",
@@ -1039,7 +1737,11 @@
     "pvp-src-soul",
     "pvp-src-legacy"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-soul": 775,
+    "pvp-src-legacy": 441
+   }
   },
   {
    "id": "pvp-zipline-danger",
@@ -1052,19 +1754,26 @@
     "pvp-src-lyric",
     "pvp-src-legacy"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-brad": 613,
+    "pvp-src-lyric": 464,
+    "pvp-src-legacy": 200
+   }
   },
   {
    "id": "pvp-extract-camp",
    "topic": "extraction",
    "level": "beginner",
    "title": "Assume the extraction is camped",
-   "text": "Arrive with full stamina and a smoke in hand. If shot, smoke your feet and move. A Raider Hatch Key avoids calling an elevator.",
+   "text": "Arrive with full stamina and a smoke in hand. If you are shot, smoke your feet and move. A Raider Hatch Key lets you leave without calling an elevator. DERIDIUM lost a good run for not carrying one.",
    "sources": [
-    "pvp-src-derinov",
-    "pvp-src-sinister"
+    "pvp-src-derinov"
    ],
-   "checked": "confirmed"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-derinov": 2139
+   }
   },
   {
    "id": "pvp-extract-button-trap",
@@ -1075,7 +1784,10 @@
    "sources": [
     "pvp-src-brad"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-brad": 1064
+   }
   },
   {
    "id": "pvp-mine-behind",
@@ -1088,7 +1800,12 @@
     "pvp-src-crazy1700",
     "pvp-src-brad"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-crazyteam": 422,
+    "pvp-src-crazy1700": 165,
+    "pvp-src-brad": 577
+   }
   },
   {
    "id": "pvp-use-utility",
@@ -1101,30 +1818,45 @@
     "pvp-src-jesse",
     "pvp-src-cdthree"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-takibo": 799,
+    "pvp-src-jesse": 159,
+    "pvp-src-cdthree": 197
+   }
   },
   {
    "id": "pvp-grenade-stalemate",
    "topic": "pvp",
    "level": "beginner",
    "title": "Break a stand-off with a grenade",
-   "text": "If neither side can push, a grenade makes them move. Your Heavy Fuze, Trigger and similar grenades do not hurt teammates, but gas and fire affect them. November 2025, repeated in May 2026.",
+   "text": "If neither side can push, a grenade makes them move. Damaging grenades were reported not to hurt teammates (November 2025 to May 2026), but gas and fire do affect them.",
    "sources": [
     "pvp-src-takibo",
-    "pvp-src-soul"
+    "pvp-src-soul",
+    "pvp-src-soul20"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-takibo": 836,
+    "pvp-src-soul": 475,
+    "pvp-src-soul20": 891
+   }
   },
   {
    "id": "pvp-snap-blast",
    "topic": "pvp",
    "level": "advanced",
    "title": "Use the fuse, not just the blast",
-   "text": "Nobody peeks a corner with a Snap Blast on it. Throw one and take that ground during its roughly three-second fuse.",
+   "text": "Nobody peeks a corner with a Snap Blast on it. Throw one and take that ground during its three-second fuse. It does 70 damage within 7.5 m.",
    "sources": [
-    "pvp-src-soul"
+    "pvp-src-soul",
+    "pvp-src-wsnapb"
    ],
-   "checked": "single-source"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-soul": 350
+   }
   },
   {
    "id": "pvp-fire-door",
@@ -1136,18 +1868,26 @@
     "pvp-src-soul",
     "pvp-src-jesse"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-soul": 414,
+    "pvp-src-jesse": 253
+   }
   },
   {
    "id": "pvp-gas",
    "topic": "pvp",
    "level": "advanced",
    "title": "Gas traps them for the next grenade",
-   "text": "Gas drains stamina and forces a walk, so they cannot escape a second grenade. It also makes hidden players cough. A Snap Hook gets you out of it. October 2026.",
+   "text": "Gas drains 25 stamina a second within 7.5 m, so they cannot sprint or roll away from a second grenade. It also makes hidden players cough. A Snap Hook gets you out of it. The item card says 20 seconds, but the wiki measured about 10.",
    "sources": [
-    "pvp-src-qwufy"
+    "pvp-src-qwufy",
+    "pvp-src-wgas"
    ],
-   "checked": "single-source"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-qwufy": 36
+   }
   },
   {
    "id": "pvp-yank",
@@ -1160,45 +1900,62 @@
     "pvp-src-torrq",
     "pvp-src-yankguide"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-yank": 0,
+    "pvp-src-torrq": 1774
+   }
   },
   {
    "id": "pvp-showstopper",
    "topic": "pvp",
    "level": "advanced",
    "title": "Showstopper opens the push",
-   "text": "Hold one ready at a corner. It detonates near a player and stops them returning fire while you cross.",
+   "text": "Hold one ready at a corner. It goes off after 3.5 seconds or at once if it hits someone, and stuns players within 6 m for 2 seconds. Cross while they cannot shoot back.",
    "sources": [
     "pvp-src-tribiteam",
     "pvp-src-brad",
-    "pvp-src-lyric"
+    "pvp-src-lyric",
+    "pvp-src-wshow"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-tribiteam": 98,
+    "pvp-src-brad": 680,
+    "pvp-src-lyric": 1628
+   }
   },
   {
    "id": "pvp-trigger-nade",
    "topic": "pvp",
    "level": "advanced",
    "title": "Trigger 'Nade: old clips mislead",
-   "text": "The delay between trigger and blast went from 0.7 to 1.5 seconds in 1.11.0, so it no longer punishes instantly. Good on walls and doors you expect them to use.",
+   "text": "The delay between trigger and blast went from 0.7 to 1.5 seconds in 1.11.0, so it no longer punishes instantly. It still does 90 damage. Stick it on walls and doors you expect them to use.",
    "sources": [
-    "pvp-src-ratwatch",
+    "pvp-src-off111",
+    "pvp-src-wtrig",
     "pvp-src-takibo"
    ],
-   "checked": "single-source"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-takibo": 470
+   }
   },
   {
    "id": "pvp-smoke-move",
    "topic": "pvp",
    "level": "beginner",
    "title": "Smoke, then change sides",
-   "text": "Smoke does not stop bullets. Drop it, then move to a different angle while they shoot where you were. A gas cloud thrown into smoke may mean someone is trying to see through it (reported November 2025).",
+   "text": "Smoke hides you but does not stop bullets. Drop it, then move to a different angle while they shoot where you were.",
    "sources": [
     "pvp-src-crazy1v3",
-    "pvp-src-tribisolo",
-    "pvp-src-takibo"
+    "pvp-src-tribisolo"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-crazy1v3": 264,
+    "pvp-src-tribisolo": 882
+   }
   },
   {
    "id": "pvp-lure",
@@ -1211,20 +1968,31 @@
     "pvp-src-jesse",
     "pvp-src-brad"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-cdthree": 235,
+    "pvp-src-jesse": 253,
+    "pvp-src-brad": 874
+   }
   },
   {
    "id": "pvp-snap-push",
    "topic": "pvp",
    "level": "advanced",
    "title": "Close the gap with a Snap Hook",
-   "text": "Hook, jump, then slide on landing. Practise in the Practice Range. Older clips show more range: update 2.0 cut it to 18 m and doubled durability use to 4%.",
+   "text": "Hook, let go before you land, then slide. Practise in the Practice Range. Older clips show more range: update 2.0 cut it to 18 m and doubled durability use to 4%, about 25 uses.",
    "sources": [
     "pvp-src-mark",
     "pvp-src-exzact",
-    "pvp-src-off20"
+    "pvp-src-off20",
+    "pvp-src-jonny"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-mark": 66,
+    "pvp-src-exzact": 262,
+    "pvp-src-jonny": 78
+   }
   },
   {
    "id": "pvp-grapple",
@@ -1235,7 +2003,10 @@
    "sources": [
     "pvp-src-grapple"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-grapple": 380
+   }
   },
   {
    "id": "pvp-respect-arc",
@@ -1247,7 +2018,11 @@
     "pvp-src-jesse",
     "pvp-src-lyric"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-jesse": 544,
+    "pvp-src-lyric": 2435
+   }
   },
   {
    "id": "pvp-isolate",
@@ -1259,7 +2034,11 @@
     "pvp-src-crazy1v3",
     "pvp-src-tribisolo"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-crazy1v3": 131,
+    "pvp-src-tribisolo": 245
+   }
   },
   {
    "id": "pvp-reset-each",
@@ -1271,7 +2050,11 @@
     "pvp-src-crazy1v3",
     "pvp-src-crazy1700"
    ],
-   "checked": "confirmed"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-crazy1v3": 434,
+    "pvp-src-crazy1700": 408
+   }
   },
   {
    "id": "pvp-retreat-minefield",
@@ -1282,7 +2065,10 @@
    "sources": [
     "pvp-src-crazy1v3"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-crazy1v3": 634
+   }
   },
   {
    "id": "pvp-defensible-reset",
@@ -1294,7 +2080,11 @@
     "pvp-src-tribisolo",
     "pvp-src-crazy1700"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-tribisolo": 953,
+    "pvp-src-crazy1700": 165
+   }
   },
   {
    "id": "pvp-stack-heals",
@@ -1304,22 +2094,36 @@
    "text": "Start a Bandage, then use a Vita Shot on top. Do the same with a normal and a rare shield recharger. You recover much sooner.",
    "sources": [
     "pvp-src-crazy1v3",
-    "pvp-src-brad"
+    "pvp-src-brad",
+    "pvp-src-soul20",
+    "pvp-src-char"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-crazy1v3": 570,
+    "pvp-src-brad": 776,
+    "pvp-src-soul20": 254,
+    "pvp-src-char": 460
+   }
   },
   {
    "id": "pvp-health-or-shield",
    "topic": "pvp",
    "level": "beginner",
    "title": "Health or shield first?",
-   "text": "TacticalNed and Crazymrpipz start with health because it heals slowly. The written guide coe.gg prefers a recharger mid-fight. If your shield is at zero and they are on you, charge first; if you have a gap, start the health.",
+   "text": "TacticalNed, Crazymrpipz and PythoPlays start with health. The written guide coe.gg prefers a recharger mid-fight. Any shield charge at all gives full protection, so if yours is at zero and they are on you, charge first. If you have a gap, start the health.",
    "sources": [
     "pvp-src-ned",
     "pvp-src-crazy1v3",
-    "pvp-src-coe"
+    "pvp-src-coe",
+    "pvp-src-pytho"
    ],
-   "checked": "disputed"
+   "checked": "disputed",
+   "times": {
+    "pvp-src-ned": 519,
+    "pvp-src-crazy1v3": 601,
+    "pvp-src-pytho": 34
+   }
   },
   {
    "id": "pvp-stop-greed",
@@ -1330,7 +2134,10 @@
    "sources": [
     "pvp-src-deridec"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-deridec": 1278
+   }
   },
   {
    "id": "pvp-svs-gone",
@@ -1339,8 +2146,7 @@
    "title": "Solo vs Squads was removed",
    "text": "Update 2.0 took it out on 8 October 2026. Ignore guides that tell you to pick it for bonus XP.",
    "sources": [
-    "pvp-src-off20",
-    "pvp-src-ratwatch"
+    "pvp-src-off20"
    ],
    "checked": "confirmed"
   },
@@ -1354,7 +2160,11 @@
     "pvp-src-tribiteam",
     "pvp-src-lyric"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-tribiteam": 63,
+    "pvp-src-lyric": 432
+   }
   },
   {
    "id": "pvp-one-takes-aggro",
@@ -1366,7 +2176,11 @@
     "pvp-src-soul",
     "pvp-src-lyric"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-soul": 34,
+    "pvp-src-lyric": 1229
+   }
   },
   {
    "id": "pvp-flank-pinch",
@@ -1378,19 +2192,27 @@
     "pvp-src-tribiteam",
     "pvp-src-soul"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-tribiteam": 953,
+    "pvp-src-soul": 258
+   }
   },
   {
    "id": "pvp-stack-or-split",
    "topic": "squad",
    "level": "advanced",
    "title": "Stay together or spread out?",
-   "text": "ZLANER says his team only dies when it splits. JesseKazam wants a small split while healing or holding, so one grenade cannot hit all three. Both work together: push as a group, hold a few metres apart.",
+   "text": "ZLANER says the team only dies when it splits. JesseKazam wants a small split while healing or holding, so one grenade cannot hit all three. Both work together: push as a group, hold a few metres apart.",
    "sources": [
     "pvp-src-zlaner",
     "pvp-src-jesse"
    ],
-   "checked": "disputed"
+   "checked": "disputed",
+   "times": {
+    "pvp-src-zlaner": 111,
+    "pvp-src-jesse": 701
+   }
   },
   {
    "id": "pvp-downed-helps",
@@ -1403,7 +2225,11 @@
     "pvp-src-soul",
     "pvp-src-off20"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-lyric": 1131,
+    "pvp-src-soul": 679
+   }
   },
   {
    "id": "pvp-dont-overfinish",
@@ -1416,7 +2242,12 @@
     "pvp-src-ned",
     "pvp-src-crazy1700"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-jesse": 638,
+    "pvp-src-ned": 588,
+    "pvp-src-crazy1700": 338
+   }
   },
   {
    "id": "pvp-push-a-knock",
@@ -1428,7 +2259,11 @@
     "pvp-src-crazyteam",
     "pvp-src-tribiteam"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-crazyteam": 193,
+    "pvp-src-tribiteam": 135
+   }
   },
   {
    "id": "pvp-always-grey",
@@ -1440,7 +2275,11 @@
     "pvp-src-geck0",
     "pvp-src-legacy"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-geck0": 67,
+    "pvp-src-legacy": 34
+   }
   },
   {
    "id": "pvp-speak-from-cover",
@@ -1451,7 +2290,10 @@
    "sources": [
     "pvp-src-geck0"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-geck0": 132
+   }
   },
   {
    "id": "pvp-watch-hands",
@@ -1463,7 +2305,11 @@
     "pvp-src-geck0",
     "pvp-src-legacy"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-geck0": 196,
+    "pvp-src-legacy": 98
+   }
   },
   {
    "id": "pvp-rat-signs",
@@ -1475,7 +2321,11 @@
     "pvp-src-cyficy",
     "pvp-src-legacy"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-cyficy": 200,
+    "pvp-src-legacy": 67
+   }
   },
   {
    "id": "pvp-third-person-safer",
@@ -1487,7 +2337,11 @@
     "pvp-src-geck0",
     "pvp-src-cyficy"
    ],
-   "checked": "disputed"
+   "checked": "disputed",
+   "times": {
+    "pvp-src-geck0": 459,
+    "pvp-src-cyficy": 67
+   }
   },
   {
    "id": "pvp-keep-distance",
@@ -1498,7 +2352,10 @@
    "sources": [
     "pvp-src-geck0"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-geck0": 490
+   }
   },
   {
    "id": "pvp-announce-extract",
@@ -1509,7 +2366,10 @@
    "sources": [
     "pvp-src-geck0"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-geck0": 527
+   }
   },
   {
    "id": "pvp-leave-politely",
@@ -1520,7 +2380,10 @@
    "sources": [
     "pvp-src-geck0"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-geck0": 393
+   }
   },
   {
    "id": "pvp-matchmaking",
@@ -1529,11 +2392,15 @@
    "title": "Your habits shape who you meet",
    "text": "Matchmaking looks at how you treat others over time, not one kill or your loadout. It is a sliding scale, so no raid is guaranteed friendly. Since 1.36.0 solo, duo and trio are tracked separately.",
    "sources": [
+    "pvp-src-offmm",
+    "pvp-src-off136",
     "pvp-src-myths",
-    "pvp-src-ratwatch",
     "pvp-src-alcurist"
    ],
-   "checked": "confirmed"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-alcurist": 131
+   }
   },
   {
    "id": "pvp-self-defence",
@@ -1542,8 +2409,8 @@
    "title": "Shooting back should not hurt you",
    "text": "From 28 July 2026 only fights you start count. Embark called it a trial, and I found no later note making it permanent.",
    "sources": [
-    "pvp-src-radar",
-    "pvp-src-ratwatch"
+    "pvp-src-off139",
+    "pvp-src-radar"
    ],
    "checked": "confirmed"
   },
@@ -1568,53 +2435,856 @@
    "sources": [
     "pvp-src-musicraft"
    ],
-   "checked": "single-source"
+   "checked": "single-source",
+   "times": {
+    "pvp-src-musicraft": 0
+   }
   },
   {
    "id": "pvp-settings-view",
    "topic": "settings",
    "level": "beginner",
-   "title": "Settings one PvP player uses",
-   "text": "Foliage low, shadows high, effects low, in-raid music off. Foliage on low avoids extra cover for enemies on your screen. October 2026.",
+   "title": "Foliage and shadow settings are disputed",
+   "text": "Jussyowl uses low foliage, high shadows, low effects and no in-raid music. Other guides disagree: some want low shadows, and one says low foliage no longer helps you see. Start with high shadows and choose foliage by how the game runs.",
    "sources": [
     "pvp-src-jussy"
    ],
-   "checked": "single-source"
+   "checked": "disputed",
+   "times": {
+    "pvp-src-jussy": 35
+   }
   },
   {
    "id": "pvp-medium-shield",
    "topic": "pvp",
    "level": "beginner",
-   "title": "Medium Shield is the safe default",
-   "text": "A Medium Shield is the common pick for its balance. Heavy improved in 2.0 and 2.3.0 (10% slowdown, 90 charge) and suits holding a position.",
+   "title": "Medium or Heavy Shield?",
+   "text": "Heavy won many players over after 2.0 and 2.3.0: it blocks 52.5% against 42.5% and holds 90 charge against 70. The price is 10% slower movement, more rechargers, and only four augments that fit it. Pick Medium if you want speed or the Survivor augment.",
    "sources": [
+    "pvp-src-crazyheavy",
+    "pvp-src-shady",
+    "pvp-src-monkey",
+    "pvp-src-millheavy",
+    "pvp-src-off23",
+    "pvp-src-waug",
     "pvp-src-timesaver",
-    "pvp-src-brad",
     "pvp-src-bent"
    ],
-   "checked": "confirmed"
+   "checked": "disputed",
+   "times": {
+    "pvp-src-crazyheavy": 31,
+    "pvp-src-shady": 27,
+    "pvp-src-monkey": 30,
+    "pvp-src-millheavy": 1598,
+    "pvp-src-bent": 67
+   }
   },
   {
    "id": "pvp-green-not-free",
    "topic": "pvp",
    "level": "beginner",
    "title": "Build a cheap kit, not a free one",
-   "text": "A free loadout has weak healing and no safe pocket. A cheap kit of your own fixes both. Reported March 2026, so check the current free kit.",
+   "text": "A free loadout has no safe pocket and fits only a Light Shield. A cheap kit of your own can have both a safe pocket and better healing.",
    "sources": [
-    "pvp-src-potenza"
+    "pvp-src-potenza",
+    "pvp-src-waug"
    ],
-   "checked": "single-source"
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-potenza": 65
+   }
   },
   {
    "id": "pvp-shotgun-body",
    "topic": "combat",
    "level": "beginner",
    "title": "Aim shotguns at the chest",
-   "text": "Il Toro and Vulcano were reported to have no headshot bonus. Anvil, Ferro and Osprey reward headshots most. November 2025.",
+   "text": "Il Toro and Vulcano do no extra damage to the head, so aim for the middle of the body. Most other guns do reward headshots: 2.5 times the damage for Anvil, Ferro, Kettle, Hairpin and Burletta, and 2 times for Osprey.",
    "sources": [
-    "pvp-src-takibo"
+    "pvp-src-soul20",
+    "pvp-src-wtoro",
+    "pvp-src-wvulc",
+    "pvp-src-wweap"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-soul20": 37
+   }
+  },
+  {
+   "id": "pvp-decide-fast",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Two teams on you: decide fast",
+   "text": "When you notice a second team, pick at once: finish the first, or leave. Waiting to see what happens puts you between them.",
+   "sources": [
+    "pvp-src-crazy350"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-crazy350": 364
+   }
+  },
+  {
+   "id": "pvp-crack-before-drop",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Break the shield before you leave high ground",
+   "text": "Use your height to break the shield first, then drop on them. Jumping down on a healthy player gives your advantage away.",
+   "sources": [
+    "pvp-src-crazyduel"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-crazyduel": 161
+   }
+  },
+  {
+   "id": "pvp-open-ground",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Keep a barricade ready in the open",
+   "text": "Have a Barricade Kit in a quick slot when you cross open ground. It becomes cover where there is none, and MarkPoint shows it can go down during a slide.",
+   "sources": [
+    "pvp-src-gamerch",
+    "pvp-src-markp"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-gamerch": 203,
+    "pvp-src-markp": 0
+   }
+  },
+  {
+   "id": "pvp-late-spawn",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Check how much raid time is left",
+   "text": "If you join with time already missing, others have had time to set up. Expect the good spots to be held.",
+   "sources": [
+    "pvp-src-saucy"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-saucy": 912
+   }
+  },
+  {
+   "id": "pvp-stella-moves",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Stella Montis: keep moving and learn the routes",
+   "text": "PythoPlays says people can reach you from any side there, and so can you reach them. Learn how the rooms connect, and when someone tries to pin you in a corner, move round behind them.",
+   "sources": [
+    "pvp-src-pytho"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-pytho": 178
+   }
+  },
+  {
+   "id": "pvp-less-movement",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Do not roll when you are already winning",
+   "text": "Extra rolls and slides cost shots and stamina. Cover, awareness and aim win more fights than fancy movement. Use movement to reach cover or finish a push.",
+   "sources": [
+    "pvp-src-crazyduel",
+    "pvp-src-mental",
+    "pvp-src-ronin"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-crazyduel": 68,
+    "pvp-src-mental": 233,
+    "pvp-src-ronin": 37
+   }
+  },
+  {
+   "id": "pvp-slide-speed",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Get up to speed before you slide",
+   "text": "Slide in the first step of a sprint and it stops short. Run a moment first. Hold crouch instead of tapping it for the longest slide downhill.",
+   "sources": [
+    "pvp-src-ronin"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-ronin": 263
+   }
+  },
+  {
+   "id": "pvp-uphill-roll",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Uphill, roll. Do not slide",
+   "text": "A slide dies on a slope and leaves you standing still. A dodge roll still works uphill.",
+   "sources": [
+    "pvp-src-ronin"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-ronin": 197
+   }
+  },
+  {
+   "id": "pvp-long-roll",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "A roll from a sprint goes further",
+   "text": "Tap sprint before you roll for the long version. It costs more stamina than the short one.",
+   "sources": [
+    "pvp-src-ronin",
+    "pvp-src-soul20"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-ronin": 527,
+    "pvp-src-soul20": 131
+   }
+  },
+  {
+   "id": "pvp-empty-roll",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Never roll on an empty stamina bar",
+   "text": "You get a slow, heavy roll and are still easy to hit. Keep enough for one proper roll at all times.",
+   "sources": [
+    "pvp-src-ronin"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-ronin": 622
+   }
+  },
+  {
+   "id": "pvp-roll-cancels-reload",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "A roll cancels a reload",
+   "text": "If someone pushes while you reload with rounds left, roll and you can fire again. Recorded in November 2025.",
+   "sources": [
+    "pvp-src-ronin"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-ronin": 784
+   }
+  },
+  {
+   "id": "pvp-roll-past-aim",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Up close, roll past them",
+   "text": "At very close range, shoot, then roll past or behind them so they must turn right round. You can do this once or twice before your stamina is gone.",
+   "sources": [
+    "pvp-src-crazyduel",
+    "pvp-src-ronin"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-crazyduel": 462,
+    "pvp-src-ronin": 655
+   }
+  },
+  {
+   "id": "pvp-roll-button",
+   "topic": "settings",
+   "level": "beginner",
+   "title": "Put roll on a mouse button",
+   "text": "A side button lets you roll any way while your fingers stay on the movement keys. Crazymrpipz does the same with slide.",
+   "sources": [
+    "pvp-src-ronin",
+    "pvp-src-crazy350"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-ronin": 456,
+    "pvp-src-crazy350": 632
+   }
+  },
+  {
+   "id": "pvp-circle-crosshair",
+   "topic": "settings",
+   "level": "beginner",
+   "title": "Use a circle crosshair",
+   "text": "A circle grows and shrinks with your spread, so you can see when a shot will be accurate. SaucySurg uses bright green so it stands out.",
+   "sources": [
+    "pvp-src-soul20",
+    "pvp-src-saucy"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-soul20": 192,
+    "pvp-src-saucy": 34
+   }
+  },
+  {
+   "id": "pvp-breach-side",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Open doors and crates from the side",
+   "text": "Stand to the side while you breach or loot. The camera can then watch behind you while your body is busy.",
+   "sources": [
+    "pvp-src-markp",
+    "pvp-src-epitomy"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-markp": 298,
+    "pvp-src-epitomy": 259
+   }
+  },
+  {
+   "id": "pvp-arc-alert",
+   "topic": "stealth",
+   "level": "advanced",
+   "title": "Angry machines point to players",
+   "text": "If machines nearby start hunting and it is not you, somebody is there. Machine noise also covers your own footsteps.",
+   "sources": [
+    "pvp-src-klerify"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-klerify": 239
+   }
+  },
+  {
+   "id": "pvp-grenade-numbers",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Which grenade hits hardest?",
+   "text": "Damage to a player: Trigger 'Nade 90, Heavy Fuze 80, Snap Blast 70, Light Impact 30. The first three reach 7.5 m, Light Impact only 2.5 m. No single one of them knocks a player who is at full health.",
+   "sources": [
+    "pvp-src-wtrig",
+    "pvp-src-wheavyf",
+    "pvp-src-wsnapb"
    ],
    "checked": "single-source"
+  },
+  {
+   "id": "pvp-grenade-distract",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Grenade one side, push the other",
+   "text": "Throw a grenade to where they will look or run from, then come round the opposite side.",
+   "sources": [
+    "pvp-src-crazyduel"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-crazyduel": 258
+   }
+  },
+  {
+   "id": "pvp-drop-behind",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Chased? Drop a grenade behind you",
+   "text": "Let a fused grenade fall at your feet as you run. Chasers must stop or run into it.",
+   "sources": [
+    "pvp-src-crazy350"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-crazy350": 499
+   }
+  },
+  {
+   "id": "pvp-smoke-decoy",
+   "topic": "extraction",
+   "level": "advanced",
+   "title": "Send the smoke somewhere else",
+   "text": "When you head for an extraction, throw one smoke in another direction. People watch the smoke, not you.",
+   "sources": [
+    "pvp-src-char"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-char": 129
+   }
+  },
+  {
+   "id": "pvp-fire-mines",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Clear mines with a Blaze Grenade",
+   "text": "Char shows a Blaze Grenade setting off mines, so it can open a trapped doorway.",
+   "sources": [
+    "pvp-src-char"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-char": 34
+   }
+  },
+  {
+   "id": "pvp-jolt-mine",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "What a Jolt Mine does",
+   "text": "It goes off one second after being tripped and stuns players within 5 m for four seconds. That is long enough to be knocked, so put one behind you when you hold a room.",
+   "sources": [
+    "pvp-src-wjolt"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-two-hooks",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Snap Hook or Grappling Hook?",
+   "text": "They have separate cooldowns, so you can carry both. The Snap Hook reaches 18 m. The Grappling Hook reaches about 20 m and lasts for more uses, but it uses your stamina.",
+   "sources": [
+    "pvp-src-diggrap",
+    "pvp-src-timesaus",
+    "pvp-src-wsnap",
+    "pvp-src-wgrap"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-diggrap": 35,
+    "pvp-src-timesaus": 102
+   }
+  },
+  {
+   "id": "pvp-hook-ledge",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Getting onto a ledge with a hook",
+   "text": "With the Snap Hook, hold jump and back together to swing clear of the edge and land on top. With the Grappling Hook, do not press jump at the top. Keep climbing until you are standing.",
+   "sources": [
+    "pvp-src-jonny",
+    "pvp-src-timesaus"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-jonny": 182,
+    "pvp-src-timesaus": 338
+   }
+  },
+  {
+   "id": "pvp-tether-fall",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "A Tether Launcher can save a falling teammate",
+   "text": "Diggy shows that linking to a falling teammate cancels their fall damage. Shown once in October 2026, so test it before you trust it.",
+   "sources": [
+    "pvp-src-digmech"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-digmech": 101
+   }
+  },
+  {
+   "id": "pvp-zip-early",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Get off a zip line before the top",
+   "text": "Climb off just below the top so you do not arrive where people are aiming. SaucySurg also drops most of the way down and grabs the line late, to make less noise.",
+   "sources": [
+    "pvp-src-char",
+    "pvp-src-saucy"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-char": 64,
+    "pvp-src-saucy": 200
+   }
+  },
+  {
+   "id": "pvp-safekeeper",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Losing? Put your best gun in the safe pocket",
+   "text": "The Safekeeper augment has a safe pocket that takes any item, including a gun. iDentity stores an amplified gun there when a fight goes wrong. It is only one pocket.",
+   "sources": [
+    "pvp-src-identity",
+    "pvp-src-waug"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-identity": 119
+   }
+  },
+  {
+   "id": "pvp-spare-shield",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Carry a spare shield to swap",
+   "text": "Two players swap in a charged spare instead of waiting for a recharger. It costs bag space and weight. Both clips are from before update 2.0, so try it safely first.",
+   "sources": [
+    "pvp-src-epitomy",
+    "pvp-src-markp"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-epitomy": 0,
+    "pvp-src-markp": 457
+   }
+  },
+  {
+   "id": "pvp-heal-numbers",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Know how fast your healing works",
+   "text": "Bandage: 20 health over 10 seconds. Herbal Bandage: 35 over 10. Vita Shot: 50 after 4 seconds. Shield Recharger: 40 charge over 10 seconds after a 2 second use. Surge Shield Recharger: 50 charge after 5 seconds.",
+   "sources": [
+    "pvp-src-wheal",
+    "pvp-src-wsurge"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-zip-heal",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "You can heal on a zip line",
+   "text": "Start a bandage before a long ride so the travel time is not wasted. Do this only if nobody is watching the line.",
+   "sources": [
+    "pvp-src-markp"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-markp": 64
+   }
+  },
+  {
+   "id": "pvp-no-instant-reknock",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "Revived players get a moment of safety",
+   "text": "Update 2.6.0 stopped enemies from knocking out a player straight after a Defibrillator revive. So deal with the helper first instead of shooting the person who just got up.",
+   "sources": [
+    "pvp-src-off26"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-learn-from-loss",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Ask one question after every loss",
+   "text": "\"What could I have done better?\" Wrong time to peek, no smoke, no high ground? Fix one thing at a time instead of calling it bad luck.",
+   "sources": [
+    "pvp-src-mental"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-mental": 264
+   }
+  },
+  {
+   "id": "pvp-practise-cheap",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Practise fighting with kits you can lose",
+   "text": "Take free or cheap kits and look for fights on purpose. Expect to lose at first. A few minutes in an aim trainer beforehand also helped this player.",
+   "sources": [
+    "pvp-src-crazy350",
+    "pvp-src-mental"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-crazy350": 65,
+    "pvp-src-mental": 427
+   }
+  },
+  {
+   "id": "pvp-who-started",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "What counts as starting a fight",
+   "text": "The side that hits first started it. If anyone hits your squad first, your whole squad is defending. Joining a fight between others counts as starting. Long firefights weigh more than one stray hit.",
+   "sources": [
+    "pvp-src-off139"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-squad-shared",
+   "topic": "squad",
+   "level": "beginner",
+   "title": "Your teammates affect your matchmaking",
+   "text": "Embark says everybody in the squad adds to the picture, so an aggressive friend matters. Looting a player who is already knocked does not count against you.",
+   "sources": [
+    "pvp-src-offmm"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-ceasefire-griefers",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Ceasefire is not the same as safe",
+   "text": "Players cannot shoot you there, but Raider Logic passes on complaints about people throwing Lure Grenades so that machines finish downed players. If a machine downs you, lie still at first, because it can shoot you again when you crawl.",
+   "sources": [
+    "pvp-src-raiderl"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-raiderl": 315
+   }
+  },
+  {
+   "id": "pvp-skills-mobility",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "Put your first points in Mobility",
+   "text": "lyr1c fills the Mobility branch before the others for fighting. Fallout Plays says Youthful Lungs, one point for more stamina, belongs in every build.",
+   "sources": [
+    "pvp-src-lyrskill",
+    "pvp-src-fallskill"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-lyrskill": 264,
+    "pvp-src-fallskill": 696
+   }
+  },
+  {
+   "id": "pvp-bull-rush",
+   "topic": "skills",
+   "level": "advanced",
+   "title": "Bull Rush knocks people over",
+   "text": "Put your gun away and sprint into someone. It knocks them back and stuns them briefly. lyr1c likes it in trios, where a teammate can shoot.",
+   "sources": [
+    "pvp-src-fallskill",
+    "pvp-src-lyrskill"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-fallskill": 660,
+    "pvp-src-lyrskill": 828
+   }
+  },
+  {
+   "id": "pvp-weapon-bash",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "Skip Weapon Bash for fighting players",
+   "text": "In an October 2026 test it still took about eight hits to knock someone.",
+   "sources": [
+    "pvp-src-fallskill"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-fallskill": 559
+   }
+  },
+  {
+   "id": "pvp-turtle-crawl",
+   "topic": "skills",
+   "level": "advanced",
+   "title": "Turtle Crawl keeps you alive when downed",
+   "text": "In one test a downed player with it needed six Ferro shots to finish instead of four. Best in a squad that can revive you.",
+   "sources": [
+    "pvp-src-fallskill"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-fallskill": 1631
+   }
+  },
+  {
+   "id": "pvp-fumes-weaker",
+   "topic": "skills",
+   "level": "advanced",
+   "title": "Sprinting On Fumes got weaker",
+   "text": "Since update 2.1.0 you cannot use stamina items while its cooldown runs. Diggy says it now gets him killed more often. Older guides that call it a must are out of date.",
+   "sources": [
+    "pvp-src-off21",
+    "pvp-src-digsoon"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-digsoon": 468
+   }
+  },
+  {
+   "id": "pvp-minesweeper",
+   "topic": "skills",
+   "level": "advanced",
+   "title": "Minesweeper lets you disarm mines",
+   "text": "Useful against people who trap doors and zip lines. You still have to notice the mine first.",
+   "sources": [
+    "pvp-src-fallskill"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-fallskill": 1421
+   }
+  },
+  {
+   "id": "pvp-used-to-weight",
+   "topic": "skills",
+   "level": "beginner",
+   "title": "Used To The Weight is for Medium and Heavy",
+   "text": "It reduces shield slowdown. A Light Shield has none, so the points do nothing with it.",
+   "sources": [
+    "pvp-src-fallskill"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-fallskill": 33
+   }
+  },
+  {
+   "id": "pvp-heavy-extra-shot",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "A Heavy Shield costs them one more shot",
+   "text": "Anvil and Ferro body shots go from 4 on a Medium Shield to 5 on a Heavy, and headshots from 2 to 3. Players measured the same Anvil numbers in the game.",
+   "sources": [
+    "pvp-src-millheavy",
+    "pvp-src-fallamp",
+    "pvp-src-wweap"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-millheavy": 303,
+    "pvp-src-fallamp": 131
+   }
+  },
+  {
+   "id": "pvp-mag-too-small",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "One small magazine will not knock them",
+   "text": "With body shots on a Medium Shield, a level 1 Rattler needs 15 rounds but holds 12, Bobcat needs 22 and holds 20, Canto needs 21 and holds 18. Fit an extended magazine or hit the head.",
+   "sources": [
+    "pvp-src-wweap",
+    "pvp-src-timesaver"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-slug-toro",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Slug Il Toro: two body shots",
+   "text": "An amplified Il Toro with Slug Rounds knocks a Medium Shield in 2 hits instead of 3, and a Heavy in 3. It fires one slug, so you have to aim it.",
+   "sources": [
+    "pvp-src-fallamp",
+    "pvp-src-shady",
+    "pvp-src-wtoro"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-fallamp": 1126,
+    "pvp-src-shady": 27
+   }
+  },
+  {
+   "id": "pvp-amplified-picks",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Amplified guns worth the cost against players",
+   "text": "Il Toro and Canto are on both testers' lists. Fallout Plays rates the slug Il Toro best and calls the anti-shield Kettle bad. Crazymrpipz also likes the Rattler.",
+   "sources": [
+    "pvp-src-fallamp",
+    "pvp-src-crazyamp"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-fallamp": 1075,
+    "pvp-src-crazyamp": 443
+   }
+  },
+  {
+   "id": "pvp-burletta",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Burletta: strong close, weak far",
+   "text": "ZLANER and Fallout Plays both rate the amplified version up close. In tests by Fallout Plays, full auto was fastest against a Light Shield and burst against a Medium. ZLANER says it loses to a Bobcat at range. The level 1 magazine is 12 and a Medium Shield takes 13 body shots.",
+   "sources": [
+    "pvp-src-zlanburl",
+    "pvp-src-fallamp",
+    "pvp-src-wweap"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-zlanburl": 688,
+    "pvp-src-fallamp": 534
+   }
+  },
+  {
+   "id": "pvp-bantam-range",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "How to use the Bantam",
+   "text": "At level 4, hip-fire within 3 m, slow down at 5 m, and from about 10 m aim and crouch. Do not bother past 25 m. Millzaa also crouches to tighten the shots.",
+   "sources": [
+    "pvp-src-eloc",
+    "pvp-src-millbant"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-eloc": 130,
+    "pvp-src-millbant": 229
+   }
+  },
+  {
+   "id": "pvp-stiletto-debate",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Is the Stiletto good?",
+   "text": "Millzaa prefers it to the Renegade because it is cheaper, better up close and forgives a miss. ShinyaTheNinja tested it in December and calls it bad because its aim spreads so fast. Try it before you build a kit around it.",
+   "sources": [
+    "pvp-src-millstil",
+    "pvp-src-shinstil"
+   ],
+   "checked": "disputed",
+   "times": {
+    "pvp-src-millstil": 2121,
+    "pvp-src-shinstil": 2911
+   }
+  },
+  {
+   "id": "pvp-torrente-bobcat",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Torrente can beat the Bobcat up close",
+   "text": "On paper it knocks a Medium Shield slightly sooner and holds 60 rounds. But it spreads more, so it needs very short range.",
+   "sources": [
+    "pvp-src-shintorr",
+    "pvp-src-wweap"
+   ],
+   "checked": "confirmed",
+   "times": {
+    "pvp-src-shintorr": 0
+   }
+  },
+  {
+   "id": "pvp-legendary-pvp",
+   "topic": "combat",
+   "level": "advanced",
+   "title": "Do not bring legendary guns to fight players",
+   "text": "FadeClippedYou tried three in PvP. The Jupiter was worst, the Equalizer's charge-up got them killed, and the Aphelion was better but also has to charge. They are expensive to lose.",
+   "sources": [
+    "pvp-src-fadeleg"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-fadeleg": 380
+   }
+  },
+  {
+   "id": "pvp-attachment-order",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Which attachment first?",
+   "text": "Soul Kings suggests a compensator for automatic guns, a stock for semi-automatic guns that accept one, and a choke for shotguns. December 2025.",
+   "sources": [
+    "pvp-src-soul20"
+   ],
+   "checked": "single-source",
+   "times": {
+    "pvp-src-soul20": 1020
+   }
   }
  ],
  "loadouts": [
@@ -1632,9 +3302,10 @@
     "5 Shield Rechargers",
     "Grappling Hook (optional)"
    ],
-   "notes": "Millzaa, 11 November 2026. The Ferro is there for ARC armour. The augment drops smoke when your shield breaks; Looting Mk.2 carries more instead. Millzaa says the Anvil now costs too much for this role.",
+   "notes": "Millzaa, 11 November 2026. The Ferro is there for ARC armour. The augment drops smoke when your shield breaks; Looting Mk.2 carries more instead. Millzaa says the Anvil now costs too much for this role. Not everyone agrees on the Stiletto: ShinyaTheNinja called it bad in December.",
    "sources": [
-    "pvp-src-millzaa"
+    "pvp-src-millzaa",
+    "pvp-src-shinstil"
    ]
   },
   {
@@ -1684,9 +3355,10 @@
     "Jolt or Pulse Mines",
     "Any damaging grenade"
    ],
-   "notes": "Crazymrpipz, 17 January 2026. The augment lets you recharge while moving quickly. Check it still does after later patches.",
+   "notes": "Crazymrpipz, 17 January 2026. The augment lets you use shield rechargers while running, which the wiki still lists in December 2026. It also fits a Heavy Shield.",
    "sources": [
-    "pvp-src-crazy1v3"
+    "pvp-src-crazy1v3",
+    "pvp-src-waug"
    ]
   },
   {
@@ -1704,6 +3376,22 @@
    "notes": "Potenza, 14 March 2026. For solo: 3 stacks of ammo, 2 of bandages, 1.5 of rechargers.",
    "sources": [
     "pvp-src-potenza"
+   ]
+  },
+  {
+   "id": "pvp-loadout-anvil-bantam",
+   "name": "Two-revolver kit",
+   "purpose": "Quick swaps between two heavy revolvers",
+   "items": [
+    "Anvil",
+    "Bantam",
+    "Combat Mk.3 (Flanking) augment",
+    "Light or Medium Shield"
+   ],
+   "notes": "Millzaa, 5 November 2026. The augment draws pistols and hand cannons 33% faster. Open with the Anvil, finish with the Bantam. Millzaa crouches to steady the Bantam.",
+   "sources": [
+    "pvp-src-millbant",
+    "pvp-src-waug"
    ]
   }
  ]

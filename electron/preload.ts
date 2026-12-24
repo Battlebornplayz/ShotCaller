@@ -156,6 +156,7 @@ const api: ShotCallerApi = {
   getFortniteDisplays: () => ipcRenderer.invoke(IPC.fortniteDisplays),
   getArcLive: () => ipcRenderer.invoke(IPC.arcLiveGet),
   onArcLive: (cb) => on(IPC.arcLiveChanged, cb),
+  getArcConditions: () => ipcRenderer.invoke(IPC.arcConditions),
   openArcShots: () => ipcRenderer.invoke(IPC.arcOpenShots),
   getDbd: () => ipcRenderer.invoke(IPC.dbdGet),
   onDbd: (cb) => on(IPC.dbdChanged, cb),

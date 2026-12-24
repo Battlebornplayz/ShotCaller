@@ -978,7 +978,7 @@
    "id": "pro-guide-practice",
    "title": "Two weeks from new to dangerous",
    "level": "advanced",
-   "summary": "My suggested order for Aiden, built from the sourced tips. The plan itself is mine, not a pro's.",
+   "summary": "A suggested order for a new player, built from the sourced tips. The plan itself is Claude's, not a pro's.",
    "steps": [
     {
      "title": "Settings",
@@ -1024,7 +1024,7 @@
     },
     {
      "title": "Maze",
-     "text": "The exit is on the north side. Blue light leads on, yellow light leads back."
+     "text": "The exit is opposite the door you came in by, due north or due south. Blue light leads on, yellow light leads back. Some raids have a version where you shoot yellow buttons instead."
     },
     {
      "title": "Lasers and platforms",
@@ -1036,7 +1036,7 @@
     },
     {
      "title": "Final buttons",
-     "text": "There are six, three Anvil shots each. Put two into every one first, then finish them, so the machines arrive together."
+     "text": "There are six, three Anvil shots each. Millzaa puts two into every one first, then one more into each, so the machines arrive together (30:02 in the 23 November video)."
     },
     {
      "title": "Hide, then loot",
@@ -2260,7 +2260,7 @@
    "topic": "extraction",
    "level": "advanced",
    "title": "Find the gondola faster",
-   "text": "After you call it, the announcer gives a compass direction and it appears on your compass with a distance, about 100-150 m away. With a Grappling Hook you can ride on top when the pods are full, but you are exposed, so throw smoke first. A yellow light on the transceiver points the way too.",
+   "text": "After you call it, the announcer gives a compass direction and it appears on your compass with a distance, about 100-150 m away. When the pods are full you can ride on the roof: jump onto the middle section and climb up, or use a Grappling Hook. You are exposed there, so throw smoke first. A yellow light on the transceiver points the way too.",
    "sources": [
     "pro-src-yt-yuqli50bkaa",
     "pro-src-yt-rbzvhf9arti",
@@ -3336,7 +3336,7 @@
    "topic": "maps",
    "level": "advanced",
    "title": "Emperor: blue light on, warm light back",
-   "text": "A blue-white light marks the way deeper and a yellow light the way out. The maze exit is on the north side; Diggy says directly north or south.",
+   "text": "A blue-white light marks the way deeper and a yellow light the way out. In the door version of the maze, the exit is directly opposite the door you came in by, either due north or due south, so follow your compass. Millzaa says always north, but Diggy shows a run where it was south.",
    "sources": [
     "pro-src-yt-hf0havpm5ca",
     "pro-src-dving-emp",
@@ -3371,7 +3371,7 @@
    "topic": "maps",
    "level": "advanced",
    "title": "Emperor: Barricade Kits block lasers",
-   "text": "Put one in the laser room and walk behind it. Millzaa also uses them between two exploding containers so that one does not destroy the other.",
+   "text": "Put one in the laser room and walk behind it. Millzaa (23 November video, 23:33) also puts one between two exploding containers so that one does not set off the other. It worked on the pair they tested, but containers very close together may still go.",
    "sources": [
     "pro-src-yt-bilrvjta4bu",
     "pro-src-yt-hf0havpm5ca"
@@ -3451,7 +3451,7 @@
    "topic": "economy",
    "level": "advanced",
    "title": "Store the item, not the materials",
-   "text": "Broken Guidance Systems stack to three and recycle into four Processors each, so a stack is 12 Processors in one slot. Raider Logic does the same with a Radio for sensors and a Power Bank for batteries. Recycle at home for the full amount.",
+   "text": "Broken Guidance Systems stack to three and recycle into four Processors each, so a stack is 12 Processors in one slot. Raider Logic does the same with Broken Handheld Radios, which give three sensors each, and Power Banks for batteries. Recycle at home for the full amount.",
    "sources": [
     "pro-src-yt-agye-3dvdwa",
     "pro-src-yt-fyc8hb3ioko"
@@ -3459,7 +3459,7 @@
    "checked": "confirmed",
    "times": {
     "pro-src-yt-agye-3dvdwa": 695,
-    "pro-src-yt-fyc8hb3ioko": 242
+    "pro-src-yt-fyc8hb3ioko": 271
    }
   },
   {

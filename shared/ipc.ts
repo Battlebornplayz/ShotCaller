@@ -143,6 +143,7 @@ export const IPC = {
   fortniteDisplays: 'fortnite:displays',
   arcLiveGet: 'arc:live-get',
   arcLiveChanged: 'arc:live-changed',
+  arcConditions: 'arc:conditions',
   arcOpenShots: 'arc:open-shots',
 
   dbdGet: 'dbd:get',

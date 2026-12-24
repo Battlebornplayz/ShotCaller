@@ -378,19 +378,19 @@
   },
   {
    "id": "mq-src-yt-secret",
-   "title": "Pendola Pass unmarked loot spots (about October 2026)",
+   "title": "Pendola Pass unmarked loot spots",
    "url": "https://www.youtube.com/watch?v=RHqR-DL8Oj4",
    "kind": "video",
    "author": "Millzaa",
-   "date": null
+   "date": "2026-10-19"
   },
   {
    "id": "mq-src-yt-emperor",
-   "title": "Fallen Emperor tips and skips (about November 2026)",
+   "title": "Fallen Emperor tips and skips",
    "url": "https://www.youtube.com/watch?v=hf0HAVPM5cA",
    "kind": "video",
    "author": "Millzaa",
-   "date": null
+   "date": "2026-11-23"
   },
   {
    "id": "mq-src-yt-ptips",
@@ -402,19 +402,19 @@
   },
   {
    "id": "mq-src-yt-snow",
-   "title": "Snowblind explained (December 2026)",
+   "title": "Snowblind explained",
    "url": "https://www.youtube.com/watch?v=-lopdZeiBcI",
    "kind": "video",
    "author": "Raider Logic",
-   "date": null
+   "date": "2026-12-08"
   },
   {
    "id": "mq-src-yt-rivroute",
-   "title": "Riven Tides loot route tested over 25 raids (about November 2026)",
+   "title": "Riven Tides loot route tested over 25 raids",
    "url": "https://www.youtube.com/watch?v=r2Be0ZQk6fo",
    "kind": "video",
    "author": "Raider Logic",
-   "date": null
+   "date": "2026-11-12"
   },
   {
    "id": "mq-src-yt-rivcold",
@@ -434,11 +434,11 @@
   },
   {
    "id": "mq-src-yt-bluekeys",
-   "title": "Blue Gate key rooms (about December 2025)",
+   "title": "Blue Gate key rooms",
    "url": "https://www.youtube.com/watch?v=zWIVYvjHmZc",
    "kind": "video",
    "author": "Arekkz",
-   "date": null
+   "date": "2025-12-02"
   },
   {
    "id": "mq-src-yt-bluepuz",
@@ -466,27 +466,27 @@
   },
   {
    "id": "mq-src-yt-buried",
-   "title": "Buried City PvE loot route (about December 2025)",
+   "title": "Buried City PvE loot route",
    "url": "https://www.youtube.com/watch?v=A8Nf_ufjjpU",
    "kind": "video",
    "author": "Millzaa",
-   "date": null
+   "date": "2025-11-18"
   },
   {
    "id": "mq-src-yt-space",
-   "title": "Spaceport loot route (about December 2025)",
+   "title": "Spaceport loot route",
    "url": "https://www.youtube.com/watch?v=r3qGJKAdv5s",
    "kind": "video",
    "author": "Millzaa",
-   "date": null
+   "date": "2025-11-09"
   },
   {
    "id": "mq-src-yt-allkeys",
-   "title": "Every key room, PvE against PvP (about October 2026)",
+   "title": "Every key room, PvE against PvP",
    "url": "https://www.youtube.com/watch?v=Unr0xlbwnqk",
    "kind": "video",
    "author": "Millzaa",
-   "date": null
+   "date": "2026-10-16"
   },
   {
    "id": "mq-src-yt-caz",
@@ -1743,6 +1743,38 @@
    "kind": "article",
    "author": "Gamer Guides",
    "date": null
+  },
+  {
+   "id": "mq-src-ggwtb-riven",
+   "title": "Riven Tides key rooms",
+   "url": "https://ggwtb.com/blog/arc-raiders-riven-tides-key-room-guide-best-hotel-keys--loot-routes--secure-crane-storage",
+   "kind": "article",
+   "author": "GGWTB",
+   "date": "2026-05-09"
+  },
+  {
+   "id": "mq-src-ggwtb-augment",
+   "title": "Augment blueprint rooms",
+   "url": "https://ggwtb.com/blog/arc-raiders-best-augment-blueprint-farm-guide-stella-montis-key-rooms",
+   "kind": "article",
+   "author": "GGWTB",
+   "date": "2026-03-17"
+  },
+  {
+   "id": "mq-src-ggwtb-emperor",
+   "title": "Fallen Emperor guide",
+   "url": "https://ggwtb.com/blog/arc-raiders-fallen-emperor-guide-every-room--skip-loot-route",
+   "kind": "article",
+   "author": "GGWTB",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "mq-src-fday-107",
+   "title": "Hotel Keycard No. 107",
+   "url": "https://www.fdaytalk.com/riven-tides-hotel-keycard-no-107/",
+   "kind": "article",
+   "author": "FdayTalk",
+   "date": "2026-05-01"
   },
   {
    "id": "mq-src-quest-hatch-repairs",
@@ -3186,7 +3218,7 @@
    ],
    "tips": [
     "There are only two normal extractions, so check their shutdown timers early or carry a hatch key.",
-    "The Stacking Yard containers are the core of the most tested loot route here: one creator logged 25 raids at about 125,000 to 172,000 coins each, depending on the condition.",
+    "The Stacking Yard containers are the core of the most tested loot route here. One creator logged 25 raids, with about 167,000 coins on day raids. The night figure rests on about four raids.",
     "The Stacking Yard puzzle needs two people: four buttons, then batteries and wires to repair the lift."
    ],
    "sources": [
@@ -10514,7 +10546,7 @@
     "mq-src-wiki-extract",
     "mq-src-coe-extract"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-downed-exit",
@@ -10540,7 +10572,7 @@
     "mq-src-wiki-extract",
     "mq-src-coe-extract"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-hatch-off",
@@ -10556,7 +10588,7 @@
     "mq-src-wiki-frigate",
     "mq-src-ath-conditions"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-gondola",
@@ -10590,12 +10622,12 @@
    "id": "mq-tip-keys-pve",
    "topic": "looting",
    "level": "advanced",
-   "title": "Keys pay about the same without PvP",
-   "text": "One creator opened every key room in both modes and found normal raids only slightly better than Ceasefire. If you mostly lose keys to other players, use them under Ceasefire.",
+   "title": "Keys under Ceasefire are safer but weaker",
+   "text": "Ceasefire swaps the rarest drops for more items one tier down, so a key room is safer there but its best finds are weaker. Use a key in a normal raid if you want the rarest loot, and under Ceasefire if you mostly lose keys to other players.",
    "sources": [
-    "mq-src-yt-allkeys"
+    "mq-src-off-pve"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-testing-annex",
@@ -10615,7 +10647,7 @@
    "topic": "looting",
    "level": "advanced",
    "title": "Use the Cellar Key at Trapper's Glade",
-   "text": "The key fits two cellars. One creator rates the one at Trapper's Glade 4 out of 5 and the one by Olive Grove 1 out of 5. The video is from about December 2025.",
+   "text": "The key fits two cellars. One creator rates the one near Trapper's Glade and Raider's Refuge 4 out of 5, because it has a security locker, and the one by Olive Grove 1 out of 5. The video is from December 2025.",
    "sources": [
     "mq-src-yt-bluekeys"
    ],
@@ -10648,12 +10680,12 @@
    "topic": "looting",
    "level": "advanced",
    "title": "Start the hotel with room 107",
-   "text": "The safe in room 107 can hold the keycard for 208, so one common keycard can become two rooms.",
+   "text": "The safe in room 107 can hold the keycard for 208, so one common keycard can become two rooms. It is a chance, not a promise.",
    "sources": [
     "mq-src-yt-hotel",
-    "mq-src-fuze-riven"
+    "mq-src-fday-107"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-riven-secure",
@@ -10673,7 +10705,7 @@
    "topic": "looting",
    "level": "advanced",
    "title": "Stacking Yard container run",
-   "text": "One creator ran the Stacking Yard containers on Riven Tides 25 times and averaged about 167,000 coins by day and 125,000 at night, with around 17 springs and 4 to 5 weapon mods.",
+   "text": "One creator ran the Stacking Yard containers on Riven Tides 25 times and averaged about 167,000 coins by day. The night figure of 125,000 comes from only about four raids. Expect around 17 springs and 4 to 5 weapon mods.",
    "sources": [
     "mq-src-yt-rivroute"
    ],
@@ -10695,7 +10727,7 @@
    "topic": "looting",
    "level": "beginner",
    "title": "A simple Spaceport loot run",
-   "text": "Go through the Departure Building, then the Arrival Building, then the Shipping Warehouse lockers. Two extractions are close to the end. The video is from about December 2025.",
+   "text": "One creator loots the lockers around the Departure Building, the Arrival Building and the Shipping Warehouse. Two extractions are close by. The video is from November 2025.",
    "sources": [
     "mq-src-yt-space"
    ],
@@ -10706,7 +10738,7 @@
    "topic": "looting",
    "level": "beginner",
    "title": "A quieter Buried City loot run",
-   "text": "Grandioso Apartments, Santa Maria Houses, Red Tower, then the Plaza Rosa pharmacy. It avoids the Hospital and Town Hall crowds. The video is from about December 2025.",
+   "text": "Grandioso Apartments, Santa Maria Houses, Red Tower, then the Plaza Rosa pharmacy. It avoids the Hospital and Town Hall crowds. The video is from November 2025.",
    "sources": [
     "mq-src-yt-buried"
    ],
@@ -10757,7 +10789,7 @@
     "mq-src-wiki-snowblind",
     "mq-src-cix-huts"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-ice-doors",
@@ -10780,7 +10812,7 @@
     "mq-src-yt-ptips",
     "mq-src-cix-huts"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-snowblind-kit",
@@ -10794,7 +10826,7 @@
     "mq-src-cix-huts",
     "mq-src-coe-snow"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-detector",
@@ -10825,11 +10857,12 @@
    "topic": "arc-enemies",
    "level": "advanced",
    "title": "Barricades inside the Emperor",
-   "text": "Barricade Kits block the lasers and also stop other Raiders from following you. A grapple from the platform skips the gas room.",
+   "text": "Barricade Kits block the lasers and slow down other Raiders behind you, though they can get past with a Snap Hook. A grapple from the platform skips the gas room.",
    "sources": [
-    "mq-src-yt-emperor"
+    "mq-src-yt-emperor",
+    "mq-src-ggwtb-emperor"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "mq-tip-hidden-bunker",
@@ -10842,7 +10875,7 @@
     "mq-src-nerd-bunker",
     "mq-src-ig-bunker"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-frigate-loot",
@@ -10868,7 +10901,7 @@
     "mq-src-dataset",
     "mq-src-gr-harvester"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-quest-any-map",
@@ -10968,13 +11001,13 @@
    "id": "mq-tip-elevator-call",
    "topic": "extraction",
    "level": "beginner",
-   "title": "Calling a cargo elevator takes about 45 seconds",
-   "text": "Press the button at the gantry and hold the area for about 45 seconds. Once inside, press the second button to leave. The alarm is loud, so expect ARC and other players.",
+   "title": "Calling a cargo elevator takes time",
+   "text": "Press the button at the gantry and hold the area. One guide times the wait at about 45 seconds. Once inside, press the second button to leave. The alarm is loud, so expect ARC and other players.",
    "sources": [
-    "mq-src-wiki-extract",
-    "mq-src-coe-extract"
+    "mq-src-coe-extract",
+    "mq-src-ath-extract"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-conditions-official",
@@ -10991,8 +11024,8 @@
    "id": "mq-tip-bird-city-hours",
    "topic": "maps",
    "level": "beginner",
-   "title": "Bird City runs every second hour",
-   "text": "On the official schedule for December 23 and 24, 2026, Bird City was on Buried City every other hour. Embark can change this.",
+   "title": "Bird City runs almost every other hour",
+   "text": "On the official schedule for December 23 and 24, 2026, Bird City was on Buried City almost every other hour, with two hours in a row once. Embark can change this.",
    "sources": [
     "mq-src-off-schedule"
    ],
@@ -11081,19 +11114,20 @@
     "mq-src-pcg-scrutiny",
     "mq-src-wiki-scrutiny"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-augment-room",
    "topic": "looting",
    "level": "advanced",
-   "title": "Two rooms worth repeating for augment blueprints",
-   "text": "Creators point to the Stella Montis Security Checkpoint and the Riven Tides Secure Storage room for augment blueprints. One run often gives nothing, so think in tens of runs.",
+   "title": "A room worth repeating for augment blueprints",
+   "text": "Guides point to the Stella Montis Security Checkpoint for augment blueprints. One run often gives nothing. The Riven Tides Secure Storage room is disputed: one creator expects blueprints there and another guide found few.",
    "sources": [
     "mq-src-yt-hotel",
-    "mq-src-yt-allkeys"
+    "mq-src-ggwtb-augment",
+    "mq-src-ggwtb-riven"
    ],
-   "checked": "single-source"
+   "checked": "disputed"
   },
   {
    "id": "mq-tip-control-tower-block",
@@ -11141,7 +11175,7 @@
     "mq-src-cix-huts",
     "mq-src-hub-snow"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-emperor-snowblind",
@@ -11153,7 +11187,7 @@
     "mq-src-wiki-snowblind",
     "mq-src-cix-huts"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "mq-tip-keys-dam",
@@ -11173,7 +11207,7 @@
    "topic": "looting",
    "level": "advanced",
    "title": "Where Buried City keys fit",
-   "text": "Buried City JKV Employee Access Card (Uncommon): Fourth floor, north side of the J Kozma Ventures (Space Travel) building. Floor numbers are painted by the stairs. Buried City Residential Master Key (Uncommon): Any one of three doors: a house on Main Street, the bottom floor of Grandioso Apartments, or Mutiny Block. For the Grandioso room, drop down the lift shaft to the lower level and follow the corridor. Buried City Hospital Key (Rare): Third floor, northwest corner of the Hospital. Buried City Town Hall Key (Epic): Ground-level door on the north side of Town Hall. It opens the building.",
+   "text": "Buried City JKV Employee Access Card (Uncommon): Fourth floor, north side of the J Kozma Ventures (Space Travel) building. Floor numbers are painted by the stairs. Buried City Residential Master Key (Uncommon): Any one of three doors: a house on Main Street, the bottom floor of Grandioso Apartments, or Mutiny Block. For the Grandioso room, drop down the lift shaft to the lower level and follow the corridor. Buried City Hospital Key (Rare): Third floor, northwest corner of the Hospital. Buried City Town Hall Key (Epic): Ground-level door on the north side of Town Hall. It opens the building. Guides count the floors differently for the Hospital and J Kozma Ventures rooms.",
    "sources": [
     "mq-src-ath-reskey",
     "mq-src-gfin",
@@ -11182,7 +11216,7 @@
     "mq-src-skeeda",
     "mq-src-wiki-keys"
    ],
-   "checked": "confirmed"
+   "checked": "disputed"
   },
   {
    "id": "mq-tip-keys-spaceport",

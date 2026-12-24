@@ -657,14 +657,6 @@
       "date": "2026-03-31"
     },
     {
-      "id": "faq-src-ppc",
-      "title": "ARC Raiders joined Game Pass",
-      "url": "https://ppc.land/arc-raiders-sold-17-million-copies-then-joined-game-pass/",
-      "kind": "article",
-      "author": "PPC Land",
-      "date": "2026-12-04"
-    },
-    {
       "id": "faq-src-deck",
       "title": "Arc Raiders is now Steam Deck Verified",
       "url": "https://www.windowscentral.com/gaming/good-news-arc-raiders-is-now-steam-deck-verified-after-the-proton-10-release",
@@ -759,6 +751,14 @@
       "kind": "community",
       "author": "Steam players",
       "date": null
+    },
+    {
+      "id": "faq-src-xbox-wire",
+      "title": "Xbox Wire: ARC Raiders on Game Pass",
+      "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/",
+      "kind": "official",
+      "author": "Aleksander Grøndal, Embark Studios",
+      "date": "2026-12-03"
     }
   ],
   "faq": [
@@ -867,7 +867,7 @@
       "answer": "Yes, since December 3, 2026. Ultimate, Premium and PC Game Pass include it; Essential does not. The Deluxe upgrade needs the base game, and your progress stays on your Embark ID if you buy the game later.",
       "sources": [
         "faq-src-gamepass",
-        "faq-src-ppc"
+        "faq-src-xbox-wire"
       ],
       "checked": "confirmed"
     },
@@ -1535,10 +1535,11 @@
       "id": "faq-pass-expire",
       "topic": "economy",
       "question": "Do reward passes expire?",
-      "answer": "Frozen Trail and the Legacy passes do not. The free Flickering Flames pass ends December 28, 2026, and its project ends December 27. The premium Flickering Flames pass has no end date once you own it.",
+      "answer": "Frozen Trail and the Legacy passes do not. The free Flickering Flames pass ends December 28, 2026. Embark says its project runs until December 28 too, but the wiki says December 27, so finish it by the 27th to be safe. The premium Flickering Flames pass has no end date once you own it.",
       "sources": [
         "faq-src-ft-pass",
         "faq-src-pass29",
+        "faq-src-xbox-wire",
         "faq-src-wiki-flickering-flames-2026"
       ],
       "checked": "confirmed"

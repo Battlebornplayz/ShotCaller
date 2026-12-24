@@ -45,5 +45,7 @@ export const verdictNote = (id: string, field: string | null = null) => about(id
 /** Embark's own answer on overlays and game assistants. */
 export const ARC_RULES_URL = 'https://id.embark.games/arc-raiders/support/faq/167-common-anti-cheat-questions';
 
+export const ARC_CREDIT_LINKS = { metaforge: 'https://metaforge.app/arc-raiders', wiki: 'https://arcraiders.wiki/' };
+
 export const arcEntry = (id: string) => arcContent.entries.find((e) => e.id === id) ?? null;
 export const arcSources = (ids: string[]) => ids.flatMap((id) => arcContent.sources.find((s) => s.id === id) ?? []);

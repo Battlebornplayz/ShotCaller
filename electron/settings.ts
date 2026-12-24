@@ -12,7 +12,8 @@ import {
   type SettingsPatch,
 } from '../shared/types';
 import { DEFAULT_FORTNITE_SETTINGS } from '../shared/fortnite';
-import { DEFAULT_ARC_SETTINGS } from '../shared/arcRaiders';
+import { ARC_REGIONS, type ArcRegion } from '../shared/arcConditions';
+import { ARC_CARD_PARTS, ARC_COMPARE, DEFAULT_ARC_SETTINGS } from '../shared/arcRaiders';
 import type { AiProvider } from '../shared/ai';
 
 const DEFAULTS: Settings = {
@@ -66,6 +67,11 @@ export function isValidAccelerator(value: string): boolean {
   const keyOk = /^[A-Z0-9]$/.test(key) || /^num[0-9]$/.test(key) || isFunctionKey(key) || NAMED_KEYS.has(key);
   if (!keyOk) return false;
   return mods.length > 0 || isFunctionKey(key);
+}
+
+/** The known values in a list, in their usual order. An empty list is a choice; anything else falls back. */
+function someOf<T extends string>(value: unknown, allowed: readonly T[], fallback: T[]): T[] {
+  return Array.isArray(value) ? allowed.filter((a) => value.includes(a)) : fallback;
 }
 
 function oneOf<T extends string>(value: unknown, allowed: readonly T[], fallback: T): T {
@@ -148,6 +154,13 @@ function sanitize(input: unknown): Settings {
       modulesSafeMode: bool(mcp.modulesSafeMode, DEFAULTS.mcp.modulesSafeMode),
     },
     arc: {
+      look: oneOf(arc.look, ['neon', 'plain'], DEFAULTS.arc.look),
+      big: oneOf(arc.big, ['name', 'type'], DEFAULTS.arc.big),
+      parts: someOf(arc.parts, ARC_CARD_PARTS, DEFAULTS.arc.parts),
+      compare: someOf(arc.compare, ARC_COMPARE, DEFAULTS.arc.compare),
+      myGun: typeof arc.myGun === 'string' ? arc.myGun.slice(0, 80) : null,
+      region: typeof arc.region === 'string' && Object.hasOwn(ARC_REGIONS, arc.region) ? (arc.region as ArcRegion) : null,
+      setupDone: bool(arc.setupDone, DEFAULTS.arc.setupDone),
       screenReader: bool(arc.screenReader, DEFAULTS.arc.screenReader),
       recorder: bool(arc.recorder, DEFAULTS.arc.recorder),
       level: finite(arc.level) && arc.level >= 1 ? Math.min(999, Math.round(arc.level)) : null,

@@ -47,7 +47,8 @@ import { getMapImage } from './fortnite/seasonMap';
 import { listDisplays, showFortniteMonitor } from './fortnite/monitorWindow';
 import { getShop, getStats, refreshStats, searchCosmetics, setApiKey } from './fortnite/online';
 import { searchSteamApps } from './steamPublic';
-import { arcContent, ARC_RULES_URL } from '../games/arc-raiders/content';
+import { arcContent, ARC_CREDIT_LINKS, ARC_RULES_URL } from '../games/arc-raiders/content';
+import { getArcConditions } from './arc/conditions';
 import { getArcLive, openArcShots } from './arc/screenReader';
 import { deleteDbdBuild, getDbdData, getDbdNews, getDbdPopular, getDbdState, refreshDbdData, saveDbdBuild, updateDbdSettings } from './dbd';
 import {
@@ -322,6 +323,7 @@ export function registerIpc(h: IpcHandlers): void {
   ipcMain.handle(IPC.fortniteSquadLeave, () => leaveSquad());
   ipcMain.handle(IPC.fortniteDisplays, () => listDisplays());
   ipcMain.handle(IPC.arcLiveGet, () => getArcLive());
+  ipcMain.handle(IPC.arcConditions, () => getArcConditions(getSettings().arc.region));
   ipcMain.handle(IPC.arcOpenShots, () => openArcShots());
   ipcMain.handle(IPC.dbdGet, () => getDbdState());
   ipcMain.handle(IPC.dbdData, () => getDbdData());
@@ -341,7 +343,7 @@ export function registerIpc(h: IpcHandlers): void {
   // Links out: Steam pages and web searches only.
   const ALLOWED_HOSTS = new Set(['steamcommunity.com', 'store.steampowered.com', 'www.google.com', 'www.youtube.com', 'store.epicgames.com']);
   // The guide's own sources, exact addresses only.
-  const GUIDE_LINKS = new Set([ARC_RULES_URL, ...arcContent.sources.map((s) => s.url)].map((u) => new URL(u).toString()));
+  const GUIDE_LINKS = new Set([ARC_RULES_URL, ...Object.values(ARC_CREDIT_LINKS), ...arcContent.sources.map((s) => s.url)].map((u) => new URL(u).toString()));
   ipcMain.handle(IPC.openExternal, (_e, url: unknown) => {
     try {
       const u = new URL(str(url, 2000));

@@ -137,3 +137,103 @@ button.arc-tile:focus-visible {
   width: 2px;
   background: var(--text);
 }
+
+/* Setup: choices on the left, the card they make on the right. */
+.arc-setup {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+.arc-choice {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 13.5px;
+}
+.arc-choice legend {
+  padding: 0 0 6px;
+  font-weight: 700;
+}
+.arc-choice label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Names, and the neon look: a night-city sunset, with one color per gun type. */
+.arc-name {
+  display: block;
+  color: var(--muted);
+}
+.arc-name.big {
+  color: var(--text);
+  font-weight: 800;
+  line-height: 1.2;
+}
+.arc-name.type {
+  font-weight: 800;
+}
+.arc-look {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.arc-look .segmented {
+  flex-wrap: wrap;
+}
+.arc-look.neon {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border-left: 4px solid var(--gun, #ff5fc4);
+  background: linear-gradient(140deg, #3a1260 0%, #7a1c6b 55%, #b5476a 100%);
+}
+.arc-look.neon .muted {
+  color: #ecd3f5;
+}
+.arc-look.neon .arc-name.big {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.arc-look.neon .arc-name.type {
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
+}
+.arc-look.neon .arc-bar-track {
+  background: rgba(0, 0, 0, 0.35);
+}
+.arc-look .arc-bar {
+  grid-template-columns: 112px minmax(0, 1fr) 84px;
+}
+.arc.neon {
+  --arc: #ff5fc4;
+}
+.arc.neon > .card {
+  border-image: none;
+  background: linear-gradient(160deg, rgba(122, 28, 107, 0.34), rgba(58, 18, 96, 0.3) 45%, var(--card));
+}
+
+.arc-versus {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.arc-versus > div {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 8px;
+}
+.arc-versus .better,
+.arc-versus .worse {
+  display: block;
+  font-weight: 600;
+}
+.arc-versus .better {
+  color: var(--green);
+}
+.arc-versus .worse {
+  color: var(--gold);
+}

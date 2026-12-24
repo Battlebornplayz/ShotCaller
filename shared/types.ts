@@ -3,6 +3,7 @@
 import type { ModulesApi } from './modules';
 import type { MatchRecord, ScreenPreview, ScreenReadStatus, SkillshotData, SkillshotLiveState } from './skillshot';
 import type { SkillCollection } from './skillshotCollection';
+import type { ArcConditions } from './arcConditions';
 import type { ArcLiveState, ArcSettings } from './arcRaiders';
 import type { DbdData, DbdPatchNote, DbdPopularList, DbdSettingsPatch, DbdState } from './dbd';
 import type { AiChatState, AiCliInfo, AiClient, AiProvider, McpInfo } from './ai';
@@ -733,6 +734,8 @@ export interface ShotCallerApi extends ModulesApi {
   getArcLive(): Promise<ArcLiveState>;
   onArcLive(callback: (state: ArcLiveState) => void): Unsubscribe;
   openArcShots(): Promise<void>;
+  /** Which condition is on which map, for the region in the settings. */
+  getArcConditions(): Promise<ArcConditions | null>;
   /** Opens the second-monitor map window now. */
   showFortniteMonitor(): Promise<void>;
   getFortniteStats(): Promise<FnStatsState>;

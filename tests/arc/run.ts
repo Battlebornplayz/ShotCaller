@@ -1,6 +1,20 @@
 import assert from 'node:assert/strict';
 import { arcContent, arcShop } from '../../games/arc-raiders/content';
-import { applyVerdicts, arcStatus, checkArcContent, compareSentence, compareWeapon, findOnScreen, mergeArcContent, searchArc, shopFor, unlocksAt, type ArcEntry } from '../../shared/arcRaiders';
+import { ceasefire, conditionsNow, kitAdvice, readConditions } from '../../shared/arcConditions';
+import {
+  applyVerdicts,
+  arcStatus,
+  checkArcContent,
+  compareAll,
+  compareSentence,
+  compareWeapon,
+  findOnScreen,
+  mergeArcContent,
+  searchArc,
+  shopFor,
+  unlocksAt,
+  type ArcEntry,
+} from '../../shared/arcRaiders';
 
 /** ARC Raiders guide (npm run test:arc): the shipped content, search, weapon comparison and screen matching. */
 
@@ -51,14 +65,22 @@ test('one wrong letter in a long name still counts, in a short one it doesn’t'
   assert.equal(find('Ferry'), null);
 });
 test('a two-word name', () => assert.equal(find('IL TORO I')?.entry.name, 'Il Toro'));
-test('a sentence that mentions a gun is ignored', () => assert.equal(find('Upgrade your Kettle at the Gunsmith bench now'), null));
+test('a sentence that mentions a gun is ignored', () =>
+  assert.equal(find('Upgrade your Kettle at the Gunsmith bench now'), null));
 test('menu words that are skills or traders are ignored', () =>
-  assert.equal(findOnScreen([line('Celeste')], [{ ...gun('Celeste', 'Trader'), kind: 'trader' }], middle), null));
+  assert.equal(
+    findOnScreen([line('Celeste')], [{ ...gun('Celeste', 'Trader'), kind: 'trader' }], middle),
+    null,
+  ));
 test('every shipped weapon is recognised by its own name', () => {
   for (const w of arcContent.entries.filter((e) => e.kind === 'weapon'))
-    assert.equal(findOnScreen([line(`${w.name.toUpperCase()} III`)], arcContent.entries, middle)?.entry.id, w.id);
+    assert.equal(
+      findOnScreen([line(`${w.name.toUpperCase()} III`)], arcContent.entries, middle)?.entry.id,
+      w.id,
+    );
 });
-test('nothing known on screen', () => assert.equal(findOnScreen([line('Extraction in 02:00'), line('')], guns, middle), null));
+test('nothing known on screen', () =>
+  assert.equal(findOnScreen([line('Extraction in 02:00'), line('')], guns, middle), null));
 test('the nearest name wins', () => {
   const lines = [line('Ferro I', 1700, 1000), line('Kettle I', 1000, 600)];
   assert.equal(findOnScreen(lines, guns, middle)?.entry.name, 'Kettle');
@@ -83,7 +105,19 @@ test('no comparison from too few guns', () => assert.deepEqual(compareWeapon(gun
 
 test('search finds plain words and puts names first', () => {
   const c = mergeArcContent([
-    { entries: guns, tips: [{ id: 't', topic: 'combat', level: 'beginner', title: 'Close range', text: 'Use the Stitcher.', sources: [] }] },
+    {
+      entries: guns,
+      tips: [
+        {
+          id: 't',
+          topic: 'combat',
+          level: 'beginner',
+          title: 'Close range',
+          text: 'Use the Stitcher.',
+          sources: [],
+        },
+      ],
+    },
   ]);
   assert.equal((searchArc(c, 'submachine')[0].item as ArcEntry).name, 'Stitcher');
   assert.deepEqual(
@@ -93,7 +127,10 @@ test('search finds plain words and puts names first', () => {
   assert.deepEqual(searchArc(c, 'zzz'), []);
 });
 test('the first file wins when two describe the same thing', () => {
-  const c = mergeArcContent([{ entries: [gun('Kettle', 'First')] }, { entries: [{ ...gun('KETTLE', 'Second'), id: 'other' }] }]);
+  const c = mergeArcContent([
+    { entries: [gun('Kettle', 'First')] },
+    { entries: [{ ...gun('KETTLE', 'Second'), id: 'other' }] },
+  ]);
   assert.deepEqual(
     c.entries.map((e) => e.plainType),
     ['First'],
@@ -123,7 +160,10 @@ test('an entry is confirmed only when all of it is', () => {
   const range = { id: 'a', field: 'Range', verdict: 'confirmed' as const };
   assert.equal(arcStatus([range], undefined, ['Range']), 'confirmed');
   assert.equal(arcStatus([range], undefined, ['Range', 'Damage']), 'partly');
-  assert.equal(arcStatus([range, { id: 'a', field: 'Damage', verdict: 'disputed' }], undefined, ['Range', 'Damage']), 'partly');
+  assert.equal(
+    arcStatus([range, { id: 'a', field: 'Damage', verdict: 'disputed' }], undefined, ['Range', 'Damage']),
+    'partly',
+  );
   assert.equal(arcStatus([], undefined, ['Range', 'Damage']), 'unchecked');
 });
 
@@ -159,4 +199,67 @@ test('a level shows what is open and only the next step', () => {
   assert.deepEqual(unlocksAt(list, 75).next, []);
 });
 
-console.log(`${passed} passed; ${arcContent.guides.length} guides, ${arcContent.tips.length} tips, ${arcContent.entries.length} entries`);
+test('a gun is compared with each thing the player chose', () => {
+  const [a, b] = guns;
+  const keys = (w: ArcEntry, compare: ('average' | 'type' | 'top' | 'mine')[], myGun: string | null) =>
+    compareAll(guns, w, { compare, myGun }).map((c) => c.key);
+  assert.deepEqual(keys(a, ['mine', 'average'], b.id), ['average', 'mine']);
+  assert.deepEqual(keys(a, ['mine'], a.id), []);
+  assert.deepEqual(keys(a, ['mine'], null), []);
+  assert.deepEqual(keys(a, [], b.id), []);
+});
+test('every gun in the guide has a comparison with the average gun', () => {
+  for (const g of arcContent.entries.filter((e) => e.kind === 'weapon'))
+    assert.equal(compareAll(arcContent.entries, g, { compare: ['average'], myGun: null }).length, 1, g.id);
+});
+
+const HOUR = 3_600_000;
+const NOW = 1_798_000_000_000;
+const slot = (name: string, map: string, from: number) => ({
+  name,
+  map,
+  icon: 'x',
+  startTime: NOW + from * HOUR,
+  endTime: NOW + (from + 1) * HOUR,
+});
+test('live conditions: what is on now, and where Ceasefire is', () => {
+  const c = readConditions(
+    {
+      region: 'europe',
+      data: [
+        slot('Ceasefire', 'Dam', 1),
+        slot('Night Raid', 'Spaceport', -0.5),
+        slot('Ceasefire', 'Blue Gate', -0.5),
+      ],
+    },
+    'europe',
+    NOW,
+  )!;
+  assert.deepEqual(
+    conditionsNow(c, NOW).map((s) => s.map),
+    ['Blue Gate', 'Spaceport'],
+  );
+  assert.deepEqual(
+    [ceasefire(c, NOW).now.map((s) => s.map), ceasefire(c, NOW).next?.map],
+    [['Blue Gate'], 'Dam'],
+  );
+});
+test('a schedule for another region, or a broken one, is not used', () => {
+  assert.equal(readConditions({ region: 'europe', data: [slot('Ceasefire', 'Dam', 0)] }, 'asia', NOW), null);
+  for (const bad of [
+    null,
+    'x',
+    {},
+    { region: 'asia', data: 'no' },
+    { region: 'asia', data: [null, { name: 1 }] },
+  ])
+    assert.equal(readConditions(bad, 'asia', NOW), null);
+});
+test('no free kit is suggested where the game refuses one', () => {
+  assert.equal(kitAdvice('Night Raid', 'Not allowed').free, false);
+  assert.equal(kitAdvice('Ceasefire', 'No limit listed').free, true);
+});
+
+console.log(
+  `${passed} passed; ${arcContent.guides.length} guides, ${arcContent.tips.length} tips, ${arcContent.entries.length} entries`,
+);

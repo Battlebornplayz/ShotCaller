@@ -1,3 +1,5 @@
+import type { ArcRegion } from './arcConditions';
+
 /**
  * ARC Raiders guide: the content format, search, weapon comparison and matching text read off the screen. Plain data
  * and pure functions, shared by the main process (screen reader, Ask AI tools) and the renderer (hub, overlay).
@@ -216,7 +218,8 @@ export function mergeArcContent(parts: Partial<ArcContent>[]): ArcContent {
     for (const p of parts) for (const x of pick(p) ?? []) if (!seen.has(x.id)) seen.set(x.id, x);
     return [...seen.values()];
   };
-  const first = (pick: (p: Partial<ArcContent>) => string | null | undefined) => parts.map(pick).find(Boolean) ?? null;
+  const first = (pick: (p: Partial<ArcContent>) => string | null | undefined) =>
+    parts.map(pick).find(Boolean) ?? null;
   return {
     gameVersion: first((p) => p.gameVersion),
     checkedOn: first((p) => p.checkedOn),
@@ -243,7 +246,8 @@ export function applyVerdicts(c: ArcContent, verdicts: ArcVerdict[]): ArcContent
   const bad = verdicts.filter((v) => v.verdict === 'wrong' || v.verdict === 'outdated');
   const gone = new Set(bad.filter((v) => v.field === null).map((v) => v.id));
   const badFields = new Map<string, Set<string>>();
-  for (const v of bad) if (v.field !== null) badFields.set(v.id, (badFields.get(v.id) ?? new Set()).add(v.field));
+  for (const v of bad)
+    if (v.field !== null) badFields.set(v.id, (badFields.get(v.id) ?? new Set()).add(v.field));
   const keep = <T extends { id: string }>(list: T[]) => list.filter((x) => !gone.has(x.id));
   return {
     ...c,
@@ -270,14 +274,16 @@ export function applyVerdicts(c: ArcContent, verdicts: ArcVerdict[]): ArcContent
 
 export type ArcStatus = ArcChecked | 'partly' | 'unverified' | 'unchecked';
 
-const settled = (v: ArcVerdict | undefined): ArcStatus | null => (v && v.verdict !== 'wrong' && v.verdict !== 'outdated' ? v.verdict : null);
+const settled = (v: ArcVerdict | undefined): ArcStatus | null =>
+  v && v.verdict !== 'wrong' && v.verdict !== 'outdated' ? v.verdict : null;
 
 /** How sure the guide is of one fact, by its label. */
 export const fieldStatus = (verdicts: ArcVerdict[], field: string): ArcStatus =>
   settled(verdicts.find((v) => v.field === field)) ?? 'unchecked';
 
 /** False for facts that are our own advice, or that already say the sources disagree. */
-export const checkable = (label: string) => !['Keep or recycle', 'Why'].includes(label) && !/sources disagree/i.test(label);
+export const checkable = (label: string) =>
+  !['Keep or recycle', 'Why'].includes(label) && !/sources disagree/i.test(label);
 
 /** What an entry shows that can be checked. */
 export const entryFields = (e: ArcEntry): string[] => [
@@ -338,7 +344,8 @@ export function checkArcContent(c: ArcContent): string[] {
     if (!ARC_KINDS[e.kind]) out.push(`${e.id}: unknown kind "${e.kind}"`);
     if (e.kind === 'weapon' && !e.plainType) out.push(`weapon ${e.id}: no plain type`);
     if (e.rank) sourced(`${e.id} rank`, e.rank.sources);
-    for (const [k, v] of Object.entries(e.stats ?? {})) if (!Number.isFinite(v)) out.push(`${e.id}: stat "${k}" isn't a number`);
+    for (const [k, v] of Object.entries(e.stats ?? {}))
+      if (!Number.isFinite(v)) out.push(`${e.id}: stat "${k}" isn't a number`);
   }
   return out;
 }
@@ -362,7 +369,9 @@ export type ArcHit =
 
 /** Every word has to appear somewhere; words in the name count most, then the plain type, then the text. */
 export function searchArc(c: ArcContent, query: string, limit = 40): ArcHit[] {
-  const words = fold(query).split(/[^a-z0-9]+/).filter(Boolean);
+  const words = fold(query)
+    .split(/[^a-z0-9]+/)
+    .filter(Boolean);
   if (!words.length) return [];
   const score = (name: string, extra: string, body: string): number => {
     const n = fold(name);
@@ -370,7 +379,15 @@ export function searchArc(c: ArcContent, query: string, limit = 40): ArcHit[] {
     const b = fold(body);
     let total = n === words.join(' ') ? 20 : 0;
     for (const w of words) {
-      const s = n.split(/[^a-z0-9]+/).includes(w) ? 10 : n.includes(w) ? 6 : x.includes(w) ? 4 : b.includes(w) ? 1 : 0;
+      const s = n.split(/[^a-z0-9]+/).includes(w)
+        ? 10
+        : n.includes(w)
+          ? 6
+          : x.includes(w)
+            ? 4
+            : b.includes(w)
+              ? 1
+              : 0;
       if (!s) return 0;
       total += s;
     }
@@ -383,7 +400,12 @@ export function searchArc(c: ArcContent, query: string, limit = 40): ArcHit[] {
       score: score(
         item.name,
         [item.plainType, item.group, ARC_KINDS[item.kind]].join(' '),
-        [item.summary, ...(item.plainUse ?? []), ...(item.tips ?? []), ...(item.facts ?? []).map((f) => `${f.label} ${f.value}`)].join(' '),
+        [
+          item.summary,
+          ...(item.plainUse ?? []),
+          ...(item.tips ?? []),
+          ...(item.facts ?? []).map((f) => `${f.label} ${f.value}`),
+        ].join(' '),
       ),
     })),
     ...c.guides.map((item) => ({
@@ -391,13 +413,21 @@ export function searchArc(c: ArcContent, query: string, limit = 40): ArcHit[] {
       item,
       score: score(item.title, item.summary, item.steps.map((s) => `${s.title} ${s.text}`).join(' ')),
     })),
-    ...c.tips.map((item) => ({ type: 'tip' as const, item, score: score(item.title, ARC_TOPICS[item.topic] ?? '', item.text) })),
+    ...c.tips.map((item) => ({
+      type: 'tip' as const,
+      item,
+      score: score(item.title, ARC_TOPICS[item.topic] ?? '', item.text),
+    })),
     ...c.loadouts.map((item) => ({
       type: 'loadout' as const,
       item,
       score: score(item.name, item.purpose, [...item.items, item.notes ?? ''].join(' ')),
     })),
-    ...c.faq.map((item) => ({ type: 'question' as const, item, score: score(item.question, ARC_TOPICS[item.topic] ?? '', item.answer) })),
+    ...c.faq.map((item) => ({
+      type: 'question' as const,
+      item,
+      score: score(item.question, ARC_TOPICS[item.topic] ?? '', item.answer),
+    })),
     ...c.glossary.map((item) => ({ type: 'term' as const, item, score: score(item.term, '', item.meaning) })),
   ];
   return hits
@@ -423,10 +453,15 @@ export interface ArcStatCompare {
  * What gets compared. Damage per shot is left out: every fast gun would look bad. So are the game's stability,
  * agility and fire-rate numbers, which the sources only have for some guns.
  */
-const COMPARED: { label: string; of: (s: Record<string, number>) => number | undefined; lowerIsBetter?: boolean }[] = [
+const COMPARED: {
+  label: string;
+  of: (s: Record<string, number>) => number | undefined;
+  lowerIsBetter?: boolean;
+}[] = [
   {
     label: 'damage per second',
-    of: (s) => (s['Damage'] && s['Rounds per minute'] ? (s['Damage'] * s['Rounds per minute']) / 60 : undefined),
+    of: (s) =>
+      s['Damage'] && s['Rounds per minute'] ? (s['Damage'] * s['Rounds per minute']) / 60 : undefined,
   },
   { label: 'range', of: (s) => s['Range'] },
   { label: 'hurting armored robots', of: (s) => s['ARC armor multiplier'] },
@@ -439,39 +474,95 @@ const NEAR = 0.1;
 /** Fewer weapons than this with a number is no average worth showing. */
 const MIN_WEAPONS = 4;
 
-/** A weapon's numbers against the average of every weapon that has them, all at tier I. */
-export function compareWeapon(entries: ArcEntry[], weapon: ArcEntry): ArcStatCompare[] {
+/** A weapon's numbers against the average of the weapons in `entries` that have them, all at tier I. */
+export function compareWeapon(entries: ArcEntry[], weapon: ArcEntry, min = MIN_WEAPONS): ArcStatCompare[] {
   if (weapon.kind !== 'weapon') return [];
   const weapons = entries.filter((e) => e.kind === 'weapon');
   return COMPARED.flatMap(({ label, of, lowerIsBetter }): ArcStatCompare[] => {
     const value = of(weapon.stats ?? {});
     const all = weapons.map((w) => of(w.stats ?? {})).filter((v): v is number => v !== undefined);
-    if (value === undefined || all.length < MIN_WEAPONS) return [];
+    if (value === undefined || all.length < min) return [];
     const average = all.reduce((sum, v) => sum + v, 0) / all.length;
     const gain = average ? ((value - average) / average) * (lowerIsBetter ? -1 : 1) : 0;
-    return [{ label, value, average, gain, verdict: gain > NEAR ? 'better' : gain < -NEAR ? 'worse' : 'average' }];
+    return [
+      { label, value, average, gain, verdict: gain > NEAR ? 'better' : gain < -NEAR ? 'worse' : 'average' },
+    ];
   });
 }
 
-/** "Better than average: range and reload time. Worse: damage per second." The two biggest gaps each way. */
-export function compareSentence(stats: ArcStatCompare[]): string | null {
-  if (!stats.length) return null;
+/** The two biggest gaps each way, in plain words. */
+export function compareHighlights(stats: ArcStatCompare[]): { better: string[]; worse: string[] } {
   const top = (v: ArcStatCompare['verdict']) =>
     stats
       .filter((s) => s.verdict === v)
       .sort((a, b) => Math.abs(b.gain) - Math.abs(a.gain))
       .slice(0, 2)
-      .map((s) => s.label)
-      .join(' and ');
-  const better = top('better');
-  const worse = top('worse');
-  if (!better && !worse) return 'About average at everything.';
-  return [better && `Better than average: ${better}.`, worse && `Worse than average: ${worse}.`].filter(Boolean).join(' ');
+      .map((s) => s.label);
+  return { better: top('better'), worse: top('worse') };
 }
 
-const RANK_WORDS: Record<string, string> = { S: 'One of the best guns', A: 'A very good gun', B: 'A decent gun', C: 'A below-average gun', D: 'A weak gun' };
+/** "Better than average: range and reload time. Worse than average: damage per second." */
+export function compareSentence(stats: ArcStatCompare[], than = 'average'): string | null {
+  if (!stats.length) return null;
+  const { better, worse } = compareHighlights(stats);
+  if (!better.length && !worse.length)
+    return than === 'average' ? 'About average at everything.' : `About the same as ${than}.`;
+  return [
+    better.length && `Better than ${than}: ${better.join(' and ')}.`,
+    worse.length && `Worse than ${than}: ${worse.join(' and ')}.`,
+  ]
+    .filter(Boolean)
+    .join(' ');
+}
+
+export interface ArcComparison {
+  key: ArcCompareTo;
+  /** "your Kettle", to go after "better than". */
+  than: string;
+  stats: ArcStatCompare[];
+}
+
+/** A gun against each thing the player chose: every gun, its own type, the top of the tier list, or their own gun. */
+export function compareAll(
+  entries: ArcEntry[],
+  weapon: ArcEntry,
+  settings: Pick<ArcSettings, 'compare' | 'myGun'>,
+): ArcComparison[] {
+  const guns = entries.filter((e) => e.kind === 'weapon');
+  const mine = guns.find((e) => e.id === settings.myGun);
+  const pools: Record<ArcCompareTo, { than: string; pool: ArcEntry[]; min: number }> = {
+    average: { than: 'average', pool: guns, min: MIN_WEAPONS },
+    // Types have as few as two guns, so two others are enough. "Special" guns have nothing in common.
+    type: {
+      than: 'other guns of its type',
+      pool:
+        weapon.group === 'Special' ? [] : guns.filter((g) => g.id !== weapon.id && g.group === weapon.group),
+      min: 2,
+    },
+    top: {
+      than: 'the top-ranked guns',
+      pool: guns.filter((g) => g.rank?.tier.toUpperCase() === 'S'),
+      min: MIN_WEAPONS,
+    },
+    mine: { than: `your ${mine?.name}`, pool: mine && mine.id !== weapon.id ? [mine] : [], min: 1 },
+  };
+  return ARC_COMPARE.filter((k) => settings.compare.includes(k)).flatMap((key) => {
+    const { than, pool, min } = pools[key];
+    const stats = compareWeapon(pool, weapon, min);
+    return stats.length ? [{ key, than, stats }] : [];
+  });
+}
+
+const RANK_WORDS: Record<string, string> = {
+  S: 'One of the best guns',
+  A: 'A very good gun',
+  B: 'A decent gun',
+  C: 'A below-average gun',
+  D: 'A weak gun',
+};
 /** The community tier list's letter in plain words. */
-export const rankWords = (e: ArcEntry): string | null => (e.rank ? (RANK_WORDS[e.rank.tier.toUpperCase()] ?? null) : null);
+export const rankWords = (e: ArcEntry): string | null =>
+  e.rank ? (RANK_WORDS[e.rank.tier.toUpperCase()] ?? null) : null;
 
 /** Where a trader sells this, lowest level first. "Osprey I" in the shop is the guide's "Osprey". */
 export function shopFor(shop: ArcShopItem[], e: Pick<ArcEntry, 'name'>): ArcShopItem[] {
@@ -508,8 +599,25 @@ export interface ArcSighting {
   line: string;
 }
 
-const tokens = (s: string) => fold(s).split(/[^a-z0-9]+/).filter(Boolean);
-const TIERS: Record<string, string> = { i: 'I', l: 'I', '1': 'I', ii: 'II', ll: 'II', il: 'II', li: 'II', '11': 'II', iii: 'III', lll: 'III', '111': 'III', iv: 'IV', lv: 'IV' };
+const tokens = (s: string) =>
+  fold(s)
+    .split(/[^a-z0-9]+/)
+    .filter(Boolean);
+const TIERS: Record<string, string> = {
+  i: 'I',
+  l: 'I',
+  '1': 'I',
+  ii: 'II',
+  ll: 'II',
+  il: 'II',
+  li: 'II',
+  '11': 'II',
+  iii: 'III',
+  lll: 'III',
+  '111': 'III',
+  iv: 'IV',
+  lv: 'IV',
+};
 
 /** One wrong, missing or extra letter: Windows' text reader slips now and then. */
 function oneOff(a: string, b: string): boolean {
@@ -527,7 +635,11 @@ const ON_SCREEN = new Set<ArcKind>(['weapon', 'item', 'gadget', 'shield', 'augme
  * The entry whose name is on screen, nearest to any point in `near` (the mouse, the crosshair). A name only counts
  * on a short line of its own, so a quest text or chat message that mentions a gun doesn't set it off.
  */
-export function findOnScreen(lines: ArcScreenLine[], entries: ArcEntry[], near: { x: number; y: number }[]): ArcSighting | null {
+export function findOnScreen(
+  lines: ArcScreenLine[],
+  entries: ArcEntry[],
+  near: { x: number; y: number }[],
+): ArcSighting | null {
   const things = entries.filter((e) => ON_SCREEN.has(e.kind));
   let best: { hit: ArcSighting; distance: number; words: number } | null = null;
   for (const line of lines) {
@@ -537,7 +649,9 @@ export function findOnScreen(lines: ArcScreenLine[], entries: ArcEntry[], near: 
     for (const entry of things) {
       const name = tokens(entry.name);
       if (!name.length) continue;
-      const at = read.findIndex((_, i) => name.every((w, j) => read[i + j] !== undefined && sameWord(read[i + j], w)));
+      const at = read.findIndex((_, i) =>
+        name.every((w, j) => read[i + j] !== undefined && sameWord(read[i + j], w)),
+      );
       if (at < 0) continue;
       const tier = TIERS[read[at + name.length] ?? ''] ?? null;
       const extra = read.length - name.length - (tier ? 1 : 0);
@@ -553,7 +667,25 @@ export function findOnScreen(lines: ArcScreenLine[], entries: ArcEntry[], near: 
 // ---------------------------------------------------------------------------------------------
 // Settings and live state
 
+export const ARC_COMPARE = ['average', 'type', 'top', 'mine'] as const;
+export type ArcCompareTo = (typeof ARC_COMPARE)[number];
+export const ARC_CARD_PARTS = ['rank', 'sentence', 'bars', 'use', 'shop'] as const;
+export type ArcCardPart = (typeof ARC_CARD_PARTS)[number];
+
 export interface ArcSettings {
+  /** How the gun card looks: neon colors by gun type, or ShotCaller's own look. */
+  look: 'neon' | 'plain';
+  /** What's biggest on the card: the gun's name ("Kettle") or its type ("Assault rifle"). */
+  big: 'name' | 'type';
+  /** What the card shows under the name. */
+  parts: ArcCardPart[];
+  compare: ArcCompareTo[];
+  /** The gun you use, by its id, to compare others with. */
+  myGun: string | null;
+  /** Server region, for the live map conditions. Nothing is looked up online until it's picked. */
+  region: ArcRegion | null;
+  /** The first-run choices have been made. */
+  setupDone: boolean;
   /** Read the names of things on screen. Off until the player has seen what the game's rules say. */
   screenReader: boolean;
   /** Save a picture now and then, so the reader can be checked against the real game. Stays on this PC. */
@@ -562,7 +694,18 @@ export interface ArcSettings {
   level: number | null;
 }
 
-export const DEFAULT_ARC_SETTINGS: ArcSettings = { screenReader: false, recorder: false, level: null };
+export const DEFAULT_ARC_SETTINGS: ArcSettings = {
+  look: 'neon',
+  big: 'name',
+  parts: [...ARC_CARD_PARTS],
+  compare: [...ARC_COMPARE],
+  myGun: null,
+  region: null,
+  setupDone: false,
+  screenReader: false,
+  recorder: false,
+  level: null,
+};
 
 export type ArcReaderMode = 'off' | 'no-game' | 'not-front' | 'watching' | 'no-text';
 
