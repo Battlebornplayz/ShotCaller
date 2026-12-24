@@ -1777,6 +1777,30 @@
    "date": "2026-05-01"
   },
   {
+   "id": "mq-src-ath-huts",
+   "title": "Pendola Pass Emergency Shelter map",
+   "url": "https://allthings.how/arc-raiders/map/emergency-shelter/",
+   "kind": "article",
+   "author": "AllThings.How",
+   "date": null
+  },
+  {
+   "id": "mq-src-ath-cases",
+   "title": "Weapon case map",
+   "url": "https://allthings.how/arc-raiders/map/weapon-case/",
+   "kind": "article",
+   "author": "AllThings.How",
+   "date": null
+  },
+  {
+   "id": "mq-src-ath-med",
+   "title": "Medical bag map",
+   "url": "https://allthings.how/arc-raiders/map/medical-bag/",
+   "kind": "article",
+   "author": "AllThings.How",
+   "date": null
+  },
+  {
    "id": "mq-src-quest-hatch-repairs",
    "title": "ARC Raiders Wiki: Hatch Repairs",
    "url": "https://arcraiders.wiki/wiki/Hatch_Repairs",
@@ -2819,19 +2843,19 @@
     },
     {
      "label": "Weapon cases",
-     "value": "125 spots, most at Formicai Outpost (22), Floodgates (21), South Swamp Outpost (17), Raider Outpost East (14)"
+     "value": "Most marked spots are at Formicai Outpost, Floodgates, South Swamp Outpost, Raider Outpost East. A second map marks the most at Research & Administration"
     },
     {
      "label": "Security lockers",
-     "value": "22 spots, most at Research & Administration and Control Tower (6), Testing Annex (5), Hydroponic Dome Complex (5), Power Generation Complex (3)"
+     "value": "Most marked spots are at Research & Administration and Control Tower, Testing Annex, Hydroponic Dome Complex, Power Generation Complex"
     },
     {
      "label": "Medical crates",
-     "value": "50 spots, most at Research & Administration and Control Tower (11), Hydroponic Dome Complex (7), Testing Annex (4), Pipeline Tower (3)"
+     "value": "Most marked spots are at Research & Administration and Control Tower, Hydroponic Dome Complex, Testing Annex, Pipeline Tower"
     },
     {
      "label": "Field Depots",
-     "value": "6 spots, most at Hydroponic Dome Complex (1), Primary Facility (1), Red Lakes Balcony (1), Electrical Substation (1)"
+     "value": "At Hydroponic Dome Complex, Primary Facility, Red Lakes Balcony, Electrical Substation, Water Treatment Control, East Broken Bridge"
     },
     {
      "label": "Big ARC",
@@ -2853,7 +2877,9 @@
     "mq-src-wiki-quests",
     "mq-src-yt-caz",
     "mq-src-dataset",
-    "mq-src-mf-maps"
+    "mq-src-mf-maps",
+    "mq-src-ath-cases",
+    "mq-src-ath-med"
    ]
   },
   {
@@ -2913,19 +2939,19 @@
     },
     {
      "label": "Weapon cases",
-     "value": "48 spots, most at Santa Maria Houses (6), Piazza Arbusto (6), Grandioso Apartments (5), Piazza Roma (4)"
+     "value": "Most marked spots are at Santa Maria Houses, Piazza Arbusto, Grandioso Apartments, Piazza Roma"
     },
     {
      "label": "Security lockers",
-     "value": "19 spots, most at Piazza Arbusto (3), Piazza Roma (3), Santa Maria Houses (2), Hospital (2)"
+     "value": "Most marked spots are at Piazza Arbusto, Piazza Roma, Santa Maria Houses, Hospital"
     },
     {
      "label": "Medical crates",
-     "value": "41 spots, most at Piazza Arbusto (6), Town Hall (5), Parking Garage (5), Red Tower (3)"
+     "value": "Most marked spots are at Piazza Arbusto, Town Hall, Parking Garage, Red Tower"
     },
     {
      "label": "Field Depots",
-     "value": "3 spots at Main Street (1), Buried Properties (1), Hospital (1)"
+     "value": "At Main Street, Buried Properties, Hospital"
     },
     {
      "label": "Big ARC",
@@ -2946,6 +2972,8 @@
     "mq-src-yt-buried",
     "mq-src-wiki-bird",
     "mq-src-mf-maps",
+    "mq-src-ath-cases",
+    "mq-src-ath-med",
     "mq-src-dataset"
    ]
   },
@@ -2954,7 +2982,7 @@
    "kind": "map",
    "name": "Spaceport",
    "group": null,
-   "summary": "A launch site with long open sight lines between big terminal buildings, plus a trench and tunnels underneath. It has the most high-tier zones of any labelled map.",
+   "summary": "A launch site with long open sight lines between big terminal buildings, plus a trench and tunnels underneath. Five places on it are marked as high loot.",
    "facts": [
     {
      "label": "Unlocks",
@@ -3006,19 +3034,19 @@
     },
     {
      "label": "Weapon cases",
-     "value": "41 spots, most at Departure Building (8), Fuel Lines (6), Launch Towers (5), Arrival Building (4)"
+     "value": "Most marked spots are at Departure Building, Fuel Lines, Launch Towers, Arrival Building"
     },
     {
      "label": "Security lockers",
-     "value": "20 spots, most at Arrival Building (4), Shipping Warehouse (2), Control Tower A6 (2), Launch Towers (2)"
+     "value": "Most marked spots are at Arrival Building, Shipping Warehouse, Control Tower A6, Launch Towers"
     },
     {
      "label": "Medical crates",
-     "value": "24 spots, most at Control Tower A6 (5), Departure Building (4), Arrival Building (3), Launch Towers (3)"
+     "value": "Most marked spots are at Control Tower A6, Departure Building, Arrival Building, Launch Towers"
     },
     {
      "label": "Field Depots",
-     "value": "5 spots, most at Car Park (1), Maintenance Hangar (1), Fuel Lines (1), East Plains Warehouse (1)"
+     "value": "At Car Park, Maintenance Hangar, Fuel Lines, East Plains Warehouse, Service Buildings"
     },
     {
      "label": "Big ARC",
@@ -3038,6 +3066,8 @@
     "mq-src-wiki-maps",
     "mq-src-yt-space",
     "mq-src-mf-maps",
+    "mq-src-ath-cases",
+    "mq-src-ath-med",
     "mq-src-dataset"
    ]
   },
@@ -3098,15 +3128,15 @@
     },
     {
      "label": "Weapon cases",
-     "value": "35 spots, most at Data Vault (5), Maintenance Wing (4), Raider's Refuge (3), Checkpoint (3)"
+     "value": "Most marked spots are at Data Vault, Maintenance Wing, Raider's Refuge, Checkpoint"
     },
     {
      "label": "Security lockers",
-     "value": "22 spots, most at Security Wing (5), Maintenance Wing (4), Pilgrim's Peak (2), Data Vault (2)"
+     "value": "Most marked spots are at Security Wing, Maintenance Wing, Pilgrim's Peak, Data Vault"
     },
     {
      "label": "Medical crates",
-     "value": "28 spots, most at Maintenance Wing (6), Security Wing (4), Pilgrim's Peak (3), Adorned Wreckage (3)"
+     "value": "Most marked spots are at Maintenance Wing, Security Wing, Pilgrim's Peak, Adorned Wreckage"
     },
     {
      "label": "Field Depots",
@@ -3133,6 +3163,8 @@
     "mq-src-yt-bluepuz",
     "mq-src-off-2100",
     "mq-src-mf-maps",
+    "mq-src-ath-cases",
+    "mq-src-ath-med",
     "mq-src-dataset"
    ]
   },
@@ -3193,19 +3225,19 @@
     },
     {
      "label": "Weapon cases",
-     "value": "47 spots, most at Stacking Yard (16), Hotel Panorama Azzurro (14), Port Authority Building (8), Customs House (3)"
+     "value": "Most marked spots are at Stacking Yard, Hotel Panorama Azzurro, Port Authority Building, Customs House"
     },
     {
      "label": "Security lockers",
-     "value": "12 spots, most at Stacking Yard (5), Port Authority Building (3), Hotel Panorama Azzurro (2), Transfer Depot (1)"
+     "value": "Most marked spots are at Stacking Yard, Port Authority Building, Hotel Panorama Azzurro, Transfer Depot"
     },
     {
      "label": "Medical crates",
-     "value": "44 spots, most at Hotel Panorama Azzurro (12), Stacking Yard (11), Port Authority Building (8), Wavebreaker (4)"
+     "value": "Most marked spots are at Hotel Panorama Azzurro, Stacking Yard, Port Authority Building, Wavebreaker"
     },
     {
      "label": "Field Depots",
-     "value": "1 spot at Dried Riverbed (1)"
+     "value": "At Dried Riverbed"
     },
     {
      "label": "Big ARC",
@@ -3226,6 +3258,8 @@
     "mq-src-wiki-maps",
     "mq-src-yt-rivroute",
     "mq-src-mf-maps",
+    "mq-src-ath-cases",
+    "mq-src-ath-med",
     "mq-src-dataset"
    ]
   },
@@ -3286,15 +3320,15 @@
     },
     {
      "label": "Weapon cases",
-     "value": "27 spots, most at Lobby (5), Loading Bay (3), Auditorium (3), Seed Vault (3)"
+     "value": "Most marked spots are at Lobby, Loading Bay, Auditorium, Seed Vault. A second map favours other places, so treat this as a guess"
     },
     {
      "label": "Security lockers",
-     "value": "14 spots, most at Lobby (3), Central Corridor (2), Control Room (2), Assembly Workshop (1)"
+     "value": "Most marked spots are at Lobby, Central Corridor, Control Room, Assembly Workshop"
     },
     {
      "label": "Medical crates",
-     "value": "40 spots, most at Medical Research (9), Lobby (5), Assembly Workshop (3), Business Center (3)"
+     "value": "Most marked spots are at Medical Research, Lobby, Assembly Workshop, Business Center"
     },
     {
      "label": "Field Depots",
@@ -3318,7 +3352,9 @@
     "mq-src-wiki-maps",
     "mq-src-yt-stella",
     "mq-src-dataset",
-    "mq-src-mf-maps"
+    "mq-src-mf-maps",
+    "mq-src-ath-cases",
+    "mq-src-ath-med"
    ]
   },
   {
@@ -3378,15 +3414,15 @@
     },
     {
      "label": "Weapon cases",
-     "value": "71 spots, most at Old Town (11), Railyard (11), Cielo Sereno Observatory (7), Commissary Supermarket (7)"
+     "value": "Most marked spots are at Old Town, Railyard, Cielo Sereno Observatory, Commissary Supermarket"
     },
     {
      "label": "Security lockers",
-     "value": "19 spots, most at Old Town (4), Railyard (4), Dispatch Tower (2), Electrical Substation (1)"
+     "value": "Most marked spots are at Old Town, Railyard, Dispatch Tower, Electrical Substation"
     },
     {
      "label": "Medical crates",
-     "value": "66 spots, most at Old Town (12), Commissary Supermarket (6), Researcher Lodgings (6), Frozen River (6)"
+     "value": "Most marked spots are at Old Town, Commissary Supermarket, Researcher Lodgings, Frozen River"
     },
     {
      "label": "Field Depots",
@@ -3406,7 +3442,7 @@
     "The transceiver calls a gondola that lands about 100 to 150 metres away. Look for green smoke and light, and expect it to wait about two minutes.",
     "Once someone boards, the gondola countdown drops to about ten seconds.",
     "Trucks and carriages under the Railyard, the Old Town pharmacy and the Supermarket basement hold loot that is not marked on the map.",
-    "Storm Huts stand by Researcher Lodgings, Dispatch Tower, Frozen River, the Observatory, the Supermarket, Railroad Junction, the Controlled Receiving Facility, Old Town and the Freight Terminal."
+    "Nine Storm Huts are mapped. You can find them by the Supermarket, the Railyard, the Observatory, Old Town, Dispatch Tower, Researcher Lodgings and Frozen River."
    ],
    "sources": [
     "mq-src-wiki-pendola",
@@ -3415,6 +3451,9 @@
     "mq-src-yt-secret",
     "mq-src-mf-maps",
     "mq-src-hub-snow",
+    "mq-src-ath-huts",
+    "mq-src-ath-cases",
+    "mq-src-ath-med",
     "mq-src-beebom",
     "mq-src-altchar",
     "mq-src-gamesgg",
@@ -3652,7 +3691,7 @@
     }
    ],
    "tips": [
-    "Harvest Candleberries here. The Flickering Flames project needs them.",
+    "Harvest Candleberries here if the Flickering Flames project is active. The 2026 one is listed as ending on December 27, 2026.",
     "Two stacks of heals is one creator's minimum for the outdoor Riven Tides route."
    ],
    "sources": [
@@ -4038,7 +4077,7 @@
    "kind": "event",
    "name": "Bird City",
    "group": null,
-   "summary": "More birds and chimney nests with trinkets, and more ARC drones in the sky.",
+   "summary": "More birds and chimney nests with trinkets on the rooftops.",
    "facts": [
     {
      "label": "Type",
@@ -4050,7 +4089,7 @@
     },
     {
      "label": "What changes",
-     "value": "More rooftop trinkets, including duck trinkets, and more flying ARC"
+     "value": "More trinkets, including duck trinkets, more birds and more ziplines"
     },
     {
      "label": "Exits",
@@ -7471,7 +7510,7 @@
     }
    ],
    "tips": [
-    "The observation deck is near Ridgeline, the comms terminal is near Olive Grove, and the dish is on the church roof, reached by scaffolding.",
+    "The observation deck is near Ridgeline, the comms terminal is near Olive Grove, and the dish is on the church roof. The wiki says to climb the scaffolding, and Gamer Guides says to climb the church from the back.",
     "Community map markers: Blue Gate at Ridgeline, west of Olive Grove, at Trapper's Glade, northwest of Data Vault."
    ],
    "sources": [
@@ -9852,7 +9891,7 @@
     }
    ],
    "tips": [
-    "The logbook is in the building farthest from Piazza Roma. Then carry the fuel cell up the stairs to the generator and photograph the whiteboard.",
+    "The logbook is in a building just south of Piazza Roma. Then carry the fuel cell up the stairs to the generator and photograph the whiteboard.",
     "Community map markers: Buried City southwest of Piazza Roma, south of Piazza Roma; Dam southwest of Raider Outpost East, at Pipeline Tower."
    ],
    "sources": [
