@@ -249,6 +249,22 @@
    "date": "2026-11-15"
   },
   {
+   "id": "prog-src-skycoach",
+   "title": "Leveling guide (site sells game services)",
+   "url": "https://skycoach.gg/blog/arc-raiders/articles/arc-raiders-leveling-guide",
+   "kind": "article",
+   "author": "Skycoach",
+   "date": "2026-02-26"
+  },
+  {
+   "id": "prog-src-wiki-shani",
+   "title": "Shani",
+   "url": "https://arcraiders.wiki/wiki/Shani",
+   "kind": "wiki",
+   "author": "ARC Raiders Wiki",
+   "date": "2026-12-19"
+  },
+  {
    "id": "prog-src-keen",
    "title": "Outpost storage: how to get more stash space",
    "url": "https://www.keengamer.com/articles/guides/arc-raiders-outpost-storage-how-to-get-more-stash-space/",
@@ -454,7 +470,7 @@
     },
     {
      "title": "Search everything",
-     "text": "Each search gives 200 XP, even if the container is empty. Search downed ARC too."
+     "text": "Each ordinary container gives 200 XP, even if the container is empty. Search downed ARC too."
     },
     {
      "title": "Avoid fights",
@@ -646,11 +662,12 @@
    "topic": "getting-started",
    "level": "beginner",
    "title": "Searching is the fastest safe XP",
-   "text": "Every container you search gives 200 XP. It pays even if the container is empty or someone else opened it first, because you are paid for the search and not for the loot. Two creators showed this in raids after the 2.0 update.",
+   "text": "An ordinary container gives 200 XP when you search it. It pays even if the container is empty or someone else opened it first, because you are paid for the search and not for the loot. Two creators showed this in raids after the 2.0 update. A February guide lists up to 500 for airdrops and some bodies, which I could not confirm for 2.0.",
    "sources": [
     "prog-src-v-level",
     "prog-src-v-willy",
-    "prog-src-v-willy2"
+    "prog-src-v-willy2",
+    "prog-src-skycoach"
    ],
    "checked": "confirmed"
   },
@@ -742,7 +759,7 @@
    "topic": "looting",
    "level": "beginner",
    "title": "Buried City is the favourite XP map",
-   "text": "Two creators pick Buried City because its buildings are packed with drawers and lockers. They name the Hospital, Library, Research, Space Travel and Grandioso Apartments. Start with whichever is closest to where you land. The map opens after 8 raids according to the wiki.",
+   "text": "Two creators pick Buried City because its buildings are packed with drawers and lockers. They name the Hospital, Library, Research, Space Travel and Grandioso Apartments. Start with whichever is closest to where you land. The wiki says the map opens after 8 raids on one page and 6 on another.",
    "sources": [
     "prog-src-v-level",
     "prog-src-v-willy",
@@ -1139,12 +1156,14 @@
    "topic": "crafting",
    "level": "beginner",
    "title": "Get the camera cheaply",
-   "text": "The Frozen Trail pass has a basic camera at level 2, according to one video. Shani also sells one for 1,920 Coins. Put it in a quick use slot before the raid.",
+   "text": "The Frozen Trail pass has a basic camera at level 2. Shani also sells one for 1,920 Coins. Put it in a quick use slot before the raid.",
    "sources": [
     "prog-src-v-outpost",
-    "prog-src-at-shani"
+    "prog-src-ggpass",
+    "prog-src-at-shani",
+    "prog-src-wiki-shani"
    ],
-   "checked": "single-source"
+   "checked": "confirmed"
   },
   {
    "id": "prog-seeds-planks",
@@ -1219,7 +1238,7 @@
     "prog-src-wiki-scrappy",
     "prog-src-v-stash"
    ],
-   "checked": "confirmed"
+   "checked": "single-source"
   },
   {
    "id": "prog-activate-pass",
