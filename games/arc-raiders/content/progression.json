@@ -41,6 +41,30 @@
    "date": null
   },
   {
+   "id": "prog-src-off-210",
+   "title": "Store Update 2.1.0",
+   "url": "https://arcraiders.com/news/store-update-2-1-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "prog-src-v-huuge",
+   "title": "ARC Raiders 2.3: Don't Waste Your Skill Points",
+   "url": "https://www.youtube.com/watch?v=iql_yVYSXYk",
+   "kind": "video",
+   "author": "Huuge",
+   "date": "2026-10-31"
+  },
+  {
+   "id": "prog-src-v-diggy",
+   "title": "12 Things I Wish I Knew Sooner With Frozen Trail",
+   "url": "https://www.youtube.com/watch?v=6LqNInSDYKc",
+   "kind": "video",
+   "author": "Diggy",
+   "date": "2026-10-15"
+  },
+  {
    "id": "prog-src-off-211",
    "title": "Store Update 2.11.0",
    "url": "https://arcraiders.com/news/store-update-2-11-0",
@@ -500,7 +524,7 @@
    "id": "prog-skill-plan",
    "title": "A skill point plan for a new player",
    "level": "beginner",
-   "summary": "My plan, built from two creators' picks and checked against the 2.0 tree rules. Points are listed in the order to spend them.",
+   "summary": "My plan, adapted from two creators' picks and checked against the 2.0 tree rules. The choice at point 32 is mine, because creators disagree on it. Points are listed in the order to spend them.",
    "steps": [
     {
      "title": "Points 1 to 11: early Mobility",
@@ -523,8 +547,8 @@
      "text": "Effortless Roll 5, Slip And Slide 3. That makes 30 points in Mobility."
     },
     {
-     "title": "Point 32: Sprinting On Fumes",
-     "text": "You will be about level 31."
+     "title": "Point 32: Wall Run",
+     "text": "You will be about level 31. It lets you run a few steps up a wall to reach a ledge. Creators disagree on this pick: Sprinting On Fumes goes further, but stamina items have not worked during its cooldown since update 2.1.0."
     },
     {
      "title": "Points 33 to 43: start Conditioning",
@@ -542,7 +566,8 @@
    "sources": [
     "prog-src-v-perks",
     "prog-src-v-tree",
-    "prog-src-wiki-skills"
+    "prog-src-wiki-skills",
+    "prog-src-off-210"
    ]
   },
   {
@@ -872,13 +897,16 @@
    "id": "prog-fumes",
    "topic": "skills",
    "level": "beginner",
-   "title": "Aim for Sprinting On Fumes first",
-   "text": "It sits at the end of Mobility, at 30 points. You keep sprinting after your stamina runs out, until you act or get hit. Stamina then takes longer to come back: one test waited 5 seconds after 36 seconds of running and 14 after 72. Two creators pick it first among the end skills of Mobility.",
+   "title": "Think twice about Sprinting On Fumes",
+   "text": "This choice at 30 Mobility points keeps you sprinting on empty, but your stamina then takes long to come back. Since update 2.1.0 (October 13, 2026) stamina items do not work during that cooldown. Creators disagree: Fallout Plays and McBread picked it first in early October, Huuge later timed about 30 seconds of exhaustion, and Diggy says it gets him downed more often. If you are unsure, take Wall Run.",
    "sources": [
+    "prog-src-off-210",
     "prog-src-v-perks",
-    "prog-src-v-tree"
+    "prog-src-v-tree",
+    "prog-src-v-huuge",
+    "prog-src-v-diggy"
    ],
-   "checked": "confirmed"
+   "checked": "disputed"
   },
   {
    "id": "prog-free-vault",
