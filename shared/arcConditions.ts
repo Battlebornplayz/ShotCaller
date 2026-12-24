@@ -57,7 +57,7 @@ export function ceasefire(
   };
 }
 
-/** "Free loadout" as the guide has it: "Not allowed", or "No limit listed". */
+/** "Free loadout" as the guide has it: "Not allowed", or "No limit listed", which is not the same as Embark saying it's fine. */
 export function kitAdvice(name: string, freeLoadout: string | undefined): { free: boolean; text: string } {
   if (freeLoadout === 'Not allowed')
     return {
@@ -67,7 +67,10 @@ export function kitAdvice(name: string, freeLoadout: string | undefined): { free
   if (name === 'Ceasefire')
     return {
       free: true,
-      text: 'Free kit, or your own gear: players can’t hurt each other here, but the robots are tougher.',
+      text: 'No ban on free kits is listed. Free kit or your own gear: players can’t hurt each other here, but the robots are tougher.',
     };
-  return { free: true, text: 'Free kit: if you die, you lose nothing of your own.' };
+  return {
+    free: true,
+    text: 'Take a free kit: if you die, you lose nothing of your own. No ban is listed, but check the map screen.',
+  };
 }
