@@ -705,6 +705,22 @@
       "date": null
     },
     {
+      "id": "faq-src-steam-research2",
+      "title": "Steam discussion: research page restart and reinstall reports",
+      "url": "https://steamcommunity.com/app/1808500/discussions/0/567053171230259485/",
+      "kind": "community",
+      "author": "Steam players",
+      "date": null
+    },
+    {
+      "id": "faq-src-steam-research3",
+      "title": "Steam discussion: research page workaround",
+      "url": "https://steamcommunity.com/app/1808500/discussions/0/743820496266855076/",
+      "kind": "community",
+      "author": "Steam players",
+      "date": null
+    },
+    {
       "id": "faq-src-steam-matriarch",
       "title": "Steam discussion: Matriarch kill credit",
       "url": "https://steamcommunity.com/app/1808500/discussions/0/743820756921751668/",
@@ -880,7 +896,7 @@
       "id": "faq-unlink",
       "topic": "getting-started",
       "question": "Can I unlink my Steam, Xbox or PlayStation account?",
-      "answer": "The first platform you linked cannot be unlinked, and unlinking everything means deleting the account. Read Embark's page before you change any link.",
+      "answer": "You can unlink any platform except the first one you linked. Only Embark Support can remove that one, if you ask them. You also cannot unlink the platform you are signed in with at that moment.",
       "sources": [
         "faq-src-manage-id"
       ],
@@ -1058,7 +1074,7 @@
       "id": "faq-ceasefire-killed",
       "topic": "pvp",
       "question": "Why was I killed by a player in Ceasefire?",
-      "answer": "Most likely the raid was not a Ceasefire one. You must pick the Ceasefire condition itself, not just a map that has it. That is what players on Steam explained; we could not prove it for every case. Look for the condition on the map screen before you queue.",
+      "answer": "We cannot say for certain. Players on Steam guess that the raid was not a Ceasefire one, because you must pick the Ceasefire condition itself and not just a map that has it. Nobody has proved it. Look for the condition on the map screen before you queue.",
       "sources": [
         "faq-src-ceasefire",
         "faq-src-steam-ceasefire-kill"
@@ -1248,9 +1264,10 @@
       "id": "faq-trinkets",
       "topic": "looting",
       "question": "What are trinkets for?",
-      "answer": "Selling. Apart from the ones a project asks for, they have no other use, so turn them into coins.",
+      "answer": "Mostly for selling, but check first. Some are needed for upgrades or projects. For example, one of Scrappy's upgrades takes a Cat Bed. Sell only the ones nothing you are working on asks for.",
       "sources": [
-        "faq-src-wiki-trinkets"
+        "faq-src-wiki-trinkets",
+        "faq-src-wiki-scrappy"
       ],
       "checked": "single-source"
     },
@@ -1443,7 +1460,7 @@
       "id": "faq-wefall-photo",
       "topic": "quests",
       "question": "Why won't the photo in When Everything Falls work?",
-      "answer": "It is a known bug. Embark still listed it in the 2.9.0 notes (December 8, 2026), so you are not doing it wrong.",
+      "answer": "Probably a bug. The 2.9.0 notes (December 8, 2026) say two things: the quest should work now, and, under known issues, the photo of the Launch Towers still does not register for some players. If yours fails on the current version, you are likely one of them.",
       "sources": [
         "faq-src-pn-290",
         "faq-src-steam-wefall"
@@ -1454,9 +1471,11 @@
       "id": "faq-research-placeholder",
       "topic": "quests",
       "question": "Why does my research page show {0} and {1}?",
-      "answer": "It is a display bug that several players reported. Some fixed it by closing the game and clearing downloaded data. We found no official fix, so restart first, then ask Embark Support before deleting any files.",
+      "answer": "It is a bug that several players have reported, and we found no confirmed fix. For one player it went away after a restart, but others say restarting, repairing or reinstalling did not help. Restart once, then report it to Embark Support. One player posted a workaround that deletes game folders, but nobody has confirmed that it works, so we do not recommend it.",
       "sources": [
-        "faq-src-steam-research"
+        "faq-src-steam-research",
+        "faq-src-steam-research2",
+        "faq-src-steam-research3"
       ],
       "checked": "single-source"
     },
@@ -1528,9 +1547,10 @@
       "id": "faq-expedition",
       "topic": "economy",
       "question": "Should I do the Expedition?",
-      "answer": "You do not need to decide yet. It is paused until early 2027 and always optional. You must be level 20, and you give up things like your levels and items for permanent account bonuses.",
+      "answer": "You do not need to decide yet. It is paused until early 2027 and always optional. You must be level 20, and you give up things like your levels and items for permanent account bonuses. Since 1.45.0 (September 8, 2026) you keep your quests unless you choose to reset them.",
       "sources": [
         "faq-src-exp5",
+        "faq-src-pn-145",
         "faq-src-wiki-expedition"
       ],
       "checked": "confirmed"
@@ -1543,7 +1563,7 @@
       "sources": [
         "faq-src-wiki-maps"
       ],
-      "checked": "single-source"
+      "checked": "disputed"
     },
     {
       "id": "faq-conditions-gray",
@@ -1633,7 +1653,7 @@
       "id": "faq-crashing",
       "topic": "settings",
       "question": "What should I try if the game keeps crashing on PC?",
-      "answer": "In this order: update your graphics driver and Windows, turn off Raider Voice (Beta), verify the game files, and close overlays. If you have a 13th or 14th generation Intel CPU, also update your motherboard BIOS, because an instability in those chips can crash games.",
+      "answer": "Embark's suggestions include updating your graphics driver, turning off Raider Voice (Beta), verifying the game files, and closing overlays. You can try them in any order. If you have a 13th or 14th generation Intel CPU, update your motherboard BIOS too. That may stop the known instability from developing, but Embark does not promise that it fixes a PC that already crashes.",
       "sources": [
         "faq-src-fix-crash",
         "faq-src-cpu"
@@ -1735,6 +1755,16 @@
       "checked": "single-source"
     },
     {
+      "id": "faq-family-share-error",
+      "topic": "settings",
+      "question": "Why do I get error ARAU0387 with Steam Family Sharing?",
+      "answer": "Players report it when the owner and a friend play on the shared copy at the same time. It disconnects both of them, and it is not a ban. We found no official explanation or reliable fix. Playing at different times, or each owning a copy, avoids sharing one license.",
+      "sources": [
+        "faq-src-steam-family"
+      ],
+      "checked": "single-source"
+    },
+    {
       "id": "faq-overlays",
       "topic": "settings",
       "question": "Can I be banned for using an overlay or helper app?",
@@ -1760,7 +1790,7 @@
       "id": "faq-streaming",
       "topic": "settings",
       "question": "How do I stop stream snipers?",
-      "answer": "Turn on Streamer Mode, and look at the Matchmaking Privacy setting.",
+      "answer": "Turn on Matchmaking Privacy, under General, Streaming, before you queue. It adds a random delay to your matchmaking and makes the server information on your screen harder to use. In a party, only the leader's setting counts. It makes you harder to follow, but does not guarantee it.",
       "sources": [
         "faq-src-streamer"
       ],
@@ -1803,8 +1833,9 @@
       "id": "faq-cheat-ban",
       "topic": "pvp",
       "question": "How long are cheating bans?",
-      "answer": "Permanent, even for a first offense. You get one appeal per restriction, and hardware bans are final.",
+      "answer": "Permanent. Embark says any account caught cheating is banned for good, even for a first offense. You get one appeal per restriction, and hardware bans are final.",
       "sources": [
+        "faq-src-ac-update",
         "faq-src-bans",
         "faq-src-appeals",
         "faq-src-hwban"
@@ -1836,10 +1867,9 @@
       "id": "faq-family-share",
       "topic": "settings",
       "question": "Can I play through Steam Family Sharing after someone was banned?",
-      "answer": "Probably not. If the shared copy was used by a banned player, that license is restricted on the platform. Players on Steam report error ARAU0387 with shared copies.",
+      "answer": "Probably not. If the shared copy was used by a banned player, that license is restricted on the platform.",
       "sources": [
-        "faq-src-shared-license",
-        "faq-src-steam-family"
+        "faq-src-shared-license"
       ],
       "checked": "confirmed"
     }
