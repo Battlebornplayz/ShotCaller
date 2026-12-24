@@ -4,6 +4,7 @@ import {
   ARC_TOPICS,
   rankWords,
   searchArc,
+  unlockId,
   unlocksAt,
   type ArcEntry,
   type ArcGuide,
@@ -215,7 +216,9 @@ function LevelCard() {
   const list = (unlocks: ArcUnlock[]) => (
     <ul className="arc-list">
       {unlocks.map((u) => (
-        <li key={u.what}>{u.what}</li>
+        <li key={u.what}>
+          {u.what} <CheckedTag id={unlockId(u)} />
+        </li>
       ))}
     </ul>
   );
@@ -235,7 +238,7 @@ function LevelCard() {
         </details>
       )}
       <p className="muted" style={{ fontSize: 12 }}>
-        Not fact-checked yet. Trader levels come from one site, so check the lock in the game.
+        Trader levels come from one site, so check the lock in the game.
       </p>
       <Sources ids={[...new Set(next.flatMap((u) => u.sources))]} />
     </Card>

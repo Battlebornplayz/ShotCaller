@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { arcContent, arcEntry, arcShop, arcSources, entryStatus, factStatus, statusOf } from '../../games/arc-raiders/content';
-import { ARC_KINDS, ARC_TOPICS, compareSentence, compareWeapon, entryFields, searchArc, shopFor, unlocksAt, type ArcEntry, type ArcKind, type ArcTopic } from '../../shared/arcRaiders';
+import { ARC_KINDS, ARC_TOPICS, compareSentence, compareWeapon, entryFields, searchArc, shopFor, unlockId, unlocksAt, type ArcEntry, type ArcKind, type ArcTopic } from '../../shared/arcRaiders';
 import { getArcLive } from '../arc/screenReader';
 import { getSettings } from '../settings';
 import { fail, json, type ToolSet } from './tools';
@@ -115,7 +115,7 @@ export const arcTools: ToolSet = {
         const { level } = getSettings().arc;
         return json({
           level,
-          opensNext: unlocksAt(arcContent.unlocks, level ?? 0).next.map((u) => ({ ...u, sources: cite(u.sources) })),
+          opensNext: unlocksAt(arcContent.unlocks, level ?? 0).next.map((u) => ({ ...u, status: statusOf(unlockId(u)), sources: cite(u.sources) })),
           screenReader: live.mode,
           lookingAt: e && live.seen ? { ...card(e), tier: live.seen.tier, seenSecondsAgo: Math.round((Date.now() - live.seen.at) / 1000) } : null,
           guideCheckedAgainst: arcContent.gameVersion,

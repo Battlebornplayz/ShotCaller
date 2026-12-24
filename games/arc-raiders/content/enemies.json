@@ -1061,7 +1061,7 @@
     },
     {
      "label": "Best against it",
-     "value": "One Ferro or Anvil round to the center goes through the shell. Light and medium guns can break the shell with a short burst, or wait for it to open."
+     "value": "One Ferro or Anvil round to the center goes through the shell. With other guns, wait for the front to open."
     },
     {
      "label": "When to run",
@@ -1098,6 +1098,10 @@
     {
      "label": "Latest change",
      "value": "2.9.0: sees farther and wobbles when armor breaks."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Light guns on the closed shell: the wiki says light bullets bounce off. Gamer Guides says a short burst from a Kettle or SMG breaks the plates."
     }
    ],
    "tips": [
@@ -1278,7 +1282,7 @@
    "plainType": "Floating shrapnel robot",
    "plainUse": [
     "Do not run. Stand by a corner or doorway.",
-    "When it screams, step behind cover, then step out and shoot the blue jets underneath."
+    "When it screams, step behind cover, then step out and shoot the small blue jets around its lower half."
    ],
    "group": "Small ground machines",
    "summary": "Chases you indoors and blasts shrapnel in every direction.",
@@ -2013,7 +2017,7 @@
    "facts": [
     {
      "label": "Weak spot",
-     "value": "The yellow parts on its unarmored back."
+     "value": "The joints that hold each pair of guns; break one and those two guns drop off. Also the yellow parts on its unarmored back."
     },
     {
      "label": "Danger",
@@ -2101,7 +2105,7 @@
     },
     {
      "label": "Danger",
-     "value": "Very high. Two rockets can down you, and the blast reaches around cover."
+     "value": "Very high. Each missile does about 90 damage, so two can down you. The blast reaches around cover."
     },
     {
      "label": "Best against it",
@@ -2129,7 +2133,7 @@
     },
     {
      "label": "Part health",
-     "value": "Body 1,100, each engine 345, each missile 90."
+     "value": "Body 1,100, each engine 345, missile pods 2,000."
     },
     {
      "label": "How far it sees",
@@ -2464,7 +2468,7 @@
     },
     {
      "label": "Danger",
-     "value": "Very high. Long-range shells, plus a shockwave if you stand too close."
+     "value": "Very high. Long-range shells of about 90 damage each, plus a shockwave if you stand too close."
     },
     {
      "label": "Best against it",
@@ -2492,7 +2496,7 @@
     },
     {
      "label": "Part health",
-     "value": "Body 2,670, rear canister 450, each knee 180, each shell 90."
+     "value": "Body 2,670, rear canister 450, each knee 180, each upper leg 280."
     },
     {
      "label": "How far it sees",
@@ -2605,12 +2609,16 @@
     {
      "label": "Sources disagree",
      "value": "Fire: the wiki and CrazyShoot2.0 still like Blaze Grenades. Diggy, Millzaa and GamesRecon say fire is no longer a big weakness."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Broken legs: Gamer Guides says it can barely jump after that. Other sources say it slows down but can still jump."
     }
    ],
    "tips": [
-    "Breaking legs slows it but does not stop it from jumping.",
     "It crouches before it jumps. Move sideways then, not straight back.",
-    "Yellow electric lines on its body mean the shockwave is about a second away. Close the door or back off."
+    "Yellow electric lines on its body mean the shockwave is about a second away. Close the door or back off.",
+    "Break its upper legs and it can barely jump, though it still moves and attacks (Gamer Guides)."
    ],
    "sources": [
     "en-src-wiki-leaper",
@@ -2787,6 +2795,10 @@
     {
      "label": "Sources disagree",
      "value": "Legs or head: Gamer Guides aims for the head plates and the core. The official 2.9.0 notes and Diggy's December 10 test favor the legs. The guide above follows the newer one."
+    },
+    {
+     "label": "Sources disagree",
+     "value": "Leg count: the wiki and the in-game Codex text say six. Gamer Guides also calls it four-legged on the same page."
     }
    ],
    "tips": [
@@ -2915,7 +2927,7 @@
     },
     {
      "label": "When to run",
-     "value": "Stay indoors when its cannons are active."
+     "value": "Stay indoors when its cannons are active. The wiki alone says they only shoot about 250 meters."
     },
     {
      "label": "Drops",

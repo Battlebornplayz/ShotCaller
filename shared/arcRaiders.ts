@@ -232,6 +232,9 @@ export function mergeArcContent(parts: Partial<ArcContent>[]): ArcContent {
   };
 }
 
+/** Unlocks have no id in the research, so verdicts go by what they say. */
+export const unlockId = (u: ArcUnlock) => `unlock:${u.what}`;
+
 /**
  * Drops everything the fact-check found wrong or out of date: whole tips and entries, or single facts and numbers.
  * Better a gap than a mistake.
@@ -248,6 +251,7 @@ export function applyVerdicts(c: ArcContent, verdicts: ArcVerdict[]): ArcContent
     tips: keep(c.tips),
     loadouts: keep(c.loadouts),
     faq: keep(c.faq),
+    unlocks: c.unlocks.filter((u) => !gone.has(unlockId(u))),
     entries: keep(c.entries).map((e) => {
       const drop = badFields.get(e.id);
       if (!drop) return e;
