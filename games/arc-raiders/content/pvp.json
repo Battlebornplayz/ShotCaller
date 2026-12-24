@@ -1,1 +1,1702 @@
-{}
+{
+ "sources": [
+  {
+   "id": "pvp-src-lyric",
+   "title": "How To PvP Like a PRO in ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=Y0DibnJeooI",
+   "kind": "video",
+   "author": "lyr1c",
+   "date": "2026-05-29"
+  },
+  {
+   "id": "pvp-src-cdthree",
+   "title": "4 Ways to Win More Fights in ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=kdvYHUHq4LM",
+   "kind": "video",
+   "author": "CDthree",
+   "date": "2026-08-31"
+  },
+  {
+   "id": "pvp-src-jussy",
+   "title": "How to WIN more fights in Arc Raiders!",
+   "url": "https://www.youtube.com/watch?v=xKMW7sXXCYI",
+   "kind": "video",
+   "author": "Jussyowl",
+   "date": "2026-10-18"
+  },
+  {
+   "id": "pvp-src-crazy1700",
+   "title": "Ultimate PvP tips I wish I knew 1700 hours ago",
+   "url": "https://www.youtube.com/watch?v=89x2GHImhV4",
+   "kind": "video",
+   "author": "Crazymrpipz",
+   "date": "2026-05-28"
+  },
+  {
+   "id": "pvp-src-crazyteam",
+   "title": "Ultimate PvP tips to stop losing loot: teamplay guide",
+   "url": "https://www.youtube.com/watch?v=OGbACv326Pw",
+   "kind": "video",
+   "author": "Crazymrpipz",
+   "date": "2026-03-27"
+  },
+  {
+   "id": "pvp-src-crazy1v3",
+   "title": "Advanced PvP tips to win 1v2 and 1v3",
+   "url": "https://www.youtube.com/watch?v=06oDJCkPN0E",
+   "kind": "video",
+   "author": "Crazymrpipz",
+   "date": "2026-01-17"
+  },
+  {
+   "id": "pvp-src-tribiteam",
+   "title": "PVP Hygiene Tips (Positioning, Aggression, Teamplay)",
+   "url": "https://www.youtube.com/watch?v=Jg4hKx6QhTA",
+   "kind": "video",
+   "author": "Tribi",
+   "date": "2025-12-27"
+  },
+  {
+   "id": "pvp-src-tribisolo",
+   "title": "Solo PVP Tips (Timings, Aggression, Awareness)",
+   "url": "https://www.youtube.com/watch?v=gvlvdhAtSL8",
+   "kind": "video",
+   "author": "Tribi",
+   "date": "2026-02-20"
+  },
+  {
+   "id": "pvp-src-mark",
+   "title": "10 PvP Tips That Separate Beginners From The Pros",
+   "url": "https://www.youtube.com/watch?v=0DSS5kgEMQI",
+   "kind": "video",
+   "author": "MarkClarkk",
+   "date": "2026-06-12"
+  },
+  {
+   "id": "pvp-src-derinov",
+   "title": "I Got BETTER At Arc Raiders SOLO PvP By Playing Like THIS",
+   "url": "https://www.youtube.com/watch?v=p3nYDlcuryA",
+   "kind": "video",
+   "author": "DERIDIUM",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "pvp-src-deridec",
+   "title": "The HARSH Reality Of SOLO PVP In Arc Raiders",
+   "url": "https://www.youtube.com/watch?v=degqXXGXKUE",
+   "kind": "video",
+   "author": "DERIDIUM",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "pvp-src-ned",
+   "title": "30 PvP Tips to DOMINATE in Arc Raiders",
+   "url": "https://www.youtube.com/watch?v=u33I-w1g3_U",
+   "kind": "video",
+   "author": "TacticalNed",
+   "date": "2025-10-15"
+  },
+  {
+   "id": "pvp-src-takibo",
+   "title": "Aggressive Play PvP Tips",
+   "url": "https://www.youtube.com/watch?v=Ljep2Q6CZF0",
+   "kind": "video",
+   "author": "takibo",
+   "date": "2025-11-27"
+  },
+  {
+   "id": "pvp-src-brad",
+   "title": "ARC Raiders PvP Is EASY If You Learn THIS!",
+   "url": "https://www.youtube.com/watch?v=Mf2EKLAkrQM",
+   "kind": "video",
+   "author": "BradQuackson",
+   "date": "2025-11-16"
+  },
+  {
+   "id": "pvp-src-jesse",
+   "title": "If You Have to PvP in Arc Raiders, Here's How To Win",
+   "url": "https://www.youtube.com/watch?v=AqjLMMjPf1M",
+   "kind": "video",
+   "author": "JesseKazam",
+   "date": "2025-11-24"
+  },
+  {
+   "id": "pvp-src-giga",
+   "title": "You NEED To Know These AUDIO Ranges In ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=TLj5kp3drWE",
+   "kind": "video",
+   "author": "Gigabeef",
+   "date": "2025-11-13"
+  },
+  {
+   "id": "pvp-src-legacy",
+   "title": "How to Outsmart Every Rat: Stop Dying to Ambushes",
+   "url": "https://www.youtube.com/watch?v=YpewsRyYaJI",
+   "kind": "video",
+   "author": "Legacy Gaming",
+   "date": "2025-11-26"
+  },
+  {
+   "id": "pvp-src-sinister",
+   "title": "Stop Playing Solo vs Squads UNTIL You Learn This",
+   "url": "https://www.youtube.com/watch?v=q_05ahUq17M",
+   "kind": "video",
+   "author": "SiNisterPlaysGames",
+   "date": "2026-01-29"
+  },
+  {
+   "id": "pvp-src-geck0",
+   "title": "Why Saying I'm Friendly Gets You Killed",
+   "url": "https://www.youtube.com/watch?v=BvFECDkyKns",
+   "kind": "video",
+   "author": "Geck0",
+   "date": "2025-11-21"
+  },
+  {
+   "id": "pvp-src-cyficy",
+   "title": "HOW TO RAT IN ARC RAIDERS",
+   "url": "https://www.youtube.com/watch?v=iPUz_iSVyDQ",
+   "kind": "video",
+   "author": "CYFICY",
+   "date": "2026-10-01"
+  },
+  {
+   "id": "pvp-src-yank",
+   "title": "Nobody Is Using the BEST Grenade in ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=yJO2ZeaGwr8",
+   "kind": "video",
+   "author": "FadeClippedYou",
+   "date": "2026-10-19"
+  },
+  {
+   "id": "pvp-src-grapple",
+   "title": "Nobody Is Using These Two Gadgets Together",
+   "url": "https://www.youtube.com/watch?v=cnzKCL2ITWo",
+   "kind": "video",
+   "author": "FadeClippedYou",
+   "date": "2026-10-14"
+  },
+  {
+   "id": "pvp-src-qwufy",
+   "title": "The New BEST Grenade in Arc Raiders",
+   "url": "https://www.youtube.com/watch?v=SvzcEFbhAls",
+   "kind": "video",
+   "author": "Qwufy",
+   "date": "2026-10-04"
+  },
+  {
+   "id": "pvp-src-bent",
+   "title": "The ONLY Build You Need in ARC Raiders (PvP & PvE)",
+   "url": "https://www.youtube.com/watch?v=tUTXI8Whe3Q",
+   "kind": "video",
+   "author": "Bentekkers",
+   "date": "2026-11-16"
+  },
+  {
+   "id": "pvp-src-zlaner",
+   "title": "PvPing With Amplified Weapons Isn't Fair",
+   "url": "https://www.youtube.com/watch?v=PyhT6-w9H_g",
+   "kind": "video",
+   "author": "ZLANER",
+   "date": "2026-10-30"
+  },
+  {
+   "id": "pvp-src-millzaa",
+   "title": "The Anvil Is NO LONGER the Best Budget Option",
+   "url": "https://www.youtube.com/watch?v=IAJZWyrSD78",
+   "kind": "video",
+   "author": "Millzaa",
+   "date": "2026-11-11"
+  },
+  {
+   "id": "pvp-src-jfritts",
+   "title": "Move Like a Pro in Arc Raiders",
+   "url": "https://www.youtube.com/watch?v=UkPd8XvJOjY",
+   "kind": "video",
+   "author": "JFritts Games",
+   "date": "2026-08-03"
+  },
+  {
+   "id": "pvp-src-soul",
+   "title": "How to PVP Like a GOD in ARC Raiders",
+   "url": "https://www.youtube.com/watch?v=DEF4meMuLBM",
+   "kind": "video",
+   "author": "Soul Kings",
+   "date": "2026-05-31"
+  },
+  {
+   "id": "pvp-src-exzact",
+   "title": "UPDATED Ultimate Advanced Movement Guide",
+   "url": "https://www.youtube.com/watch?v=7KvQ43vHNZE",
+   "kind": "video",
+   "author": "exZact",
+   "date": "2026-01-24"
+  },
+  {
+   "id": "pvp-src-alcurist",
+   "title": "ARC Raiders Has A HUGE Matchmaking Problem",
+   "url": "https://www.youtube.com/watch?v=QkegSWRWfKc",
+   "kind": "video",
+   "author": "alcurist",
+   "date": "2026-11-05"
+  },
+  {
+   "id": "pvp-src-potenza",
+   "title": "PvP Guide: Underrated tips that will win you more fights",
+   "url": "https://www.youtube.com/watch?v=9isxFgj7x6Y",
+   "kind": "video",
+   "author": "Potenza",
+   "date": "2026-03-14"
+  },
+  {
+   "id": "pvp-src-musicraft",
+   "title": "Why ARC Raiders PvP is UNPLAYABLE now",
+   "url": "https://www.youtube.com/watch?v=tN59UMgBNDg",
+   "kind": "video",
+   "author": "Musicraft100",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "pvp-src-torrq",
+   "title": "ZERO to HERO PVP with Controller",
+   "url": "https://www.youtube.com/watch?v=Dtiq685U3LQ",
+   "kind": "video",
+   "author": "Torrq",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "pvp-src-off20",
+   "title": "Frozen Trail 2.0 update",
+   "url": "https://arcraiders.com/news/frozen-trail-2-0-update",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "pvp-src-off29",
+   "title": "Live Update 2.9.0",
+   "url": "https://arcraiders.com/news/live-update-2-9-0",
+   "kind": "official",
+   "author": "Embark Studios",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "pvp-src-ratwatch",
+   "title": "Patch notes tracker",
+   "url": "https://ratwatch.gg/patch-notes",
+   "kind": "community",
+   "author": "ratwatch.gg",
+   "date": null
+  },
+  {
+   "id": "pvp-src-myths",
+   "title": "Embark busts 9 myths about aggression-based matchmaking",
+   "url": "https://pcgamer.com/games/third-person-shooter/embark-busts-9-myths-about-arc-raiders-aggression-based-matchmaking-and-says-defending-yourself-is-no-longer-a-hostile-action",
+   "kind": "article",
+   "author": "PC Gamer",
+   "date": "2026-05-20"
+  },
+  {
+   "id": "pvp-src-radar",
+   "title": "Only the PvP fights players choose to initiate count",
+   "url": "https://www.gamesradar.com/games/third-person-shooter/arc-raiders-makes-it-official-only-the-pvp-fights-players-choose-to-initiate-will-impact-your-aggression-rating-for-matchmaking/",
+   "kind": "article",
+   "author": "GamesRadar",
+   "date": "2026-07-28"
+  },
+  {
+   "id": "pvp-src-timesaver",
+   "title": "Arc Raiders PvP tips",
+   "url": "https://timesaver.gg/blog/arc-raiders-pvp-tips",
+   "kind": "community",
+   "author": "timesaver.gg",
+   "date": "2026-11-11"
+  },
+  {
+   "id": "pvp-src-mp1st",
+   "title": "Patch 2.1 notes",
+   "url": "https://mp1st.com/title-updates-and-patches/arc-raiders-patch-2-1-starts-pve-toggle-beta-update-1-000-064",
+   "kind": "article",
+   "author": "MP1st",
+   "date": null
+  },
+  {
+   "id": "pvp-src-yankguide",
+   "title": "Yank Grenade guide",
+   "url": "https://gamingpromax.com/arc-raiders-yank-grenade-guide/",
+   "kind": "article",
+   "author": "Gaming ProMax",
+   "date": "2026-10-11"
+  },
+  {
+   "id": "pvp-src-bloxodes",
+   "title": "Ceasefire PvE map condition explained",
+   "url": "https://bloxodes.com/articles/arc-raiders-ceasefire-pve-map-condition",
+   "kind": "article",
+   "author": "Bloxodes",
+   "date": null
+  }
+ ],
+ "guides": [
+  {
+   "id": "pvp-guide-win-a-1v1",
+   "title": "Win a one-against-one",
+   "level": "beginner",
+   "summary": "The order most of the players here follow.",
+   "steps": [
+    {
+     "title": "Listen",
+     "text": "Work out where they are and what gun they carry."
+    },
+    {
+     "title": "Get an advantage",
+     "text": "Chip them, throw something or wait until they are busy."
+    },
+    {
+     "title": "Peek briefly",
+     "text": "Shoot, then hide. Come out somewhere else next time."
+    },
+    {
+     "title": "Push the crack",
+     "text": "When the shield breaks and you are close, slide or roll in."
+    },
+    {
+     "title": "Reset",
+     "text": "Cover, heal, reload, listen. Loot last."
+    }
+   ],
+   "sources": [
+    "pvp-src-mark",
+    "pvp-src-takibo",
+    "pvp-src-crazy1700",
+    "pvp-src-jesse"
+   ]
+  },
+  {
+   "id": "pvp-guide-solo-vs-squad",
+   "title": "Survive alone against a squad",
+   "level": "advanced",
+   "summary": "You are not fighting three people. You are fighting one, three times.",
+   "steps": [
+    {
+     "title": "Break sight",
+     "text": "Smoke and leave the spot where they last saw you."
+    },
+    {
+     "title": "Slow the chase",
+     "text": "Leave mines spread along your path."
+    },
+    {
+     "title": "Catch one alone",
+     "text": "Wait for the first to arrive ahead of the others."
+    },
+    {
+     "title": "Move and refill",
+     "text": "Change position, overlap heals, get back to full."
+    },
+    {
+     "title": "Repeat or leave",
+     "text": "If you cannot separate them, get out."
+    }
+   ],
+   "sources": [
+    "pvp-src-crazy1v3",
+    "pvp-src-tribisolo"
+   ]
+  },
+  {
+   "id": "pvp-guide-got-shot-first",
+   "title": "What to do when you are shot first",
+   "level": "beginner",
+   "summary": "The first two seconds decide it.",
+   "steps": [
+    {
+     "title": "Break line of sight",
+     "text": "Roll to hard cover."
+    },
+    {
+     "title": "Decide",
+     "text": "Close enemy: shoot back. Far or unseen: leave."
+    },
+    {
+     "title": "Smoke if stuck",
+     "text": "Then move, because bullets pass through."
+    },
+    {
+     "title": "Heal somewhere else",
+     "text": "Not where you were hit."
+    },
+    {
+     "title": "Come back from a new angle",
+     "text": "Or walk away."
+    }
+   ],
+   "sources": [
+    "pvp-src-takibo",
+    "pvp-src-cdthree",
+    "pvp-src-derinov"
+   ]
+  },
+  {
+   "id": "pvp-guide-clear-a-camper",
+   "title": "Clear a suspected camper",
+   "level": "beginner",
+   "summary": "Make them move without walking into their angle.",
+   "steps": [
+    {
+     "title": "Look for clues",
+     "text": "Open doors, broken cameras, silence after shots."
+    },
+    {
+     "title": "Use the camera",
+     "text": "Check the room from outside, both shoulders."
+    },
+    {
+     "title": "Tag or grenade",
+     "text": "Tagging Grenade first, then damage or a Yank Grenade."
+    },
+    {
+     "title": "Enter ready",
+     "text": "Slide in, checking the deep corners."
+    },
+    {
+     "title": "Or skip it",
+     "text": "Another route is often better."
+    }
+   ],
+   "sources": [
+    "pvp-src-crazy1700",
+    "pvp-src-legacy",
+    "pvp-src-soul",
+    "pvp-src-yank"
+   ]
+  },
+  {
+   "id": "pvp-guide-meet-a-stranger",
+   "title": "Meet a stranger when solo",
+   "level": "beginner",
+   "summary": "Give them a chance without giving them your back.",
+   "steps": [
+    {
+     "title": "Stay in cover",
+     "text": "Speak first from there, calmly."
+    },
+    {
+     "title": "Watch the hands",
+     "text": "Is the gun away? Are they moving to an angle?"
+    },
+    {
+     "title": "Show yourself slowly",
+     "text": "Only if the signs are good."
+    },
+    {
+     "title": "Offer or ask",
+     "text": "Ask what they need. Vague answers are a warning."
+    },
+    {
+     "title": "Part ways or team up",
+     "text": "If unsure, go the other way and check behind you."
+    }
+   ],
+   "sources": [
+    "pvp-src-geck0",
+    "pvp-src-legacy"
+   ]
+  },
+  {
+   "id": "pvp-guide-trio-push",
+   "title": "Push a team as a trio",
+   "level": "advanced",
+   "summary": "Start together, finish quickly, then expect the next team.",
+   "steps": [
+    {
+     "title": "Line up",
+     "text": "Everyone sees a target. Nobody shoots yet."
+    },
+    {
+     "title": "Count 3-2-1",
+     "text": "Shoot or throw together."
+    },
+    {
+     "title": "Take ground",
+     "text": "Showstopper or smoke, then move up on the knock."
+    },
+    {
+     "title": "Trade",
+     "text": "One draws fire, another finishes."
+    },
+    {
+     "title": "Lock down",
+     "text": "Door Blocker or mine behind you, heal, one watches, then loot."
+    }
+   ],
+   "sources": [
+    "pvp-src-tribiteam",
+    "pvp-src-crazyteam",
+    "pvp-src-lyric",
+    "pvp-src-soul"
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "id": "pvp-advantage-first",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Do not take 50/50 fights",
+   "text": "If both of you are healthy and aware of each other, do not run at them. Chip their health, catch them distracted or wait for a better angle, then push.",
+   "sources": [
+    "pvp-src-mark",
+    "pvp-src-tribisolo",
+    "pvp-src-soul"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-push-on-crack",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Push when their shield breaks",
+   "text": "The shield-break sound is your signal, but only if you are close enough to reach them before they heal. From far away it means little.",
+   "sources": [
+    "pvp-src-takibo",
+    "pvp-src-brad",
+    "pvp-src-crazy1700"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-fight-or-leave",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Hit first? Fight back or move, never heal on the spot",
+   "text": "Healing where you were shot invites a push or a grenade. Run if they are far or unseen. Shoot back if they are right on you, then heal once they back off.",
+   "sources": [
+    "pvp-src-takibo",
+    "pvp-src-cdthree"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-change-spot",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Change spot after every exchange",
+   "text": "They act on where they last saw you. Peek from the same place twice and they are already aiming there.",
+   "sources": [
+    "pvp-src-jesse",
+    "pvp-src-cdthree",
+    "pvp-src-lyric"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-high-ground",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Take the high ground, then stay healthy on it",
+   "text": "Hold the best spot in the area and shoot from there. Others must run, fight each other or push you at a disadvantage.",
+   "sources": [
+    "pvp-src-lyric",
+    "pvp-src-ned",
+    "pvp-src-tribiteam"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-leave-the-sandwich",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Never sit between two teams",
+   "text": "When a second team arrives, break off and move out of the middle. Let the two teams meet, then come back when you hear a knock.",
+   "sources": [
+    "pvp-src-crazyteam",
+    "pvp-src-lyric"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-third-party-timing",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "How to join someone else's fight",
+   "text": "Wait until somebody is cracked or knocked, then go in quickly between them so they cannot reset. Arriving early just makes you a target. Joining counts as starting a fight for matchmaking.",
+   "sources": [
+    "pvp-src-tribisolo",
+    "pvp-src-soul",
+    "pvp-src-lyric",
+    "pvp-src-ratwatch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-no-long-trades",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Skip 100 metre shoot-outs",
+   "text": "You cannot reach a knocked player before the revive. You only lose ammo and healing and tell the map where you are.",
+   "sources": [
+    "pvp-src-takibo",
+    "pvp-src-ned"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-range-fit",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Fight at your gun's range",
+   "text": "With an SMG or shotgun, stay hidden and close in through cover first. With an Anvil, Ferro or Renegade, keep the distance.",
+   "sources": [
+    "pvp-src-ned",
+    "pvp-src-jesse",
+    "pvp-src-jfritts"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-know-exit",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Know your way out before you shoot",
+   "text": "Pick the exit before starting a fight or looting a room. Getting out with your kit beats one more kill.",
+   "sources": [
+    "pvp-src-ned",
+    "pvp-src-jesse"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-wall-gap",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Do not press against cover",
+   "text": "Too close to a wall and your shots go into it, the floor or the sky. Stand a little back.",
+   "sources": [
+    "pvp-src-ned"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-patient-or-aggressive",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Patient or aggressive?",
+   "text": "Players disagree on style. takibo says the game favours defence and JesseKazam says sudden aggression often wins. They agree on the switch: be slow until you have an advantage, then commit fully.",
+   "sources": [
+    "pvp-src-takibo",
+    "pvp-src-jesse",
+    "pvp-src-lyric"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "pvp-camera-first",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Look with the camera before you peek",
+   "text": "Third person lets you see round cover with your body hidden. Watch until you know where they are, and remember that they can do the same.",
+   "sources": [
+    "pvp-src-cdthree",
+    "pvp-src-ned"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-left-shoulder",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Hold the side they do not expect",
+   "text": "The camera starts over the right shoulder, so most people check the same side of a doorway. Swap to the left shoulder and hold the other side. Since update 2.1 repeated swaps have a short cooldown.",
+   "sources": [
+    "pvp-src-cdthree",
+    "pvp-src-jussy",
+    "pvp-src-mp1st"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-slide-peek",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Slide out, shoot, roll back",
+   "text": "Slide round the corner, fire, then dodge roll back the way you came. Best with shotguns and SMGs. Avoid it with the Anvil or Ferro, whose spread is poor while sliding.",
+   "sources": [
+    "pvp-src-takibo",
+    "pvp-src-brad",
+    "pvp-src-exzact"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-jump-peek",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Jump peeks: useful but risky",
+   "text": "A jump makes your head hard to hit and shots stay accurate early in the jump. But you cannot take it back, and auto-climb can grab a ledge.",
+   "sources": [
+    "pvp-src-takibo",
+    "pvp-src-jfritts",
+    "pvp-src-exzact"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-slow-peek",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Avoid the slow aimed walk-out",
+   "text": "Creeping round a corner while aiming gives a decent player an easy headshot. Use it only when they do not know you are there.",
+   "sources": [
+    "pvp-src-takibo"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-bait-shots",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Bait the magazine, push the reload",
+   "text": "Show a shoulder or fake a push so they fire. Go in when you hear the reload.",
+   "sources": [
+    "pvp-src-jussy",
+    "pvp-src-jfritts",
+    "pvp-src-cdthree"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-swap-then-roll",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Swap weapon, then roll",
+   "text": "Shoot, press swap, then roll straight away. The new gun is ready when you stand up. Rolling first is much slower.",
+   "sources": [
+    "pvp-src-jussy",
+    "pvp-src-mark",
+    "pvp-src-exzact"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-slide-ready",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Enter dangerous corners in a slide",
+   "text": "A sprint leaves a delay before you can shoot. A slide has your gun ready to fire from the hip.",
+   "sources": [
+    "pvp-src-mark",
+    "pvp-src-crazy1700"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-hipfire",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Hip-fire inside about 10 metres",
+   "text": "Hip-fire is more accurate than in most shooters and easier to track with up close. takibo landed 11 of 14 jumping hip shots at 14 metres in a November 2025 test.",
+   "sources": [
+    "pvp-src-mark",
+    "pvp-src-takibo"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-roll-to-close",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Roll the last few metres",
+   "text": "When someone is nearly down behind cover, dodge roll at them instead of sprinting. You are much harder to hit.",
+   "sources": [
+    "pvp-src-mark",
+    "pvp-src-crazy1700"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-roll-off-ledge",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Roll off the top of a ledge, not at the bottom",
+   "text": "Rolling off the edge lets you shoot as soon as you land. exZact puts the limit at about 10 metres in January 2026, before landing rolls were changed, so test it first.",
+   "sources": [
+    "pvp-src-jfritts",
+    "pvp-src-exzact"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-adrenaline-before",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Use an Adrenaline Shot before the fight",
+   "text": "Bring at least five. Top up as you commit, because no stamina means no rolls. Since update 2.3.0 it works on a full bar, but a second one only restarts the timer.",
+   "sources": [
+    "pvp-src-jfritts",
+    "pvp-src-bent",
+    "pvp-src-ratwatch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-listen-first",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Stop and listen for a minute",
+   "text": "Stand still at spawn and outside buildings. You can hear spawns, fights, doors and healing, then choose who to approach.",
+   "sources": [
+    "pvp-src-tribisolo",
+    "pvp-src-crazy1700",
+    "pvp-src-lyric"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-audio-ranges",
+   "topic": "stealth",
+   "level": "advanced",
+   "title": "How far sounds carry",
+   "text": "Tested with two players outdoors in November 2025: walking or slow crouching 28 m, crouching 30 m, running 43 m, sprinting 50 m, sliding 60 m, bandage 60 m, shield recharger 70 m, landing from a jump 80 m, gunfire 500 m or more. Audio has been patched since, so use the order more than the numbers.",
+   "sources": [
+    "pvp-src-giga"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-jumping-noise",
+   "topic": "stealth",
+   "level": "advanced",
+   "title": "Does jumping make you quieter?",
+   "text": "Players disagree. Two say the time in the air breaks up your footsteps and lets you hear better. A two-player test found the landing was the loudest movement sound of all. So hop to listen while travelling, and do not hop when sneaking up.",
+   "sources": [
+    "pvp-src-mark",
+    "pvp-src-jfritts",
+    "pvp-src-giga"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "pvp-inventory-silent",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Opening your inventory is silent",
+   "text": "In a two-player test other players heard nothing. Swap gadgets before a fight without worry, but not during one. November 2025.",
+   "sources": [
+    "pvp-src-giga"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-door-clues",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Read open doors and broken cameras",
+   "text": "A door that is normally shut, a broken camera or fallen machines mean someone came through. Slow down and check the corners.",
+   "sources": [
+    "pvp-src-crazy1700",
+    "pvp-src-soul"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-white-smoke",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "White smoke means a player just fired",
+   "text": "Player gunfire leaves white smoke that hangs for a while. ARC machines leave darker, black smoke.",
+   "sources": [
+    "pvp-src-mark",
+    "pvp-src-crazy1700"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-flares",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "A flare brings company",
+   "text": "Every knocked raider sends up a flare. Finish and move, or expect a third party. Flares can be faked with a gadget.",
+   "sources": [
+    "pvp-src-ned",
+    "pvp-src-jesse"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-read-kit",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Read their shield and guns",
+   "text": "Panels on the back show the shield: one green, two blue, three purple. The second gun is visible on their back. If they carry close-range guns, keep away from them.",
+   "sources": [
+    "pvp-src-ned",
+    "pvp-src-legacy"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-mic-off",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Proximity chat gives away squads",
+   "text": "Nearby enemies hear you and can see your name appear. Keep it on push-to-talk.",
+   "sources": [
+    "pvp-src-ned"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-silencer-solo",
+   "topic": "solo",
+   "level": "advanced",
+   "title": "Silencer for solo play",
+   "text": "DERIDIUM gives up a barrel attachment for one, saying it buys a split second before enemies or third parties place you.",
+   "sources": [
+    "pvp-src-derinov",
+    "pvp-src-bent"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-no-rush-loot",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Knock, cover, heal, then loot",
+   "text": "You are most at risk just after a knock, while looting and while healing. Get behind cover, refill, listen and only then open the body. MarkClarkk has waited four or five minutes.",
+   "sources": [
+    "pvp-src-tribisolo",
+    "pvp-src-mark",
+    "pvp-src-crazy1700"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-smoke-the-body",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Smoke the body before looting",
+   "text": "DERIDIUM calls it never a waste because so many deaths come while looting. Bullets still go through, so stay low and quick.",
+   "sources": [
+    "pvp-src-derinov",
+    "pvp-src-tribisolo",
+    "pvp-src-deridec"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-barricade-loot",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Barricade yourself while looting",
+   "text": "Bring about three Barricade Kits. Put them on the open sides before you open the body.",
+   "sources": [
+    "pvp-src-mark",
+    "pvp-src-lyric",
+    "pvp-src-potenza"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-corners-slowly",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Clear corners slowly or with a throwable",
+   "text": "Campers wait for people who rush. Take corners wide and slow, or throw any damaging grenade in first.",
+   "sources": [
+    "pvp-src-legacy",
+    "pvp-src-crazyteam"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-campers-are-patient",
+   "topic": "stealth",
+   "level": "advanced",
+   "title": "Silence does not mean empty",
+   "text": "One squad sat still in a bunker corner for about eight minutes and let checks pass. If you were shot from somewhere, treat it as occupied until you have seen every corner.",
+   "sources": [
+    "pvp-src-soul",
+    "pvp-src-deridec"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-tagging",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Tagging Grenade finds hiders",
+   "text": "Bounce one into a cave, room or corner to mark whoever is inside, then throw damage at the mark.",
+   "sources": [
+    "pvp-src-soul",
+    "pvp-src-legacy"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-zipline-danger",
+   "topic": "stealth",
+   "level": "beginner",
+   "title": "Zip lines are trap spots",
+   "text": "A Jolt Mine at the top of a zip line is hard to react to, and riders are easy targets. Use another route, jump off to the side, or send one teammate first.",
+   "sources": [
+    "pvp-src-brad",
+    "pvp-src-lyric",
+    "pvp-src-legacy"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-extract-camp",
+   "topic": "extraction",
+   "level": "beginner",
+   "title": "Assume the extraction is camped",
+   "text": "Arrive with full stamina and a smoke in hand. If shot, smoke your feet and move. A Raider Hatch Key avoids calling an elevator.",
+   "sources": [
+    "pvp-src-derinov",
+    "pvp-src-sinister"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-extract-button-trap",
+   "topic": "extraction",
+   "level": "advanced",
+   "title": "Check the button for traps",
+   "text": "People stick Trigger 'Nades on the extraction button. Look before you press. November 2025.",
+   "sources": [
+    "pvp-src-brad"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-mine-behind",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "A mine is a doorbell",
+   "text": "Even if it does no damage, a mine or Door Blocker behind you tells you when someone comes through.",
+   "sources": [
+    "pvp-src-crazyteam",
+    "pvp-src-crazy1700",
+    "pvp-src-brad"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-use-utility",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Throwables matter as much as guns",
+   "text": "Several experienced players say so. Check your quick slots before a fight and plan the push around what you carry.",
+   "sources": [
+    "pvp-src-takibo",
+    "pvp-src-jesse",
+    "pvp-src-cdthree"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-grenade-stalemate",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Break a stand-off with a grenade",
+   "text": "If neither side can push, a grenade makes them move. Your Heavy Fuze, Trigger and similar grenades do not hurt teammates, but gas and fire affect them. November 2025, repeated in May 2026.",
+   "sources": [
+    "pvp-src-takibo",
+    "pvp-src-soul"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-snap-blast",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Use the fuse, not just the blast",
+   "text": "Nobody peeks a corner with a Snap Blast on it. Throw one and take that ground during its roughly three-second fuse.",
+   "sources": [
+    "pvp-src-soul"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-fire-door",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Fire shuts a doorway",
+   "text": "A Blaze Grenade at a door or staircase stops a push and buys time to heal or leave.",
+   "sources": [
+    "pvp-src-soul",
+    "pvp-src-jesse"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-gas",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Gas traps them for the next grenade",
+   "text": "Gas drains stamina and forces a walk, so they cannot escape a second grenade. It also makes hidden players cough. A Snap Hook gets you out of it. October 2026.",
+   "sources": [
+    "pvp-src-qwufy"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-yank",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Yank Grenade pulls campers out",
+   "text": "Added in 2.0 (8 October 2026). Throw it into the middle of a doorway to drag someone from behind cover, then shoot. FadeClippedYou takes it to every PvP raid and expects a nerf.",
+   "sources": [
+    "pvp-src-yank",
+    "pvp-src-torrq",
+    "pvp-src-yankguide"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-showstopper",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Showstopper opens the push",
+   "text": "Hold one ready at a corner. It detonates near a player and stuns them, stopping return fire while you cross.",
+   "sources": [
+    "pvp-src-tribiteam",
+    "pvp-src-brad",
+    "pvp-src-lyric"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-trigger-nade",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Trigger 'Nade: old clips mislead",
+   "text": "The delay between trigger and blast went from 0.7 to 1.5 seconds in 1.11.0, so it no longer punishes instantly. Good on walls and doors you expect them to use.",
+   "sources": [
+    "pvp-src-ratwatch",
+    "pvp-src-takibo"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-smoke-move",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Smoke, then change sides",
+   "text": "Smoke does not stop bullets. Drop it, then move to a different angle while they shoot where you were. A gas cloud thrown into smoke may mean someone is trying to see through it (reported November 2025).",
+   "sources": [
+    "pvp-src-crazy1v3",
+    "pvp-src-tribisolo",
+    "pvp-src-takibo"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-lure",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Turn the machines on them",
+   "text": "A Lure Grenade makes nearby ARC attack the spot. It distracts a squad while you reset or push.",
+   "sources": [
+    "pvp-src-cdthree",
+    "pvp-src-jesse",
+    "pvp-src-brad"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-snap-push",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Close the gap with a Snap Hook",
+   "text": "Hook, jump, then slide on landing. Practise in the Practice Range. Older clips show more range: update 2.0 cut it to 18 m and doubled durability use to 4%.",
+   "sources": [
+    "pvp-src-mark",
+    "pvp-src-exzact",
+    "pvp-src-off20"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-grapple",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Roll after a Grappling Hook",
+   "text": "FadeClippedYou calls it situational in PvP. Roll as you land so the gun comes out faster, and have the hook in hand before you jump.",
+   "sources": [
+    "pvp-src-grapple"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-respect-arc",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Break off when machines join in",
+   "text": "A big machine turning up helps whoever adapts first. Regroup, change route or leave.",
+   "sources": [
+    "pvp-src-jesse",
+    "pvp-src-lyric"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-isolate",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Turn a 1v3 into three 1v1s",
+   "text": "Never face all three at once. Break line of sight, catch one alone, move, then take the next.",
+   "sources": [
+    "pvp-src-crazy1v3",
+    "pvp-src-tribisolo"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-reset-each",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Refill after every kill",
+   "text": "Treat each opponent as a new fight. Go to cover and refill health and shield before you look for the next one.",
+   "sources": [
+    "pvp-src-crazy1v3",
+    "pvp-src-crazy1700"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-retreat-minefield",
+   "topic": "solo",
+   "level": "advanced",
+   "title": "Retreat through smoke and mines",
+   "text": "Drop smoke as you back off and spread mines along the path, not all in one place. Chasers arrive one at a time.",
+   "sources": [
+    "pvp-src-crazy1v3"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-defensible-reset",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Heal where only one door matters",
+   "text": "Pick a small spot with few entrances and close the doors so you hear them open.",
+   "sources": [
+    "pvp-src-tribisolo",
+    "pvp-src-crazy1700"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-stack-heals",
+   "topic": "pvp",
+   "level": "advanced",
+   "title": "Overlap your healing",
+   "text": "Start a Bandage, then use a Vita Shot on top. Do the same with a normal and a rare shield recharger. You recover much sooner.",
+   "sources": [
+    "pvp-src-crazy1v3",
+    "pvp-src-brad"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-health-or-shield",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Health or shield first?",
+   "text": "Three players start with health because it heals slowly. lyr1c and others only say get both full before peeking. The written guide coe.gg prefers a recharger mid-fight. If your shield is at zero and they are on you, charge first; if you have a gap, start the health.",
+   "sources": [
+    "pvp-src-ned",
+    "pvp-src-crazy1v3",
+    "pvp-src-brad"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "pvp-stop-greed",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Leave when the bag is good",
+   "text": "DERIDIUM blames recent losses on greed and impatience, and now resets after a few good guns.",
+   "sources": [
+    "pvp-src-deridec"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-svs-gone",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Solo vs Squads was removed",
+   "text": "Update 2.0 took it out on 8 October 2026. Ignore guides that tell you to pick it for bonus XP.",
+   "sources": [
+    "pvp-src-off20",
+    "pvp-src-ratwatch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-countdown",
+   "topic": "squad",
+   "level": "beginner",
+   "title": "Count down and shoot together",
+   "text": "Do not fire the moment you see them. Get everyone lined up, count 3-2-1 and open together so nobody heals.",
+   "sources": [
+    "pvp-src-tribiteam",
+    "pvp-src-lyric"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-one-takes-aggro",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "One draws fire, one finishes",
+   "text": "Let a teammate shoot first from one side, then hit from another angle while they look away.",
+   "sources": [
+    "pvp-src-soul",
+    "pvp-src-lyric"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-flank-pinch",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "Flank when shooting goes nowhere",
+   "text": "If trading from below achieves nothing, send one or two round the back. Wait until your team is in place before firing.",
+   "sources": [
+    "pvp-src-tribiteam",
+    "pvp-src-soul"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-stack-or-split",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "Stay together or spread out?",
+   "text": "ZLANER says his team only dies when it splits. JesseKazam wants a small split while healing or holding, so one grenade cannot hit all three. Both work together: push as a group, hold a few metres apart.",
+   "sources": [
+    "pvp-src-zlaner",
+    "pvp-src-jesse"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "pvp-downed-helps",
+   "topic": "squad",
+   "level": "beginner",
+   "title": "You still matter when downed",
+   "text": "Ping enemies constantly, call how many are up and block doors or stairs with your body. Since 2.0 you can also open the map.",
+   "sources": [
+    "pvp-src-lyric",
+    "pvp-src-soul",
+    "pvp-src-off20"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-dont-overfinish",
+   "topic": "squad",
+   "level": "beginner",
+   "title": "Do not chase the finish",
+   "text": "Walking out to finish a downed player gets you shot. Heal or reload first unless they are being revived.",
+   "sources": [
+    "pvp-src-jesse",
+    "pvp-src-ned",
+    "pvp-src-crazy1700"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-push-a-knock",
+   "topic": "squad",
+   "level": "advanced",
+   "title": "A knock means take ground",
+   "text": "Do not wait for their revive. Move up while they are a player short, as long as no other team is near.",
+   "sources": [
+    "pvp-src-crazyteam",
+    "pvp-src-tribiteam"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-always-grey",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Nobody is ever fully safe",
+   "text": "Only an attack is certain. Friendly words and helpful acts can still end in betrayal, so keep cover between you.",
+   "sources": [
+    "pvp-src-geck0",
+    "pvp-src-legacy"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-speak-from-cover",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Speak from cover, not from the open",
+   "text": "Calling out in the open tells them where you are. Calling from cover shows you could have shot and did not.",
+   "sources": [
+    "pvp-src-geck0"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-watch-hands",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Watch the gun, not the voice",
+   "text": "Good signs: gun put away, no move to cover, walking away from you. Bad signs: gun drawn, moving to an angle, circling behind.",
+   "sources": [
+    "pvp-src-geck0",
+    "pvp-src-legacy"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-rat-signs",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Signs of a killer in a boss crowd",
+   "text": "Free or basic kit, hanging at the back, not shooting the boss, offering defibs to everyone, or loudly calling others rats. In one October 2026 video a player used exactly these acts to kill 16.",
+   "sources": [
+    "pvp-src-cyficy",
+    "pvp-src-legacy"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-third-person-safer",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Three is safer than two",
+   "text": "Geck0 finds betrayals rare once a third or fourth player joins. The rat video shows it is not a guarantee.",
+   "sources": [
+    "pvp-src-geck0",
+    "pvp-src-cyficy"
+   ],
+   "checked": "disputed"
+  },
+  {
+   "id": "pvp-keep-distance",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Respect \"keep your distance\"",
+   "text": "If someone tells you not to come closer, crossing that line is a reason to shoot. No microphone also makes people suspicious.",
+   "sources": [
+    "pvp-src-geck0"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-announce-extract",
+   "topic": "extraction",
+   "level": "beginner",
+   "title": "Announce yourself early at extractions",
+   "text": "People there are carrying the most loot. Running up silently with a gun out will get you shot.",
+   "sources": [
+    "pvp-src-geck0"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-leave-politely",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "How to leave a doubtful meeting",
+   "text": "Ask which way they are going, say you are going the other way, leave behind cover, then stop and check you are not followed.",
+   "sources": [
+    "pvp-src-geck0"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-matchmaking",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Your habits shape who you meet",
+   "text": "Matchmaking looks at how you treat others over time, not one kill or your loadout. It is a sliding scale, so no raid is guaranteed friendly. Since 1.36.0 solo, duo and trio are tracked separately.",
+   "sources": [
+    "pvp-src-myths",
+    "pvp-src-ratwatch",
+    "pvp-src-alcurist"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-self-defence",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Shooting back should not hurt you",
+   "text": "From 28 July 2026 only fights you start count. Embark called it a trial, and I found no later note making it permanent.",
+   "sources": [
+    "pvp-src-radar",
+    "pvp-src-ratwatch"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-ceasefire",
+   "topic": "solo",
+   "level": "beginner",
+   "title": "Want no player fights? Pick a Ceasefire map",
+   "text": "Since 8 December 2026 one map condition stops players hurting each other. Machines are tougher. Every other raid is still open to PvP.",
+   "sources": [
+    "pvp-src-off29",
+    "pvp-src-bloxodes"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-december-mood",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "December raids feel crowded and cautious",
+   "text": "One experienced player says teams now wait for others to fight first, and reports audio dropouts and suspected cheats. It is one frustrated opinion, but expect third parties.",
+   "sources": [
+    "pvp-src-musicraft"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-settings-view",
+   "topic": "settings",
+   "level": "beginner",
+   "title": "Settings one PvP player uses",
+   "text": "Foliage low, shadows high, effects low, in-raid music off. Foliage on low avoids extra cover for enemies on your screen. October 2026.",
+   "sources": [
+    "pvp-src-jussy"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-medium-shield",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Medium Shield is the safe default",
+   "text": "A Medium Shield is the common pick for its balance. Heavy improved in 2.0 and 2.3.0 (10% slowdown, 90 charge) and suits holding a position.",
+   "sources": [
+    "pvp-src-timesaver",
+    "pvp-src-brad",
+    "pvp-src-bent"
+   ],
+   "checked": "confirmed"
+  },
+  {
+   "id": "pvp-green-not-free",
+   "topic": "pvp",
+   "level": "beginner",
+   "title": "Build a cheap kit, not a free one",
+   "text": "A free loadout has weak healing and no safe pocket. A cheap kit of your own fixes both. Reported March 2026, so check the current free kit.",
+   "sources": [
+    "pvp-src-potenza"
+   ],
+   "checked": "single-source"
+  },
+  {
+   "id": "pvp-shotgun-body",
+   "topic": "combat",
+   "level": "beginner",
+   "title": "Aim shotguns at the chest",
+   "text": "Il Toro and Vulcano were reported to have no headshot bonus. Anvil, Ferro and Osprey reward headshots most. November 2025.",
+   "sources": [
+    "pvp-src-takibo"
+   ],
+   "checked": "single-source"
+  }
+ ],
+ "loadouts": [
+  {
+   "id": "pvp-loadout-budget",
+   "name": "Budget PvP kit",
+   "purpose": "Cheap to replace while learning",
+   "items": [
+    "Stiletto level 4",
+    "Ferro",
+    "Light Shield",
+    "Tactical Mk.2 augment",
+    "5 Adrenaline Shots",
+    "5 Herbal Bandages",
+    "5 Shield Rechargers",
+    "Grappling Hook (optional)"
+   ],
+   "notes": "Millzaa, 11 November 2026. The Ferro is there for ARC armour. The augment drops smoke when your shield breaks; Looting Mk.2 carries more instead. Millzaa says the Anvil now costs too much for this role.",
+   "sources": [
+    "pvp-src-millzaa"
+   ]
+  },
+  {
+   "id": "pvp-loadout-allround",
+   "name": "All-round PvP and PvE kit",
+   "purpose": "One kit for most raids",
+   "items": [
+    "Renegade (magazine, stock, suppressor or compensator)",
+    "Canto (extended magazine)",
+    "Survivor augment",
+    "Medium Shield",
+    "5 Shield Rechargers",
+    "5 Herbal Bandages",
+    "5 Adrenaline Shots",
+    "Barricades, smokes and grenades as available"
+   ],
+   "notes": "Bentekkers, 16 November 2026. Renegade for medium to long range, Canto for close.",
+   "sources": [
+    "pvp-src-bent"
+   ]
+  },
+  {
+   "id": "pvp-loadout-solo-night",
+   "name": "Solo high-value raid kit",
+   "purpose": "Protecting good loot when alone",
+   "items": [
+    "Bobcat level 4 with silencer",
+    "Smoke Grenades",
+    "Adrenaline Shots",
+    "Healing and shield recharges",
+    "Raider Hatch Key"
+   ],
+   "notes": "DERIDIUM, 29 November 2026. The hatch key was missing from that run and regretted, so it is included here.",
+   "sources": [
+    "pvp-src-derinov"
+   ]
+  },
+  {
+   "id": "pvp-loadout-solo-clutch",
+   "name": "Solo outnumbered kit",
+   "purpose": "Resetting between fights",
+   "items": [
+    "Tactical Mk.3 (Defensive) augment",
+    "Vita Shots",
+    "Standard and rare shield rechargers",
+    "Smoke Grenades",
+    "Jolt or Pulse Mines",
+    "Any damaging grenade"
+   ],
+   "notes": "Crazymrpipz, 17 January 2026. The augment lets you recharge while moving quickly. Check it still does after later patches.",
+   "sources": [
+    "pvp-src-crazy1v3"
+   ]
+  },
+  {
+   "id": "pvp-loadout-trio-utility",
+   "name": "Trio supplies",
+   "purpose": "Longer squad fights",
+   "items": [
+    "One player: zip lines and Barricade Kits",
+    "One player: a mix of utility",
+    "Everyone else: one zip line and 3 Barricade Kits",
+    "4 to 8 stacks of ammo each",
+    "About 3 stacks of bandages each",
+    "About 2 stacks of shield rechargers each"
+   ],
+   "notes": "Potenza, 14 March 2026. For solo: 3 stacks of ammo, 2 of bandages, 1.5 of rechargers.",
+   "sources": [
+    "pvp-src-potenza"
+   ]
+  }
+ ]
+}

@@ -55,22 +55,27 @@ export function EntryName({ entry, tier, size = 14 }: { entry: ArcEntry; tier?: 
   );
 }
 
-/** Each number as a bar, with a line where the average weapon sits. */
+const round = (n: number) => Math.round(n * 10) / 10;
+
+/** Each number as a bar around the average: longer to the right is better, whatever the number means. */
 export function WeaponBars({ entry }: { entry: ArcEntry }) {
   const stats = compareWeapon(arcContent.entries, entry);
   if (!stats.length) return null;
   return (
     <div className="arc-bars">
       {stats.map((s) => {
-        const top = Math.max(s.value, s.average, ...arcContent.entries.map((e) => (e.kind === 'weapon' ? (e.stats?.[s.label] ?? 0) : 0))) || 1;
+        // Twice the average (or nothing at all) fills its half.
+        const half = Math.min(1, Math.abs(s.gain)) * 50;
         return (
-          <div key={s.label} className="arc-bar" title={`Average weapon: ${Math.round(s.average * 10) / 10}`}>
-            <span>{s.label}</span>
+          <div key={s.label} className="arc-bar">
+            <span>{s.label[0].toUpperCase() + s.label.slice(1)}</span>
             <span className="arc-bar-track">
-              <span className={`arc-bar-fill ${s.verdict}`} style={{ width: `${Math.max(0, (s.value / top) * 100)}%` }} />
-              <span className="arc-bar-average" style={{ left: `${Math.max(0, (s.average / top) * 100)}%` }} />
+              <span className={`arc-bar-fill ${s.verdict}`} style={{ width: `${half}%`, left: `${s.gain < 0 ? 50 - half : 50}%` }} />
+              <span className="arc-bar-average" />
             </span>
-            <b>{s.value}</b>
+            <span>
+              <b>{round(s.value)}</b> <span className="muted">avg {round(s.average)}</span>
+            </span>
           </div>
         );
       })}

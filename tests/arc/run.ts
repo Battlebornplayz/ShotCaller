@@ -25,10 +25,10 @@ const gun = (name: string, plainType: string, stats: Record<string, number> = {}
   sources: [],
 });
 const guns = [
-  gun('Kettle', 'Assault rifle', { Damage: 10, Range: 40 }),
-  gun('Stitcher', 'Submachine gun', { Damage: 10, Range: 20 }),
-  gun('Ferro', 'Rifle', { Damage: 40, Range: 60 }),
-  gun('Il Toro', 'Shotgun', { Damage: 60, Range: 20 }),
+  gun('Kettle', 'Assault rifle', { Range: 40, 'Reload seconds': 5, Damage: 10, 'Rounds per minute': 600 }),
+  gun('Stitcher', 'Submachine gun', { Range: 20, 'Reload seconds': 3, Damage: 5, 'Rounds per minute': 1200 }),
+  gun('Ferro', 'Rifle', { Range: 60, 'Reload seconds': 4, Damage: 40, 'Rounds per minute': 60 }),
+  gun('Il Toro', 'Shotgun', { Range: 20, 'Reload seconds': 4, Damage: 60, 'Rounds per minute': 60 }),
 ];
 const middle = [{ x: 960, y: 540 }];
 const line = (text: string, x = 960, y = 540) => ({ text, x, y });
@@ -52,6 +52,12 @@ test('one wrong letter in a long name still counts, in a short one it doesn’t'
 });
 test('a two-word name', () => assert.equal(find('IL TORO I')?.entry.name, 'Il Toro'));
 test('a sentence that mentions a gun is ignored', () => assert.equal(find('Upgrade your Kettle at the Gunsmith bench now'), null));
+test('menu words that are skills or traders are ignored', () =>
+  assert.equal(findOnScreen([line('Celeste')], [{ ...gun('Celeste', 'Trader'), kind: 'trader' }], middle), null));
+test('every shipped weapon is recognised by its own name', () => {
+  for (const w of arcContent.entries.filter((e) => e.kind === 'weapon'))
+    assert.equal(findOnScreen([line(`${w.name.toUpperCase()} III`)], arcContent.entries, middle)?.entry.id, w.id);
+});
 test('nothing known on screen', () => assert.equal(findOnScreen([line('Extraction in 02:00'), line('')], guns, middle), null));
 test('the nearest name wins', () => {
   const lines = [line('Ferro I', 1700, 1000), line('Kettle I', 1000, 600)];
@@ -60,15 +66,18 @@ test('the nearest name wins', () => {
 });
 
 test('compares with the average of all guns', () => {
-  const c = compareWeapon(guns, guns[2]);
   assert.deepEqual(
-    c.map((s) => [s.label, s.average, s.verdict]),
+    compareWeapon(guns, guns[1]).map((s) => [s.label, s.value, s.average, s.verdict]),
     [
-      ['Damage', 30, 'better'],
-      ['Range', 35, 'better'],
+      ['damage per second', 100, 75, 'better'],
+      ['range', 20, 35, 'worse'],
+      ['reload time', 3, 4, 'better'],
     ],
   );
-  assert.equal(compareSentence(compareWeapon(guns, guns[3])), 'Better than average at damage. Worse at range.');
+  assert.equal(
+    compareSentence(compareWeapon(guns, guns[1])),
+    'Better than average: damage per second and reload time. Worse than average: range.',
+  );
 });
 test('no comparison from too few guns', () => assert.deepEqual(compareWeapon(guns.slice(0, 3), guns[0]), []));
 

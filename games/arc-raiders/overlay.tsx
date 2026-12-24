@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useArcLive, useSettings } from '../../src/hooks/useLive';
+import { rankWords } from '../../shared/arcRaiders';
 import { comparedToAverage, EntryName, TooHigh, WeaponBars } from './arcShared';
 import { arcEntry } from './content';
 import './arc.css';
@@ -32,10 +33,12 @@ export function ArcLookPanel({ wide }: { wide: boolean }) {
       </div>
     );
   const compared = comparedToAverage(entry);
+  const rank = rankWords(entry);
   return (
     <div style={{ display: 'grid', gap: 8 }}>
       <EntryName entry={entry} tier={seen.tier} size={20} />
       <TooHigh entry={entry} level={settings.arc.level} />
+      {rank && <div style={{ fontSize: 13, fontWeight: 700 }}>{rank}, says one tier list</div>}
       {compared && <div style={{ fontSize: 13, lineHeight: 1.4 }}>{compared}</div>}
       <div style={{ fontSize: 13, lineHeight: 1.4 }}>{entry.plainUse?.[0] ?? entry.summary}</div>
       {wide && <WeaponBars entry={entry} />}

@@ -160,6 +160,16 @@ export interface ArcContent {
 
 const entryKey = (e: ArcEntry) => `${e.kind}:${e.name.toLowerCase().replace(/[^a-z0-9]/g, '')}`;
 
+/** Every entry, minus the ones an earlier file already described. One file may use a name twice (rarities). */
+function mergeEntries(parts: Partial<ArcContent>[]): ArcEntry[] {
+  const taken = new Set<string>();
+  return parts.flatMap((p) => {
+    const fresh = (p.entries ?? []).filter((e) => !taken.has(entryKey(e)));
+    for (const e of fresh) taken.add(entryKey(e));
+    return fresh;
+  });
+}
+
 /** Joins the research files into one set. The first file to use an id, or an entry's name, wins. */
 export function mergeArcContent(parts: Partial<ArcContent>[]): ArcContent {
   const byId = <T extends { id: string }>(pick: (p: Partial<ArcContent>) => T[] | undefined): T[] => {
@@ -175,7 +185,7 @@ export function mergeArcContent(parts: Partial<ArcContent>[]): ArcContent {
     guides: byId((p) => p.guides),
     tips: byId((p) => p.tips),
     loadouts: byId((p) => p.loadouts),
-    entries: [...new Map(byId((p) => p.entries).reverse().map((e) => [entryKey(e), e])).values()].reverse(),
+    entries: mergeEntries(parts),
     glossary: parts.flatMap((p) => p.glossary ?? []),
     patches: parts.flatMap((p) => p.patches ?? []).sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')),
   };
@@ -186,6 +196,11 @@ export function checkArcContent(c: ArcContent): string[] {
   const out: string[] = [];
   const ids = new Set(c.sources.map((s) => s.id));
   for (const s of c.sources) if (!/^https:\/\//.test(s.url)) out.push(`source ${s.id}: needs an https link`);
+  const entryIds = new Set<string>();
+  for (const e of c.entries) {
+    if (entryIds.has(e.id)) out.push(`${e.id}: id used twice`);
+    entryIds.add(e.id);
+  }
   const sourced = (where: string, list: string[] | undefined) => {
     if (!list?.length) out.push(`${where}: no source`);
     for (const id of list ?? []) if (!ids.has(id)) out.push(`${where}: unknown source "${id}"`);
@@ -276,43 +291,68 @@ export function searchArc(c: ArcContent, query: string, limit = 40): ArcHit[] {
 // How good is this gun
 
 export interface ArcStatCompare {
+  /** Plain words: "damage per second". */
   label: string;
   value: number;
   average: number;
+  /** How far better than average, as a share of it (negative: worse), whichever way round the number runs. */
+  gain: number;
   verdict: 'better' | 'average' | 'worse';
 }
 
+/**
+ * What gets compared. Damage per shot is left out: every fast gun would look bad. So are the game's stability,
+ * agility and fire-rate numbers, which the sources only have for some guns.
+ */
+const COMPARED: { label: string; of: (s: Record<string, number>) => number | undefined; lowerIsBetter?: boolean }[] = [
+  {
+    label: 'damage per second',
+    of: (s) => (s['Damage'] && s['Rounds per minute'] ? (s['Damage'] * s['Rounds per minute']) / 60 : undefined),
+  },
+  { label: 'range', of: (s) => s['Range'] },
+  { label: 'hurting armored robots', of: (s) => s['ARC armor multiplier'] },
+  { label: 'reload time', of: (s) => s['Reload seconds'], lowerIsBetter: true },
+  { label: 'staying quiet', of: (s) => s['Stealth'] },
+];
+
 /** Within this much of the average counts as average. */
 const NEAR = 0.1;
-/** Fewer weapons than this with a stat is no average worth showing. */
+/** Fewer weapons than this with a number is no average worth showing. */
 const MIN_WEAPONS = 4;
 
-/** Each of a weapon's numbers against the average of every weapon that has that number. */
+/** A weapon's numbers against the average of every weapon that has them, all at tier I. */
 export function compareWeapon(entries: ArcEntry[], weapon: ArcEntry): ArcStatCompare[] {
+  if (weapon.kind !== 'weapon') return [];
   const weapons = entries.filter((e) => e.kind === 'weapon');
-  return Object.entries(weapon.stats ?? {}).flatMap(([label, value]) => {
-    const all = weapons.map((w) => w.stats?.[label]).filter((v): v is number => typeof v === 'number');
-    if (all.length < MIN_WEAPONS) return [];
-    const average = all.reduce((s, v) => s + v, 0) / all.length;
-    const diff = average ? (value - average) / Math.abs(average) : 0;
-    const verdict = diff > NEAR ? 'better' : diff < -NEAR ? 'worse' : 'average';
-    return [{ label, value, average, verdict }] as ArcStatCompare[];
+  return COMPARED.flatMap(({ label, of, lowerIsBetter }): ArcStatCompare[] => {
+    const value = of(weapon.stats ?? {});
+    const all = weapons.map((w) => of(w.stats ?? {})).filter((v): v is number => v !== undefined);
+    if (value === undefined || all.length < MIN_WEAPONS) return [];
+    const average = all.reduce((sum, v) => sum + v, 0) / all.length;
+    const gain = average ? ((value - average) / average) * (lowerIsBetter ? -1 : 1) : 0;
+    return [{ label, value, average, gain, verdict: gain > NEAR ? 'better' : gain < -NEAR ? 'worse' : 'average' }];
   });
 }
 
-const listWords = (w: string[]) => (w.length < 2 ? w.join('') : `${w.slice(0, -1).join(', ')} and ${w[w.length - 1]}`);
-
-/** "Better than most at damage and range. Worse at fire rate." Null when there are no numbers to compare. */
+/** "Better than average: range and reload time. Worse: damage per second." The two biggest gaps each way. */
 export function compareSentence(stats: ArcStatCompare[]): string | null {
   if (!stats.length) return null;
-  const at = (v: ArcStatCompare['verdict']) => stats.filter((s) => s.verdict === v).map((s) => s.label.toLowerCase());
-  const better = at('better');
-  const worse = at('worse');
-  if (!better.length && !worse.length) return 'About average at everything.';
-  return [better.length && `Better than average at ${listWords(better)}.`, worse.length && `Worse at ${listWords(worse)}.`]
-    .filter(Boolean)
-    .join(' ');
+  const top = (v: ArcStatCompare['verdict']) =>
+    stats
+      .filter((s) => s.verdict === v)
+      .sort((a, b) => Math.abs(b.gain) - Math.abs(a.gain))
+      .slice(0, 2)
+      .map((s) => s.label)
+      .join(' and ');
+  const better = top('better');
+  const worse = top('worse');
+  if (!better && !worse) return 'About average at everything.';
+  return [better && `Better than average: ${better}.`, worse && `Worse than average: ${worse}.`].filter(Boolean).join(' ');
 }
+
+const RANK_WORDS: Record<string, string> = { S: 'One of the best guns', A: 'A very good gun', B: 'A decent gun', C: 'A below-average gun', D: 'A weak gun' };
+/** The community tier list's letter in plain words. */
+export const rankWords = (e: ArcEntry): string | null => (e.rank ? (RANK_WORDS[e.rank.tier.toUpperCase()] ?? null) : null);
 
 // ---------------------------------------------------------------------------------------------
 // Matching text read off the screen
@@ -343,17 +383,21 @@ function oneOff(a: string, b: string): boolean {
 }
 const sameWord = (read: string, name: string) => read === name || (name.length >= 6 && oneOff(read, name));
 
+/** Things you can look at. Skills, traders and quests share everyday words with the menus. */
+const ON_SCREEN = new Set<ArcKind>(['weapon', 'item', 'gadget', 'shield', 'augment', 'enemy']);
+
 /**
  * The entry whose name is on screen, nearest to any point in `near` (the mouse, the crosshair). A name only counts
  * on a short line of its own, so a quest text or chat message that mentions a gun doesn't set it off.
  */
 export function findOnScreen(lines: ArcScreenLine[], entries: ArcEntry[], near: { x: number; y: number }[]): ArcSighting | null {
+  const things = entries.filter((e) => ON_SCREEN.has(e.kind));
   let best: { hit: ArcSighting; distance: number; words: number } | null = null;
   for (const line of lines) {
     const read = tokens(line.text);
     if (!read.length) continue;
     const distance = Math.min(...near.map((p) => Math.hypot(p.x - line.x, p.y - line.y)));
-    for (const entry of entries) {
+    for (const entry of things) {
       const name = tokens(entry.name);
       if (!name.length) continue;
       const at = read.findIndex((_, i) => name.every((w, j) => read[i + j] !== undefined && sameWord(read[i + j], w)));

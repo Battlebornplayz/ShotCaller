@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import {
   ARC_KINDS,
   ARC_TOPICS,
+  rankWords,
   searchArc,
   type ArcEntry,
   type ArcGuide,
@@ -293,14 +294,14 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
           </p>
           <WeaponBars entry={entry} />
           <p className="muted" style={{ fontSize: 12 }}>
-            The white line is the average of every weapon, at its first tier.
+            The middle line is the average gun. Right is better, left is worse. All guns at tier I.
           </p>
         </>
       )}
       {entry.rank && (
         <div style={{ display: 'grid', gap: 4 }}>
           <span>
-            Ranked <b>{entry.rank.tier}</b> by players
+            <b>{rankWords(entry) ?? 'Ranked'}</b>: {entry.rank.tier} on one site’s tier list, which is its opinion
           </span>
           <Sources ids={entry.rank.sources} />
         </div>
@@ -321,6 +322,11 @@ function EntryPage({ entry, level, onBack }: { entry: ArcEntry; level: number | 
             <li key={t}>{t}</li>
           ))}
         </ul>
+      )}
+      {entry.facts?.some((f) => f.label === 'Keep or recycle') && (
+        <p className="muted" style={{ fontSize: 12 }}>
+          Keep or recycle is ShotCaller’s own working, from recipes, upgrades and quests. Item numbers are mostly from November 2026.
+        </p>
       )}
       <Sources ids={entry.sources} />
     </Card>
@@ -493,9 +499,16 @@ function OptionsTab({ live }: { live: ArcLiveState | null }) {
             }}
           />
           <span className="muted" style={{ fontSize: 13 }}>
-            Marks things you can’t use yet, and Ask AI takes it into account.
+            Ask AI takes it into account. There’s no current list of what each level unlocks, so the guide can’t mark that yet.
           </span>
         </label>
+      </Card>
+
+      <Card title="Credits">
+        <p>
+          Item, weapon and recipe data comes from the ARC Raiders Wiki, MetaForge, djuvinall’s arc-raiders-data (CC BY-SA 4.0), RaidTheory
+          and arctracker.io (MIT), and Billypl’s ARC Crafting Atlas. Tier opinions are from ratwatch.gg. Every card links its own sources.
+        </p>
       </Card>
 
       {arc.screenReader && (

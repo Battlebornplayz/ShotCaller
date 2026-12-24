@@ -99,12 +99,9 @@ button.arc-tile:focus-visible {
 }
 .arc-bar {
   display: grid;
-  grid-template-columns: 82px minmax(0, 1fr) 42px;
+  grid-template-columns: 160px minmax(0, 1fr) 110px;
   gap: 8px;
   align-items: center;
-}
-.arc-bar b {
-  text-align: right;
 }
 .arc-bar-track {
   position: relative;
@@ -114,7 +111,8 @@ button.arc-tile:focus-visible {
 }
 .arc-bar-fill {
   position: absolute;
-  inset: 0 auto 0 0;
+  top: 0;
+  bottom: 0;
   border-radius: 4px;
   background: var(--accent);
 }
@@ -126,6 +124,7 @@ button.arc-tile:focus-visible {
 }
 .arc-bar-average {
   position: absolute;
+  left: 50%;
   top: -3px;
   bottom: -3px;
   width: 2px;

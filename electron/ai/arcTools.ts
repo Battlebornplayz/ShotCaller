@@ -23,6 +23,7 @@ function card(e: ArcEntry) {
     sources: cite(e.sources),
     rank: e.rank ? { tier: e.rank.tier, sources: cite(e.rank.sources) } : null,
     againstAverageWeapon: compareSentence(compared),
+    comparedNumbers: compared,
   };
 }
 
